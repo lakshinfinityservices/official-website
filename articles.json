@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:36:46.342070+00:00",
+  "updatedAt": "2026-12-02T02:52:50.610134+00:00",
   "daysKept": 15,
   "articleCount": 360,
   "categoryCounts": {
@@ -17,6 +17,888 @@
     "Opportunities": 30
   },
   "articles": [
+    {
+      "title": "Congress passes pro-development bill that guts cultural heritage protections",
+      "description": "Legislation narrows requirements for archaeological and environmental reviews",
+      "url": "https://www.science.org/content/article/congress-passes-pro-development-bill-guts-cultural-heritage-protections",
+      "source": "Science",
+      "publishedAt": "2026-12-02T02:52:50.582684+00:00",
+      "category": "Policy & Regulation",
+      "image": ""
+    },
+    {
+      "title": "Does AI threaten cryptography? Here’s what you need to know",
+      "description": "Recent breakthroughs left current computer security untouched—but highlighted new threats",
+      "url": "https://www.science.org/content/article/does-ai-threaten-cryptography-here-s-what-you-need-know",
+      "source": "Science",
+      "publishedAt": "2026-12-02T02:52:50.582684+00:00",
+      "category": "Emerging Technology",
+      "image": ""
+    },
+    {
+      "title": "Critique challenges major ‘dark proteome’ survey for new proteins",
+      "description": "Preprint highlights debate about how to identify protein-coding sequences in overlooked sections of human genome",
+      "url": "https://www.science.org/content/article/critique-challenges-major-dark-proteome-survey-new-proteins",
+      "source": "Science",
+      "publishedAt": "2026-12-02T02:52:50.582684+00:00",
+      "category": "Research & Discovery",
+      "image": ""
+    },
+    {
+      "title": "Engineering (ENG): Civil, Mechanical, and Manufacturing Innovation (CMMI)",
+      "description": "Available Formats: HTML: https://www.nsf.gov/funding/opportunities/engineering-eng-civil-mechanical-manufacturing-innovation/nsf26-515/solicitation Document Number: NSF 26-515 This is an NSF Program Announcements and Information item.",
+      "url": "https://www.nsf.gov/funding/opportunities/engineering-eng-civil-mechanical-manufacturing-innovation/nsf26-515/solicitation",
+      "source": "NSF Funding",
+      "publishedAt": "2026-12-02T02:52:50.582684+00:00",
+      "category": "Innovation",
+      "image": ""
+    },
+    {
+      "title": "Warren Buffett dies at 96 after turning Berkshire’s textile roots into a $1T giant",
+      "description": "Warren Buffett, the investor behind one of America’s largest corporate empires, has died at 96....",
+      "url": "https://interestingengineering.com/culture/warren-buffett-dies-96-berkshire-hathaway",
+      "source": "Interesting Engineering",
+      "publishedAt": "2026-12-02T02:37:46+00:00",
+      "category": "Innovation",
+      "image": ""
+    },
+    {
+      "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
+      "description": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+      "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-02T02:37:27+00:00",
+      "category": "News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e55/live/30f0c5f0-ede7-11f1-8f7f-9f802976b4bc.jpg"
+    },
+    {
+      "title": "Review: Freesky Ranger Air M-540 is a 2WD, dirt-loving hooligan",
+      "description": "There's something inherently amusing about a step-through bicycle that looks like something your grandmother might ride to the grocery store, yet packs enough torque to potentially send Grandma through the produce section before she's had a chance to put her feet on the pedals. Continue Reading Category: Bicycles , Transport Tags: ebikes , 2WD...",
+      "url": "https://newatlas.com/bicycles/freesky-ranger-air-m-540-2wd-ebike-review/",
+      "source": "New Atlas",
+      "publishedAt": "2026-12-02T02:33:00+00:00",
+      "category": "Innovation",
+      "image": "https://assets.newatlas.com/dims4/default/0754927/2147483647/strip/true/crop/4032x3024+0+0/resize/1280x960!/format/webp/quality/90/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F84%2F58%2F3470c177475696efe5869701859b%2Fimg-9624.jpg"
+    },
+    {
+      "title": "Aakash Ownership Battle Ends, 2026’s Star-Studded Bets & More",
+      "description": "Aakash Ownership Battle Ends After years of courtroom battles, the Aakash embroglio is now over. BYJU’S parent Think & Learn…",
+      "url": "https://inc42.com/buzz/aakash-ownership-battle-ends-2026s-star-studded-bets-more/",
+      "source": "Inc42",
+      "publishedAt": "2026-12-02T02:30:43+00:00",
+      "category": "Industry & Business",
+      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-55.png"
+    },
+    {
+      "title": "Amazon cloud chief insists AI no replacement for entry-level recruits",
+      "description": "Companies that use artificial intelligence to replace entry-level workers are making a mistake, the head of the world'saying some of Amazon's youngest recruits are among its most productive employees. It is ahead of Microsoft and Google in cloud computing and a major player in the AI boom.",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/amazon-cloud-chief-insists-ai-no-replacement-for-entry-level-recruits/articleshow/136355232.cms",
+      "source": "Economic Times Tech",
+      "publishedAt": "2026-12-02T02:29:32+00:00",
+      "category": "Emerging Technology",
+      "image": "https://img.etimg.com/photo/msid-136355232,imgsize-81694.cms"
+    },
+    {
+      "title": "MongoDB beats expectations but its stock tanks on slower growth rate",
+      "description": "On the face of it, Database company MongoDB Inc.’s latest earnings results crushed Wall Street’s expectations, with robust double-digit revenue growth and a profit-per-share that easily beat the analyst consensus estimate. However, investors dug deeper into the company’s results and found a few things they didn’t like, including a slower rate...",
+      "url": "https://siliconangle.com/2026/12/01/mongodb-beats-expectations-but-its-stock-tanks-on-slower-growth-rate/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-02T02:06:28+00:00",
+      "category": "Industry & Business",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Dev-Ittycheria-MongoDB-2023-scaled.jpg"
+    },
+    {
+      "title": "Harsha Bhogle shows off cricketing wits in cryptic response to Gambhir's jibe",
+      "description": "Harsha Bhogle shows off cricketing wits in cryptic response to Gambhir's jibe",
+      "url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-fiery-press-conference-harsha-bhogle-response-nz-vs-ind-tests-3051709-2026-12-02?utm_source=rss",
+      "source": "India Today Technology",
+      "publishedAt": "2026-12-02T01:53:35+00:00",
+      "category": "News",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/harsha-bhogle-and-gautam-gambhir-025330934-16x9_0.png?VersionId=ltGxK8RTRDQcUPmEXScp6eXC.Kz1v2Nf"
+    },
+    {
+      "title": "Nvidia chief Jensen Huang denies giving sensitive information to alleged Chinese spy",
+      "description": "The reinstated Nvidia Corp. Chief Executive Jensen Huang stood in front of two congressional committees today in closed-door sessions where he insisted that, though his extramarital love affairs “brought turmoil” to the company, he did not give information to a Chinese spy. “I do not believe that I ever provided sensitive or confidential...",
+      "url": "https://siliconangle.com/2026/12/01/nvidia-chief-jensen-huang-denies-giving-sensitive-information-to-an-alleged-chinese-spy/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-02T01:52:59+00:00",
+      "category": "Industry & Business",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/55657923898_224872ca33_z.jpg"
+    },
+    {
+      "title": "Huawei Cloud starts renting its flagship GPU clusters to the world",
+      "description": "A few Ascend 950s get out, Nvidia hardware can’t (officially) get in",
+      "url": "https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893",
+      "source": "The Register",
+      "publishedAt": "2026-12-02T01:45:10+00:00",
+      "category": "News",
+      "image": "https://image.theregister.com/?imageId=5313898&width=800"
+    },
+    {
+      "title": "Ancient formulations as a blueprint for transforming construction",
+      "description": "Roman concrete is considered one of the most durable building materials in history. Structures such as the Pantheon and ancient ports have survived for thousands of years. Researchers at the Fraunhofer Institute for Building Physics IBP are working with partners to decipher its lost formulations and apply the underlying principles to modern,...",
+      "url": "https://techxplore.com/news/2026-12-ancient-blueprint.html",
+      "source": "Phys.org Technology",
+      "publishedAt": "2026-12-02T01:40:07+00:00",
+      "category": "Innovation",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ancient-formulations-a.jpg"
+    },
+    {
+      "title": "Nvidia introduces Kyber Galaxy computing system for AI satellites",
+      "description": "Nvidia Corp. today introduced an artificial intelligence module designed to operate in space. Kyber Galaxy, as the system is called, was unveiled at the company’s GTC conference. It’s the fruit of a collaboration with SpaceX Corp. The spaceflight company plans to integrate Kyber Galaxy into its planned constellation of AI satellites. Kyber...",
+      "url": "https://siliconangle.com/2026/12/01/nvidia-introduces-kyber-galaxy-computing-system-for-ai-satellites/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-02T01:38:12+00:00",
+      "category": "Emerging Technology",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/nvidia-space-computing.jpg"
+    },
+    {
+      "title": "England's waste mountains are growing. Why are they so hard to stop?",
+      "description": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-02T01:19:35+00:00",
+      "category": "News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1549/live/94577880-eccc-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Death Valley Got More Rain Today Than It Normally Does in a Year",
+      "description": "The massive storm hitting Southern California is causing flooding in the driest place in the US.",
+      "url": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/",
+      "source": "WIRED",
+      "publishedAt": "2026-12-02T01:15:44+00:00",
+      "category": "News",
+      "image": "https://media.wired.com/photos/6b0f5a84e4220ef4d6ba756d/master/pass/Death-Valley-Much-More-Rain-Science-2016310525.jpg"
+    },
+    {
+      "title": "Agentic coding puts enterprise software delivery to the test",
+      "description": "Agentic coding is exposing constraints in enterprise software delivery as AI accelerates code generation without a corresponding increase in the capacity to test, review and release applications. For regulated enterprises, the challenge extends beyond the technical capabilities of existing development infrastructure. Internal controls,...",
+      "url": "https://siliconangle.com/2026/12/01/agentic-coding-puts-enterprise-software-delivery-to-the-test-awsreinvent/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-02T01:11:36+00:00",
+      "category": "Emerging Technology",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/IMG_6687-scaled.jpg"
+    },
+    {
+      "title": "Why You Shouldn’t Let Meta’s Muse AI Agent Do Your Holiday Shopping",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTl0Y3ZSNGJXSGlSRHFLaVZGaklaZ3BDaWJxaTNSZ0RqUmpJRFN4eXZmS01QZWlQczlDWV9JWWNRMTlkelByemJweEpxWTVZSTdMYkdmWXdLdmdtNG1RYlBPNmVfUU1oYVM2aFQ1NXN1aHk5SW9BZVY4dDNSVGlXOXVxa0o0S2xqYm1GdGFZQUJVUzROaFZDN2RoSGxfeThrZURmTm1sZ2Q5SnRVa1lR?oc=5",
+      "source": "CNET",
+      "publishedAt": "2026-12-02T01:10:12+00:00",
+      "category": "Emerging Technology",
+      "image": ""
+    },
+    {
+      "title": "Pop!_OS just became my favorite OS, hands down – here’s why",
+      "description": "Every Linux fan (and computer user) should give this a try to see how an operating system should be.",
+      "url": "https://www.zdnet.com/tech/pop_os-26-04-release-favorite-os/",
+      "source": "ZDNet",
+      "publishedAt": "2026-12-02T01:00:07+00:00",
+      "category": "News",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/pop2604hero.jpg"
+    },
+    {
+      "title": "Waze vs Google Maps: Their reliability depends on where you are",
+      "description": "Your location could matter as much as the app you choose. See how Google Maps and Waze differ so your next road trip goes a little more smoothly.",
+      "url": "https://www.engadget.com/2329619/waze-vs-google-maps-which-more-reliable-depends-on-user-location/",
+      "source": "Engadget",
+      "publishedAt": "2026-12-02T01:00:00+00:00",
+      "category": "News",
+      "image": "https://www.engadget.com/img/gallery/waze-vs-google-maps-their-reliability-depends-on-where-you-are/l-intro-1795641291.jpg"
+    },
+    {
+      "title": "Could hackers take control of your car?",
+      "description": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "publishedAt": "2026-12-02T00:49:42+00:00",
+      "category": "Threats",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "India ranks 76th in university-industry R&D collaboration: What is holding academia and industry apart?",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdERmWWJQNVdXWWFoUXl4QnljWEhlS2phd3pWU0s2UkZaNDdzTkRpZXp0dTJmMW9ZZnRYZ05PaTR1b0FLZnphem1DQ1d1NDNlemVHY0xHTFItMHpSTFVid1huSWUxLVFYeER0a25TX09xazlibTNXXzdoTkdDWVVwX2FKWnhqbHhaUlZPYXN4VnhkZUhlVVlFeEV5S2JGLUxvdUVPMmlialZjRTNDVWhVVTV4c1RkeEJfV3VSb0NOSUg4elhpd3Mxel9EdFgwWWNQWDdPcHFIRWJYeFNXZmNGd3ZFNnFuSGhlNFFhVWkySDNETlN4bmZTS1F0eGdFVmJ5RGJzcUdrWE94MGPSAZACQVVfeXFMT3pXZzI4Uy1qMGNSbUtLWlZnTmZBM1o0T1A0SkF1RGxwQjYtc3JRVzIwMFREUlFXbDZ1TkZmeTYxTEtRQlYyMGhxSC1MWktteWtJRW5tR2YwZEdRMnBXTVVlY0thVUtVQk1KSWg4cjQyTVU0eHJRTExGSWlwWFFZQUo3RlkwLTZzdXpvUWRIS3Y4QXdhMjgzdktXVlIwYU5iTy1uTUt6NmFPTUF1Z0NRZk5NVTU3eFJ4N1JlQ1lRaVp3MHNlb0xkVDc3N09oU3A4UXlYVWZUdU1kenJZeElCakFPWkd4cmpSZzBQblVTRGx1RlpIRkNKU3N4bGRYby1hRDM3eFlLek4zYUQyVEVYZVk?oc=5",
+      "source": "ET Education",
+      "publishedAt": "2026-12-02T00:40:04+00:00",
+      "category": "Opportunities",
+      "image": ""
+    },
+    {
+      "title": "A photograph of your face could hide clues of an early death",
+      "description": "Having worked in a hospital, I can tell you, nobody looks glamorous in an emergency department. Nonetheless, a selfie taken while we’re not feeling our best might have one thing going for it – it could help reassure us that we have little reason to worry. Continue Reading Category: Imaging & Diagnostics , Medical Innovations , Body and Mind...",
+      "url": "https://newatlas.com/imaging-diagnostics/photograph-face-hide-clues-death/",
+      "source": "New Atlas",
+      "publishedAt": "2026-12-02T00:30:48+00:00",
+      "category": "Innovation",
+      "image": "https://assets.newatlas.com/dims4/default/65db647/2147483647/strip/true/crop/2000x1200+0+0/resize/1440x864!/format/webp/quality/90/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F76%2F3c%2Ff2ccb8c4403aad3a17e1aa5f4bb3%2Fman-camera-mortality.jpg"
+    },
+    {
+      "title": "Data of millions of Hongkongers on dark web amid surge in breaches, experts warn",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX1JwQjg5UzM3RXo1TjlDWWhnY3VUalZxN09RLTBsQ2hyLV9fMXhRQ1RPNllycHB3OFRYaWJSZ3FKVTl2TldYMDVOX2lPSGJ6LUtRSUhqVWpwQ1EyOGxtOE10YU9QOWstRUJTcVF6NlNNSUtMTGtRbkdBWXNGMXdIZ0k5WmF5SkZwVXdldmRZUS1fRUwzVktTTXdGMEhYOFhVamZ2TDZjQzBheTZnb3VLT1hWRGRUOHNlbEFwVFBqYkNEMVJQZnfSAcYBQVVfeXFMT0xyVnJ1bVc4Rnd6Z21yWHZKb21BdVVFMmJENVFjTkxock8wcFlkbFhQdVJhNHI2b1VYZHFIUk1NZ0hMc05BaHdNQnFiTUxhVEo5ZXZ2SWl4eENKYXQxck5uUFpMbmpjcWtnbnQwaWItMExEVDRKczNVaFhEdkEyUE9MUUM3SW1TaEtiXzlTZTUtZGJoelVTRUVqTEdnS0t6RlVVRTNlc2VRaEctQW5taFR5Wl9vVmM0SmN2dzJuTDYzMS01UDJ3?oc=5",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-02T00:30:08+00:00",
+      "category": "Policy & Regulation",
+      "image": ""
+    },
+    {
+      "title": "Here's what you should look for before buying a used Anker power station",
+      "description": "Thinking about buying a used Anker power station? Check these important details before you hand over your cash so you don't end up with a dud.",
+      "url": "https://www.engadget.com/2329618/what-to-look-for-before-buying-used-anker-power-station/",
+      "source": "Engadget",
+      "publishedAt": "2026-12-02T00:30:00+00:00",
+      "category": "News",
+      "image": "https://www.engadget.com/img/gallery/heres-what-you-should-look-for-before-buying-a-used-anker-power-station/l-intro-1795639632.jpg"
+    },
+    {
+      "title": "The mysterious murder that led to early detective work in Georgian London",
+      "description": "The murder of Isaac Blight in 1805 attracted attention from Georgian society not because the killing was particularly gruesome, but because of the virtual impossibility of proving the guilt of the only person who could plausibly have done it.",
+      "url": "https://phys.org/news/2026-12-mysterious-early-georgian-london.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-02T00:20:01+00:00",
+      "category": "Research & Discovery",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/thames.jpg"
+    },
+    {
+      "title": "Amazon is back in the LLM race with open-weights Ergo",
+      "description": "Cogito ergo zero sum game",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
+      "source": "The Register",
+      "publishedAt": "2026-12-02T00:19:27+00:00",
+      "category": "Emerging Technology",
+      "image": "https://image.theregister.com/?imageId=5313868&width=800"
+    },
+    {
+      "title": "Forget tokens: how AWS and enterprises are shifting AI ROI to real business metrics",
+      "description": "The enterprise AI conversation is shifting from token counts to business metrics. Organizations that spent two years experimenting now want agents that move customer satisfaction, resolution rates and inventory turns. Amazon Web Services Inc. is pushing that shift into products built for business users rather than technologists. The company...",
+      "url": "https://siliconangle.com/2026/12/01/forget-tokens-aws-shifts-enterprise-ai-business-metrics-awsreinvent/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-02T00:09:21+00:00",
+      "category": "Emerging Technology",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Colleen-Aubrey-SVP-Applied-AI-Solutions-AWS-AWS-re-Invent-2026.jpg"
+    },
+    {
+      "title": "Retrotechtacular: The Dawn Of The Jet Age",
+      "description": "Travel by jet aircraft is a routine part of moving around the world for many people in 2026, and has long since left behind the glamour and novelty it had …read more",
+      "url": "https://hackaday.com/2026/12/01/retrotechtacular-the-dawn-of-the-jet-age/",
+      "source": "Hackaday",
+      "publishedAt": "2026-12-02T00:00:28+00:00",
+      "category": "Innovation",
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/jet-age-featured.jpg"
+    },
+    {
+      "title": "The accuracy of Fitbit, Apple Watch and other sleep trackers might surprise you",
+      "description": "Wondering if your Fitbit or Apple Watch is giving you good sleep data? Here's how wearables compare with clinical sleep studies and when their numbers matter.",
+      "url": "https://www.engadget.com/2329616/fitbit-apple-watch-sleep-tracker-accuracy-study/",
+      "source": "Engadget",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
+      "category": "News",
+      "image": "https://www.engadget.com/img/gallery/the-accuracy-of-fitbit-apple-watch-and-other-sleep-trackers-might-surprise-you/l-intro-1795637185.jpg"
+    },
+    {
+      "title": "The AI fragmentation tax: why disconnected infrastructure is costing enterprises",
+      "description": "The AI fragmentation tax is emerging as an obstacle to moving AI applications into production, as enterprises grapple with the complexity of connecting models, hardware and agents across disparate tools. The shift from cloud-native to AI-native operations is creating new infrastructure demands. For enterprises moving beyond early...",
+      "url": "https://siliconangle.com/2026/12/01/ai-fragmentation-tax-disconnected-infrastructure-awsreinvent/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-01T23:54:25+00:00",
+      "category": "Emerging Technology",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/IMG_6750-scaled.jpg"
+    },
+    {
+      "title": "AWS debuts new Amazon Bedrock tools for reducing inference costs",
+      "description": "Amazon Web Services Inc. today debuted a pair of tools designed to help customers reduce their inference expenses. The technologies made their debut at the cloud giant’s annual AWS re:Invent event in Las Vegas. The Amazon.com Inc. unit also introduced new cloud services, an open-source large language model and its latest chips. Both of AWS’ […]...",
+      "url": "https://siliconangle.com/2026/12/01/aws-debuts-new-amazon-bedrock-tools-for-reducing-inference-costs/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-01T23:49:40+00:00",
+      "category": "Industry & Business",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/AWS.png"
+    },
+    {
+      "title": "NVIDIA shrinks 108-chip Vera Rubin system to one-third size for SpaceX satellites",
+      "description": "NVIDIA is adapting its powerful Vera Rubin computing architecture for use aboard SpaceX satellites, bringing...",
+      "url": "https://interestingengineering.com/ai-robotics/nvidia-spacex-kyber-galaxy-orbital-data-centers",
+      "source": "Interesting Engineering",
+      "publishedAt": "2026-12-01T23:49:06+00:00",
+      "category": "Innovation",
+      "image": ""
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "description": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-01T23:45:58+00:00",
+      "category": "Industry & Business",
+      "image": ""
+    },
+    {
+      "title": "The Trainium4 choo-choo is still rolling down the track, with bigger promises than before",
+      "description": "AWS boss promises faster Trainium4, HBM-less accelerators to challenge Groq, Cerebras",
+      "url": "https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830",
+      "source": "The Register",
+      "publishedAt": "2026-12-01T23:43:48+00:00",
+      "category": "News",
+      "image": "https://image.theregister.com/?imageId=5313843&width=800"
+    },
+    {
+      "title": "Biofortified corn shows promise for improving nutrition and gut health",
+      "description": "A new study co-led by Cornell in collaboration with the Institute of Nutrition of Central America and Panama suggests that breeding corn with higher zinc content could help malnourished people to better absorb the essential mineral and may also offer a model for larger trials.",
+      "url": "https://phys.org/news/2026-12-biofortified-corn-nutrition-gut-health.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-01T23:40:03+00:00",
+      "category": "Research & Discovery",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2017/maize.jpg"
+    },
+    {
+      "title": "Momentum in agentic AI powers Box to a comfortable earnings and revenue beat",
+      "description": "Cloud content company Box Inc. topped the market’s estimates on both earnings and revenue in its third-quarter financial results today and offered bullish guidance going forward. Investors reacted positively to the report, and its stock moved higher after-hours, extending gains posted during the regular trading session. The company reported...",
+      "url": "https://siliconangle.com/2026/12/01/momentum-in-agentic-ai-powers-box-to-a-comfortable-earnings-and-revenue-beat/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-01T23:39:01+00:00",
+      "category": "Industry & Business",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/aaronlevie1-boxworks2024-scaled.jpg"
+    },
+    {
+      "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+      "description": "Security safeguards were disabled for the test, but the models are evolving fast",
+      "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+      "source": "The Register",
+      "publishedAt": "2026-12-01T23:38:28+00:00",
+      "category": "News",
+      "image": "https://image.theregister.com/?imageId=5313851&width=800"
+    },
+    {
+      "title": "What is the purpose of the three dots on the back of your iPad?",
+      "description": "Your iPad has a hidden feature in plain sight. Learn what the three dots on the back are for and why Apple keeps including them on new models.",
+      "url": "https://www.engadget.com/2329615/purpose-of-three-dots-on-back-ipad/",
+      "source": "Engadget",
+      "publishedAt": "2026-12-01T23:30:00+00:00",
+      "category": "News",
+      "image": "https://www.engadget.com/img/gallery/what-is-the-purpose-of-the-three-dots-on-the-back-of-your-ipad/l-intro-1795633465.jpg"
+    },
+    {
+      "title": "Amazon unveils SRAM-powered chip for 5x faster inference and 10x more computing power",
+      "description": "Amazon is developing a new approach to AI computing that could significantly accelerate how quickly...",
+      "url": "https://interestingengineering.com/ai-robotics/amazon-trainium3sr-trainium4-5x-faster-inference-chips",
+      "source": "Interesting Engineering",
+      "publishedAt": "2026-12-01T23:26:55+00:00",
+      "category": "Innovation",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/download-1.jpg?w=150&h=150&crop=1"
+    },
+    {
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "description": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-01T23:25:16+00:00",
+      "category": "Industry & Business",
+      "image": ""
+    },
+    {
+      "title": "Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI",
+      "description": "Cloud data platform startup Eon.io Inc. today revealed it has raised $250 million on a $7 billion valuation to fund product development, expansion into new markets and acquisitions. Founded in 2024, Eon offers software that is designed to track what data a company has, protect that data and make it available for artificial intelligence...",
+      "url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-01T23:22:50+00:00",
+      "category": "Industry & Business",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/eon.png"
+    },
+    {
+      "title": "The Best Samsung Phones of 2026: Ultra, Fold, Budget",
+      "description": "From flagship and budget to flipping and folding, Samsung’s Galaxy range spans the breadth of the smartphone cosmos. WIRED’s here to help you choose.",
+      "url": "https://www.wired.com/gallery/best-samsung-phones/",
+      "source": "WIRED",
+      "publishedAt": "2026-12-01T23:00:00+00:00",
+      "category": "News",
+      "image": "https://media.wired.com/photos/6ab2d5c26c487a05d975772b/master/pass/Samsung%20Galaxy%20S26%20and%20S26+%20SOURCE%20Julian%20Chokkattu.jpg"
+    },
+    {
+      "title": "What the blinking white light means on your Apple TV 4K",
+      "description": "A blinking white light on your Apple TV 4K can be harmless or a sign of trouble. Here's how to read it and what to try when your box stalls.",
+      "url": "https://www.engadget.com/2329614/apple-tv-4k-blinking-white-light-meaning/",
+      "source": "Engadget",
+      "publishedAt": "2026-12-01T23:00:00+00:00",
+      "category": "News",
+      "image": "https://www.engadget.com/img/gallery/what-the-blinking-white-light-means-on-your-apple-tv-4k/l-intro-1795631886.jpg"
+    },
+    {
+      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+      "description": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+      "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-01T23:00:00+00:00",
+      "category": "Industry & Business",
+      "image": ""
+    },
+    {
+      "title": "Congress passed a giant infrastructure bill",
+      "description": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb rising utility bills, but […]",
+      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "source": "The Verge",
+      "publishedAt": "2026-12-01T22:59:01+00:00",
+      "category": "Policy & Regulation",
+      "image": ""
+    },
+    {
+      "title": "TerraFirma raises $290M at a $2.9B valuation to expand its robotic construction fleet",
+      "description": "Robotic construction startup TerraFirma Inc. today announced that it has raised $290 million in new funding on a $2.9 billion valuation, less than five months after its last raise. The funding is intended to help the Austin-based company expand its robotic fleet, add new equipment types and take on larger public and private projects. TerraFirma...",
+      "url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-01T22:54:22+00:00",
+      "category": "Industry & Business",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/terrafirma.png"
+    },
+    {
+      "title": "Jensen Huang’s congressional gauntlet is just getting started",
+      "description": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to...",
+      "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+      "source": "The Verge",
+      "publishedAt": "2026-12-01T22:53:54+00:00",
+      "category": "News",
+      "image": ""
+    },
+    {
+      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+      "description": "The FAA head flagged a tech issue without committing to a better process.",
+      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-01T22:51:08+00:00",
+      "category": "News",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Bryan-Bedford-FAA-1152x648.jpg"
+    },
+    {
+      "title": "Itch.io announces indie game festival after Steam cancellation",
+      "description": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a way for players to get […]",
+      "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+      "source": "The Verge",
+      "publishedAt": "2026-12-01T22:30:58+00:00",
+      "category": "News",
+      "image": ""
+    },
+    {
+      "title": "The Best Google Pixel Phones of 2026: Comparison, Features, and Accessories",
+      "description": "Let us help you choose the right Pixel phone. Plus, check out our Pixel accessory recommendations and smart software tricks to try.",
+      "url": "https://www.wired.com/story/best-google-pixel-phone/",
+      "source": "WIRED",
+      "publishedAt": "2026-12-01T22:30:00+00:00",
+      "category": "News",
+      "image": "https://media.wired.com/photos/6a8f54c95dbdac47bfcee2f9/master/pass/Best-Pixel-Phones-.jpg"
+    },
+    {
+      "title": "Okta shares fall as soft fourth-quarter profit forecast overshadows third-quarter beat",
+      "description": "Shares of identity security company Okta Inc. fell more than 8% in late trading today as a softer-than-expected fourth-quarter profit forecast overshadowed a third-quarter earnings beat and a higher full-year outlook. For the quarter that ended on Oct. 31, Okta reported adjusted earnings per share of $1.04, up 27% from 82 cents in the same […]...",
+      "url": "https://siliconangle.com/2026/12/01/okta-shares-fall-as-soft-fourth-quarter-profit-forecast-overshadows-third-quarter-beat/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-01T22:26:22+00:00",
+      "category": "Industry & Business",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2019/10/okta.png"
+    },
+    {
+      "title": "Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers",
+      "description": "The world’s largest cloud computing provider has declared it has a new customer – artificial intelligence agents – and it’s building architecture around this emerging group of super users. This was the central theme at AWS re:Invent in Las Vegas today as Amazon Web Services Inc. unveiled new tools and services designed to govern autonomous […]...",
+      "url": "https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-01T22:23:00+00:00",
+      "category": "Emerging Technology",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/aws26-garman1.png"
+    },
+    {
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "description": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "source": "The Verge",
+      "publishedAt": "2026-12-01T22:16:34+00:00",
+      "category": "Emerging Technology",
+      "image": ""
+    },
+    {
+      "title": "7 Best Android Phones of 2026, Tested and Reviewed",
+      "description": "Shopping for a phone can be an ordeal. That’s why we’ve tested almost every Android phone—from the smartest to the cheapest—to find the ones worth your money.",
+      "url": "https://www.wired.com/gallery/best-android-phones/",
+      "source": "WIRED",
+      "publishedAt": "2026-12-01T22:00:00+00:00",
+      "category": "News",
+      "image": "https://media.wired.com/photos/6aa9ffc8437d012462128810/master/pass/Google%20Pixel%2010a%20SOURCE%20Julian%20Chokkattu.jpg"
+    },
+    {
+      "title": "Robert Pattinson is the new James Bond, and we think it's high time that 007 went back to space with a 'Moonraker' reboot",
+      "description": "Hand over the keys to the Aston Martin and shake that martini, because Robert Pattinson is our new James Bond. The Hollywood star is set to join director Denis Villeneuve in the latest reboot of the decades-long spy franchise. \"Peaky Blinders\" creator Steven Knight is handling script duties, but it remains unknown at the time of writing if this...",
+      "url": "https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot",
+      "source": "Space.com",
+      "publishedAt": "2026-12-01T22:00:00+00:00",
+      "category": "Emerging Technology",
+      "image": "https://cdn.mos.cms.futurecdn.net/YSUtY2jRE36Ei6norBsKP7-1920-80.jpg"
+    },
+    {
+      "title": "Purpose-built chatbot debunks conspiracy theories",
+      "description": "In 2020, conspiracy theories that 5G cell towers were secretly spreading the coronavirus led to widespread panic and scores of arson attacks against telecommunications infrastructure across Europe and North America. The claims proved false, but the damage was done. Researchers from Cornell University, the Massachusetts Institute of Technology...",
+      "url": "https://newatlas.com/ai-humanoids/debunkbot-chatbot-debunks-conspiracy-theories/",
+      "source": "New Atlas",
+      "publishedAt": "2026-12-01T22:00:00+00:00",
+      "category": "Emerging Technology",
+      "image": "https://assets.newatlas.com/dims4/default/4f7f45d/2147483647/strip/true/crop/6240x4160+0+0/resize/1440x960!/format/webp/quality/90/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd2%2Fb2%2F3614145a424da51086a4fe188d0a%2Fyoung-man-wearing-aluminum-cap-depositphotos-443903352-xl.jpg"
+    },
+    {
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "description": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-01T21:59:05+00:00",
+      "category": "Updates & Patches",
+      "image": ""
+    },
+    {
+      "title": "Healthcare Growth Must Balance Innovation With Patient-Centric Care: Industry Leaders",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTmgwbF9XSkxFUHZaNW1pLUtuMGRBX2xBYk95TjJ6cUFTQXVGWUw0VzBRUElIYm9fWGY1NTBBeTZaSDBUZ2tPZHZMWGM2VkpJRG9saGtjM0pSeE1LRnQ3MVoyVldiUkpqaVQ3NkVQR3VUck1tcWdodThNNG1oWG04MkhBSkpJLWtEektUaVNBeTE1NGhMTGFVMm1ZU1dsMXRKVkJaTlJzZDI3X2dqNTYtOWNydFlwekQ1RVlNazdBUkdoWlMxcUZNZnJmeDV2QQ?oc=5",
+      "source": "BW Healthcare World",
+      "publishedAt": "2026-12-01T21:50:08+00:00",
+      "category": "Innovation",
+      "image": ""
+    },
+    {
+      "title": "**2027 Platinum Trends: Key Insights and Market Shifts**",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tRWJQVXBFenVGRG9IVEpybXB6VlpuNjJnRElmeGhoMjRwYjhSd2Q5Z0Uxc0tzVEFkelJzNFRNQ0Z1YkNidDM2OVhwVjJSYlNoX29qQXVjdw?oc=5",
+      "source": "Investing News Network",
+      "publishedAt": "2026-12-01T21:41:58+00:00",
+      "category": "Trends & Forecasts",
+      "image": ""
+    },
+    {
+      "title": "Scientists use AI to make alcohol-free beer, wine and gin taste more like the real thing",
+      "description": "A team of Belgian scientists used artificial intelligence to uncover the flavor \"recipe\" behind alcohol's body, aroma and warming sensation. Their tailored blends could help create tastier zero- and low-alcohol drinks that deliver more of the experience consumers expect.",
+      "url": "https://phys.org/news/2026-12-scientists-ai-alcohol-free-beer.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-01T21:40:08+00:00",
+      "category": "Research & Discovery",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/wine-2.jpg"
+    },
+    {
+      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+      "description": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
+      "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-01T21:34:28+00:00",
+      "category": "Industry & Business",
+      "image": ""
+    },
+    {
+      "title": "Best Buy is selling physical movies in stores again",
+      "description": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling Blu-ray films like The Odyssey on its website and in its stores, and Best Buy CEO Jason Bonfig […]",
+      "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+      "source": "The Verge",
+      "publishedAt": "2026-12-01T21:33:49+00:00",
+      "category": "News",
+      "image": ""
+    },
+    {
+      "title": "Canada Spots AI Threats to Government Networks",
+      "description": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
+      "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+      "source": "Dark Reading",
+      "publishedAt": "2026-12-01T21:33:10+00:00",
+      "category": "Policy & Regulation",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9abed01b4391201/6b0f31bc1c4dde58ed056596/canadacyber_ADragan_shutterstock.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "description": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-01T21:31:12+00:00",
+      "category": "Industry & Business",
+      "image": ""
+    },
+    {
+      "title": "Underwater robot repairs ships 328 feet deep, runs for 17 hours on a single charge",
+      "description": "An underwater robot invented by scientists in Germany could potentially inspect and repair ship hulls...",
+      "url": "https://interestingengineering.com/ai-robotics/underwater-robot-repairs-ships",
+      "source": "Interesting Engineering",
+      "publishedAt": "2026-12-01T21:30:59+00:00",
+      "category": "Emerging Technology",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/zbvm-s87sye.jpg"
+    },
+    {
+      "title": "Google's push for AI in schools sparks class action suit from parents",
+      "description": "It's the latest protest against the company baking AI features into its search tools.",
+      "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
+      "source": "Engadget",
+      "publishedAt": "2026-12-01T21:25:31+00:00",
+      "category": "Emerging Technology",
+      "image": "https://www.engadget.com/img/gallery/googles-push-for-ai-in-schools-sparks-class-action-suit-from-parents/l-intro-1796160217.jpg"
+    },
+    {
+      "title": "Nvidia previews new Nemotron reasoning, decision models",
+      "description": "Nvidia Corp. plans to open-source a set of artificial intelligence models optimized for knowledge work and cost-sensitive tasks. The chip giant previewed the algorithms today at its GTC DC event in Washington, D.C. Nvidia’s new flagship open-source model family is called Nemotron 4. The company plans to release the first algorithm in the...",
+      "url": "https://siliconangle.com/2026/12/01/nvidia-previews-new-nemotron-reasoning-decision-models/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-01T21:25:09+00:00",
+      "category": "Industry & Business",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/NVIDIA-Open-Models-Advance-Frontier.png"
+    },
+    {
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "description": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-01T21:21:33+00:00",
+      "category": "Emerging Technology",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Spectrum-Super-Heavy-2-C-Isar-Aerospace-1152x648-1796158205.jpg"
+    },
+    {
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "description": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-01T21:21:29+00:00",
+      "category": "Emerging Technology",
+      "image": ""
+    },
+    {
+      "title": "YouTube Recap is back, and goes all the way to 2020 – how to see yours",
+      "description": "YouTube Recap now includes music, videos, podcasts, Shorts, and more. We break down how to find yours.",
+      "url": "https://www.zdnet.com/tech/youtube-recap-2026/",
+      "source": "ZDNet",
+      "publishedAt": "2026-12-01T21:19:30+00:00",
+      "category": "News",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Untitled-Design-22.jpg"
+    },
+    {
+      "title": "USN-9367-1: zvbi vulnerabilities",
+      "description": "It was discovered that zvbi incorrectly handled memory when processing user input. An attacker could possibly use this issue to cause a denial of service or execute arbitrary code. (CVE-2025-2173, CVE-2025-2174, CVE-2025-2175, CVE-2025-2176, CVE-2025-2177)",
+      "url": "https://ubuntu.com/security/notices/USN-9367-1",
+      "source": "Ubuntu Security Notices",
+      "publishedAt": "2026-12-01T21:13:47+00:00",
+      "category": "Threats",
+      "image": ""
+    },
+    {
+      "title": "USN-9366-1: USBGuard vulnerability",
+      "description": "It was discovered that USBGuard did not properly restrict access to its D-Bus interface. On systems running the usbguard-dbus daemon, a local attacker could possibly use this issue to allow all USB devices to be connected.",
+      "url": "https://ubuntu.com/security/notices/USN-9366-1",
+      "source": "Ubuntu Security Notices",
+      "publishedAt": "2026-12-01T21:13:37+00:00",
+      "category": "Threats",
+      "image": ""
+    },
+    {
+      "title": "USN-9365-1: The Sleuth Kit vulnerabilities",
+      "description": "It was discovered that The Sleuth Kit incorrectly handled certain DOS partition tables in disk images, leading to infinite recursion. An attacker could possibly use this issue to cause The Sleuth Kit to crash, resulting in a denial of service. This issue only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS. (CVE-2017-13756) It was discovered...",
+      "url": "https://ubuntu.com/security/notices/USN-9365-1",
+      "source": "Ubuntu Security Notices",
+      "publishedAt": "2026-12-01T21:13:17+00:00",
+      "category": "Threats",
+      "image": ""
+    },
+    {
+      "title": "USN-9364-1: rubyzip vulnerabilities",
+      "description": "It was discovered that rubyzip did not properly validate file paths in ZIP archives. If a user or automated system were tricked into extracting a specially crafted ZIP archive, an attacker could possibly use this issue to write arbitrary files outside the destination directory. (CVE-2017-5946) It was discovered that rubyzip did not properly...",
+      "url": "https://ubuntu.com/security/notices/USN-9364-1",
+      "source": "Ubuntu Security Notices",
+      "publishedAt": "2026-12-01T21:12:30+00:00",
+      "category": "Threats",
+      "image": ""
+    },
+    {
+      "title": "USN-9363-1: Nokogiri vulnerabilities",
+      "description": "It was discovered that Nokogiri used an inefficient regular expression when detecting the encoding of HTML documents. An attacker could possibly use this issue to cause Nokogiri to consume excessive resources, leading to a denial of service. (CVE-2022-24836) It was discovered that Nokogiri incorrectly checked the bounds of indexes into node...",
+      "url": "https://ubuntu.com/security/notices/USN-9363-1",
+      "source": "Ubuntu Security Notices",
+      "publishedAt": "2026-12-01T21:12:19+00:00",
+      "category": "Threats",
+      "image": ""
+    },
+    {
+      "title": "USN-9362-1: rtpengine vulnerability",
+      "description": "It was discovered that rtpengine did not properly validate the source of RTP packets when learning media endpoints. A remote attacker could possibly use this issue to inject or intercept RTP and SRTP media streams.",
+      "url": "https://ubuntu.com/security/notices/USN-9362-1",
+      "source": "Ubuntu Security Notices",
+      "publishedAt": "2026-12-01T21:11:29+00:00",
+      "category": "Threats",
+      "image": ""
+    },
+    {
+      "title": "USN-9361-1: qBittorrent vulnerabilities",
+      "description": "It was discovered that the Web UI in qBittorrent did not properly escape certain values. A remote attacker could possibly use this issue to perform cross-site scripting attacks. This issue only affected Ubuntu 16.04 LTS. (CVE-2017-6503) It was discovered that the Web UI in qBittorrent did not set the X-Frame-Options header. A remote attacker...",
+      "url": "https://ubuntu.com/security/notices/USN-9361-1",
+      "source": "Ubuntu Security Notices",
+      "publishedAt": "2026-12-01T21:11:18+00:00",
+      "category": "Threats",
+      "image": ""
+    },
+    {
+      "title": "USN-9360-1: pgpdump vulnerability",
+      "description": "It was discovered that pgpdump incorrectly handled certain inputs, which could result in an infinite loop. An attacker could possibly use this issue to cause pgpdump to use excessive resources, leading to a denial of service.",
+      "url": "https://ubuntu.com/security/notices/USN-9360-1",
+      "source": "Ubuntu Security Notices",
+      "publishedAt": "2026-12-01T21:10:59+00:00",
+      "category": "Threats",
+      "image": ""
+    },
+    {
+      "title": "USN-9359-1: pgAgent vulnerability",
+      "description": "It was discovered that pgAgent used an insufficiently seeded random number generator when creating the temporary directory for batch job scripts. A local attacker could possibly use this issue to pre-create the directory and prevent pgAgent from running jobs, resulting in a denial of service.",
+      "url": "https://ubuntu.com/security/notices/USN-9359-1",
+      "source": "Ubuntu Security Notices",
+      "publishedAt": "2026-12-01T21:10:47+00:00",
+      "category": "Threats",
+      "image": ""
+    },
+    {
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "description": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "publishedAt": "2026-12-01T21:10:26+00:00",
+      "category": "News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
+    },
+    {
+      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+      "description": "Xerox is making new QR code stickers for the affected devices in the UK.",
+      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-01T21:10:04+00:00",
+      "category": "News",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/05/GettyImages-137777046-1024x648.jpg"
+    },
+    {
+      "title": "USN-9358-1: Apache Log4cxx vulnerabilities",
+      "description": "It was discovered that Apache Log4cxx did not properly escape logger names when using HTMLLayout. If an application used untrusted data as a logger name, an attacker could possibly use this issue to perform cross-site scripting attacks when a user viewed the generated HTML log file. (CVE-2025-54812) It was discovered that Apache Log4cxx did not...",
+      "url": "https://ubuntu.com/security/notices/USN-9358-1",
+      "source": "Ubuntu Security Notices",
+      "publishedAt": "2026-12-01T21:10:04+00:00",
+      "category": "Threats",
+      "image": ""
+    },
+    {
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "description": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "source": "Dark Reading",
+      "publishedAt": "2026-12-01T21:09:18+00:00",
+      "category": "Emerging Technology",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1f03b9fd05f9d1e5/6b0f20f4b1f718a405f0bd5c/honey_pot-da-kuk-GettyImages-1144653107.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "description": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and...",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "source": "The Verge",
+      "publishedAt": "2026-12-01T21:07:43+00:00",
+      "category": "Policy & Regulation",
+      "image": ""
+    },
+    {
+      "title": "Everything to Know About the Earthquakes That Shook California, Alaska, and Mexico",
+      "description": "While it might seem too weird for the recent run of tremors to be a coincidence, the faults that shifted are too far apart to be related.",
+      "url": "https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/",
+      "source": "WIRED",
+      "publishedAt": "2026-12-01T21:05:19+00:00",
+      "category": "News",
+      "image": "https://media.wired.com/photos/6b0dcdc3af8baa2bb35af394/master/pass/Everything-to-Know-About-Earthquakes-That-Shook-California-Alaska-Mexico-2307096930.jpg"
+    },
+    {
+      "title": "At GTC DC, Nvidia takes aim at AI’s bottlenecks beyond the chip",
+      "description": "Nvidia Corp. came to Washington for GTC DC this week with a theme that was a little different for a company that rose to prominence on its chips. GTC DC highlighted that silicon is no longer what holds artificial intelligence back. The limits now are time, skilled labor, power and trust, and nearly everything announced […] The post At GTC DC,...",
+      "url": "https://siliconangle.com/2026/12/01/at-gtc-dc-nvidia-takes-aim-at-ais-bottlenecks-beyond-the-chip/",
+      "source": "SiliconANGLE",
+      "publishedAt": "2026-12-01T21:03:10+00:00",
+      "category": "Emerging Technology",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-2026-12-01-at-12.57.28-PM.png"
+    },
+    {
+      "title": "Nvidia signs on to Elon Musk’s space datacenter pipe dream",
+      "description": "Getting GPUs into orbit may be the easy part",
+      "url": "https://www.theregister.com/off-prem/2026/12/01/nvidia-signs-on-to-elon-musks-space-datacenter-pipe-dream/5313789",
+      "source": "The Register",
+      "publishedAt": "2026-12-01T21:02:49+00:00",
+      "category": "News",
+      "image": "https://image.theregister.com/?imageId=5313792&width=800"
+    },
+    {
+      "title": "Amazon’s 1.1-trillion-parameter Ergo beats GPT-5.5 by 18% in internal coding benchmark",
+      "description": "Amazon has introduced Ergo, a 1.1-trillion-parameter mixture-of-experts model designed for software development, enterprise automation, and...",
+      "url": "https://interestingengineering.com/ai-robotics/amazon-ergo-1-1-trillion-parameter-open-model",
+      "source": "Interesting Engineering",
+      "publishedAt": "2026-12-01T21:02:25+00:00",
+      "category": "Innovation",
+      "image": ""
+    },
+    {
+      "title": "Making cement in seconds just needs a really big microwave",
+      "description": "Approach can also recycle material from ground-up concrete.",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-01T21:01:18+00:00",
+      "category": "News",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1298550205-1152x648.jpg"
+    },
+    {
+      "title": "A 3D Printed Microscope Stage For Accurate Motion",
+      "description": "Let’s say you’re looking at something through a microscope. You might want to move it to look at a different part of the sample, but it can be tough to …read more",
+      "url": "https://hackaday.com/2026/12/01/a-3d-printed-microscope-stage-for-accurate-motion/",
+      "source": "Hackaday",
+      "publishedAt": "2026-12-01T21:00:57+00:00",
+      "category": "Innovation",
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/nema11-precision-stage-e1796085155944.jpg"
+    },
+    {
+      "title": "3 unexpected devices you can run off a 10,000mAh power bank",
+      "description": "Power banks can keep a lot of devices charged that you might not even think about at first, so it's wise to keep one handy.",
+      "url": "https://www.engadget.com/2329592/unexpected-devices-run-off-10000-mah-power-bank/",
+      "source": "Engadget",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "category": "News",
+      "image": "https://www.engadget.com/img/gallery/4-unexpected-devices-you-can-run-off-a-10000mah-power-bank/l-intro-1795631945.jpg"
+    },
+    {
+      "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
+      "description": "We just got our first look at the hardware that will do the thinking for SpaceX's AI satellites. On Tuesday (Dec. 1), chip designer NVIDIA unveiled a platform called NVIDIA Space Computing. The heart of the new system is NVIDIA Kyber Galaxy, a space-rated AI server rack co-designed with SpaceX , which will integrate it into its Starmind...",
+      "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+      "source": "Space.com",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "category": "Emerging Technology",
+      "image": "https://cdn.mos.cms.futurecdn.net/BFhutcJCHfriKAj7f9RgEF-1920-80.jpg"
+    },
+    {
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "description": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-01T20:50:04+00:00",
+      "category": "Emerging Technology",
+      "image": ""
+    },
+    {
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "description": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "source": "The Verge",
+      "publishedAt": "2026-12-01T20:46:41+00:00",
+      "category": "Emerging Technology",
+      "image": ""
+    },
+    {
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "description": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "source": "WIRED",
+      "publishedAt": "2026-12-01T20:42:45+00:00",
+      "category": "News",
+      "image": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/master/pass/Science_Elonneuralink_v3.jpg"
+    },
+    {
+      "title": "A New Tactic for Copyright Trolls Emerges",
+      "description": "It's already trivially easy to use copyright to censor critical speech. Copyright claims, either under the DMCA or through company policies like YouTube’s ContentID, provide a shortcut way to remove any content—true, parody, or simply opinion—that an institution, corporation, or public figure finds objectionable. Doing so is an assault on the...",
+      "url": "https://www.eff.org/deeplinks/2026/12/new-tactic-copyright-trolls-emerges",
+      "source": "EFF",
+      "publishedAt": "2026-12-01T20:39:48+00:00",
+      "category": "Policy & Regulation",
+      "image": "https://www.eff.org/files/banner_library/copyright-trolls.jpg"
+    },
     {
       "title": "Gruesome feeding behavior of deep-sea anglerfish captured for first time",
       "description": "One of the ocean’s most terrifying-looking predators has an appropriately frightening eating habit",
@@ -63,9 +945,18 @@
       "image": ""
     },
     {
+      "title": "Pakistan Directs Netflix To Block Indian Content In Tit-For-Tat",
+      "description": "The Pakistan Telecommunication Authority (PTA) has asked Netflix to suspend Indian-origin content in Pakistan. This comes days after Indian officials…",
+      "url": "https://inc42.com/buzz/pakistan-directs-netflix-to-block-indian-content-in-tit-for-tat/",
+      "source": "Inc42",
+      "publishedAt": "2026-12-01T20:35:23+00:00",
+      "category": "Industry & Business",
+      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/netflix-India-featured.png"
+    },
+    {
       "title": "Tech Life",
       "description": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "publishedAt": "2026-12-01T20:30:00+00:00",
       "category": "News",
@@ -108,6 +999,33 @@
       "image": ""
     },
     {
+      "title": "Chrome for Android Update",
+      "description": "Hi, everyone! We've just released Chrome 158 (158.0.8127.107) for Android. It'll become available on Google Play over the next few days. This release includes stability and performance improvements. You can see a full list of the changes in the Git log . If you find a new issue, please let us know by filing a bug . Android releases contain the...",
+      "url": "http://chromereleases.googleblog.com/2026/12/chrome-for-android-update.html",
+      "source": "Chrome Releases",
+      "publishedAt": "2026-12-01T20:15:49.383000+00:00",
+      "category": "Updates & Patches",
+      "image": ""
+    },
+    {
+      "title": "Extended Stable Update for Desktop",
+      "description": "The Extended Stable channel has been updated to 156.0.8078.129 for Windows and Mac, which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log . Security Fixes Note: Access to bug details and links may be kept restricted until a majority of users are updated with a fix. We will also retain...",
+      "url": "http://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop.html",
+      "source": "Chrome Releases",
+      "publishedAt": "2026-12-01T20:13:53.914000+00:00",
+      "category": "Updates & Patches",
+      "image": ""
+    },
+    {
+      "title": "Stable Channel Update for Desktop",
+      "description": "The Stable channel has been updated to 158.0.8127.107/.108 for Windows and Mac and 158.0.8127.107 to Linux which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log . Security Fixes and Rewards Note: Access to bug details and links may be kept restricted until a majority of users are updated...",
+      "url": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+      "source": "Chrome Releases",
+      "publishedAt": "2026-12-01T20:13:50.179000+00:00",
+      "category": "Updates & Patches",
+      "image": ""
+    },
+    {
       "title": "Meta’s Muse Charm is officially on sale",
       "description": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
       "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
@@ -126,22 +1044,13 @@
       "image": "https://assets.newatlas.com/dims4/default/7169985/2147483647/strip/true/crop/1200x800+0+0/resize/1200x800!/format/webp/quality/90/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Faf%2F8f%2Fc13389bc44a18e0264b93e8155ae%2Fthe-beautifully-crafted-morph-is-a-flashlight-at-its-core-but-its-also-a-compact-multitool-for-the-outdoors.jpg"
     },
     {
-      "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
-      "description": "The US National Weather Service says some areas could get a month's worth of rain in just 24 hours.",
-      "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "publishedAt": "2026-12-01T20:00:58+00:00",
-      "category": "News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85a5/live/b1e53ec0-edc4-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "110 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
-      "description": "It's not too late to shop the best Cyber Monday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
-      "url": "https://www.wired.com/story/best-cyber-monday-deals-12-1-2026/",
-      "source": "WIRED",
-      "publishedAt": "2026-12-01T20:00:15+00:00",
-      "category": "News",
-      "image": "https://media.wired.com/photos/6b0c76e902df06f95ea961ec/master/pass/cyber%20monday%20deals.png"
+      "title": "NASA Launches Foundation Model to Support Medical Research",
+      "description": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "source": "NASA",
+      "publishedAt": "2026-12-01T20:00:48+00:00",
+      "category": "Research & Discovery",
+      "image": ""
     },
     {
       "title": "Women's work was more than housework and paid employment",
@@ -216,6 +1125,15 @@
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/AWS-re-Invent-2026.jpg"
     },
     {
+      "title": "Beta Channel Update for ChromeOS / ChromeOS Flex",
+      "description": "The Beta channel is being updated to OS version 16883.23.0 (Browser version 159.0.8154.54) for most ChromeOS devices. If you find new issues, please let us know one of the following ways: File a bug Visit our ChromeOS communities General: Chromebook Help Community Beta Specific: ChromeOS Beta Help Community Report an issue or send feedback on...",
+      "url": "http://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos.html",
+      "source": "Chrome Releases",
+      "publishedAt": "2026-12-01T19:44:01.208000+00:00",
+      "category": "Updates & Patches",
+      "image": ""
+    },
+    {
       "title": "CrowdStrike Stock Is Up 100% This Year. Time to Start Taking Profits?",
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbUNrcnZTQUVabGVUeFM0OHdiM25OZ1BHcVpoWUY5VjBwSXo1Sm5IMHdaeVFZdTNQWUlSTEpGVVRncXNlXzV6dzE2ZHZveWxrYXh2dDVYVWNMNzlicTZXdEtORVIzcUVHVGlFeVdJNVljM2F2YTlOdk84blhDeDFXVjVyUEJjNWxYUDY5T043azRyUUpXWmxGQ3J3Qzl3WXN4OExvUURkdXlHY1o5T3g0?oc=5",
@@ -232,15 +1150,6 @@
       "publishedAt": "2026-12-01T19:40:10+00:00",
       "category": "Innovation",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/bifunctional-oxygen-el.jpg"
-    },
-    {
-      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-      "description": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, […]",
-      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-      "source": "The Verge",
-      "publishedAt": "2026-12-01T19:39:34+00:00",
-      "category": "News",
-      "image": ""
     },
     {
       "title": "AI data startup Eon raises $250M at $7B valuation",
@@ -279,33 +1188,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg"
     },
     {
-      "title": "Water Monitoring With Edge AI",
-      "description": "Water! If you’re drinking it, bathing in it, or putting it on your crops, you probably want to make sure it is of acceptable quality. WaterLens from [Thomas Vikström] is …read more",
-      "url": "https://hackaday.com/2026/12/01/water-monitoring-with-edge-ai/",
-      "source": "Hackaday",
-      "publishedAt": "2026-12-01T19:30:36+00:00",
-      "category": "Emerging Technology",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/YLzlVnkGWw-e1796083827328.avif"
-    },
-    {
-      "title": "Here's what your old phone can still do without a SIM card",
-      "description": "An old phone with no SIM still has plenty of life. Here are several things you can use a phone for even with no cellular plan.",
-      "url": "https://www.engadget.com/2329590/old-phone-without-sim-card-uses/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-01T19:30:00+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/heres-what-your-old-phone-can-still-do-without-a-sim-card/l-intro-1795632531.jpg"
-    },
-    {
-      "title": "On this day in space! Dec. 1, 2013: China launches its 1st moon rover Yutu on Chang'e-3 lunar landing mission",
-      "description": "On Dec. 1, 2013 Eastern Time, China launched its first-ever mission to land a rover on the moon. With the Yutu rover on board, the Chang'e 3 moon lander lifted off from the Xichang Satellite Launch Center on a modified Long March 3B rocket. (While it was Dec. 1 ET, it was Dec. 2 local time in China.) The mission was named after the Chang'e, the...",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-1-2026",
-      "source": "Space.com",
-      "publishedAt": "2026-12-01T19:29:31+00:00",
-      "category": "Emerging Technology",
-      "image": "https://cdn.mos.cms.futurecdn.net/gZUZ4fEr4Waci5tFgBmgWV-1920-80.jpg"
-    },
-    {
       "title": "Ukraine strikes 16 Russian launchers, Moscow builds ballistic missile every five hours",
       "description": "Ukraine has carried out 16 strikes on Russian Iskander and S-400 missiles in recent months,...",
       "url": "https://interestingengineering.com/military/ukraine-russia-missile-launchers-air-attacks",
@@ -315,21 +1197,12 @@
       "image": ""
     },
     {
-      "title": "Why Grok Bot and other AI assistants need a new kind of antivirus",
-      "description": "Personal AI assistants such as Grok Bot are moving onto consumers’ phones and into their browsers, and they carry a new class of security risk with them. Antivirus software built for the last era of computing was never designed to police agents that act on a user’s behalf. Hackers now have fresh targets in the […] The post Why Grok Bot and...",
-      "url": "https://siliconangle.com/2026/12/01/grok-bot-security-gen-digital-eyes-antivirus-ai-assistants-awsreinvent/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-01T19:25:33+00:00",
-      "category": "Emerging Technology",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Howie-Xu-chief-AI-and-innovation-officer-of-Gen-Digital-Inc.-AWS-re-Invent-2026.jpg"
-    },
-    {
-      "title": "Wrapped 2026: the annual app recaps are back again",
-      "description": "It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up the trend with its annual Wrapped recap, many other apps have joined in with shareable yearly summaries of their own. […]",
-      "url": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
-      "source": "The Verge",
-      "publishedAt": "2026-12-01T19:17:51+00:00",
-      "category": "News",
+      "title": "High-Nickel NCM Precursor Powder Market To 2035: Long-Range EV Demand Supports Growth - News and Statistics",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSkRzaHAwdndVdWFlMkFXazFfdDZrb05lb19LWWxUbWN4M0hvRVpYUkZSWjlfb1o5VEMydlcxOUJrWTJuLWhMN2hTSHJnaXBHOWl2U1NiSjVYSUZQbFl1RzN4X2l5Y2FZaVowX2RGdjZSSWEwc0xZeGN0MFN0Y2p0bmNwU3o4VWVlaS1LejBmZndCLWlsbTB4Qk92Vm52SXBIMTN4dmZ6UVNsVHVkRE1BOFhBOUZzb2ZW?oc=5",
+      "source": "IndexBox",
+      "publishedAt": "2026-12-01T19:21:04+00:00",
+      "category": "Trends & Forecasts",
       "image": ""
     },
     {
@@ -351,24 +1224,6 @@
       "image": "https://image.theregister.com/?imageId=256660&width=800"
     },
     {
-      "title": "Why You Shouldn’t Let Meta’s Muse AI Agent Do Your Holiday Shopping",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTl0Y3ZSNGJXSGlSRHFLaVZGaklaZ3BDaWJxaTNSZ0RqUmpJRFN4eXZmS01QZWlQczlDWV9JWWNRMTlkelByemJweEpxWTVZSTdMYkdmWXdLdmdtNG1RYlBPNmVfUU1oYVM2aFQ1NXN1aHk5SW9BZVY4dDNSVGlXOXVxa0o0S2xqYm1GdGFZQUJVUzROaFZDN2RoSGxfeThrZURmTm1sZ2Q5SnRVa1lR?oc=5",
-      "source": "CNET",
-      "publishedAt": "2026-12-01T19:10:12+00:00",
-      "category": "Emerging Technology",
-      "image": ""
-    },
-    {
-      "title": "Your email may be read by an AI agent instead of a human. Should you write for the machine?",
-      "description": "Over the past few months, my work inbox has had a glow-up. Emails are more polished, and typos are gone. Colleagues who once misspelled their own names in a rushed sign-off now send long, well-organized messages with bullet points, bold headings and flawless punctuation.",
-      "url": "https://techxplore.com/news/2026-12-email-ai-agent-human-machine.html",
-      "source": "Phys.org Technology",
-      "publishedAt": "2026-12-01T19:10:02+00:00",
-      "category": "Emerging Technology",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2019/1-email.jpg"
-    },
-    {
       "title": "Android’s December update can tap to share Google Photos and turn ASL into text",
       "description": "When Google announced the Pixel 11 series in August, it also introduced a new accessibility feature called sign-to-text that uses the phone's camera to translate American Sign Language into text in real time as an alternative to typing or dictation. The feature has been exclusive to the Pixel 11 lineup, but through an update to […]",
       "url": "https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl",
@@ -376,33 +1231,6 @@
       "publishedAt": "2026-12-01T19:09:31+00:00",
       "category": "Updates & Patches",
       "image": ""
-    },
-    {
-      "title": "December's Android Drop brings Tap to Share and ASL transcription to more devices",
-      "description": "The latest Android 17 updates include lock-screen and Gemini controls for hearing aids.",
-      "url": "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-01T19:08:38+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/l-intro-1796152081.jpg"
-    },
-    {
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "description": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "publishedAt": "2026-12-01T19:04:12+00:00",
-      "category": "News",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
-    },
-    {
-      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
-      "description": "New features are rolling out on Android starting today.",
-      "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-01T19:00:41+00:00",
-      "category": "News",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0.-Header-1152x648.jpg"
     },
     {
       "title": "The Great Atom Debate has been raging since ancient Greece",
@@ -414,42 +1242,6 @@
       "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322648681.jpg"
     },
     {
-      "title": "Why Gen Z is willing to pay good money for an old iPhone 5c",
-      "description": "The point-and-shoot retro craze is spreading to 13-year-old smartphones.",
-      "url": "https://www.engadget.com/2329588/why-gen-z-is-willing-to-pay-good-money-for-an-old-iphone-5c/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-01T19:00:00+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/why-gen-z-is-willing-to-pay-good-money-for-an-old-iphone-5c/l-intro-1795636187.jpg"
-    },
-    {
-      "title": "Venus dazzles and Mars doubles in brightness — Don't miss December's planetary show",
-      "description": "Without question, the \"Planet of the Month\" would have to be Venus. It dominates the morning sky, rising at approximately 3:30 a.m. local standard time and glowing brilliantly in a completely dark sky for some two hours before the first vestige of dawn twilight begins to brighten the eastern horizon. When it appears so high and prominent in the...",
-      "url": "https://www.space.com/stargazing/venus-dazzles-and-mars-doubles-in-brightness-dont-miss-decembers-planetary-show",
-      "source": "Space.com",
-      "publishedAt": "2026-12-01T19:00:00+00:00",
-      "category": "Emerging Technology",
-      "image": "https://cdn.mos.cms.futurecdn.net/unNuPRynkpKzDHgFLr9ZkR-1920-80.jpg"
-    },
-    {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "description": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T18:59:25+00:00",
-      "category": "Emerging Technology",
-      "image": ""
-    },
-    {
-      "title": "On the eve of a lockout, MLB is running influencer-driven pro-salary cap ads",
-      "description": "The collective bargaining agreement between Major League Baseball and the union representing the players is set to expire at 11:59PM ET tonight. In the hours leading up to the contract's end, MLB is peppering the web with ads in support of its position, at times using influencers in its messaging. MLB has proposed capping player […]",
-      "url": "https://www.theverge.com/report/1048298/mlb-union-negotiations-salary-cap-influencers-ads",
-      "source": "The Verge",
-      "publishedAt": "2026-12-01T18:54:58+00:00",
-      "category": "News",
-      "image": ""
-    },
-    {
       "title": "Harley went first, now BMW is betting big on electric dirt bikes",
       "description": "\"If you can't beat 'em, join 'em.\" Or in BMW’s case, if you can’t make them, buy them. I’m talking about BMW Motorrad, which is investing in Venna, a startup building high-performance, off-road-oriented electric motorcycles. And the timing couldn’t have been more interesting. Continue Reading Category: Motorcycles , Transport Tags: BMW Motorrad...",
       "url": "https://newatlas.com/motorcycles/bmw-venna-investment/",
@@ -459,96 +1251,6 @@
       "image": "https://assets.newatlas.com/dims4/default/0c0aaa7/2147483647/strip/true/crop/1800x1200+0+0/resize/1440x960!/format/webp/quality/90/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F04%2Fab%2F10b8cd694838829014a5c8dcb6ac%2Fbmw-venna-beteiligung-03.jpg"
     },
     {
-      "title": "Spider 30 robot scales 98-foot steel walls, carries 66 pounds across shipyards",
-      "description": "This machine, which adheres to steel thanks to magnetic soles, was showcased in the launch...",
-      "url": "https://interestingengineering.com/ai-robotics/diden-spider-30-climbing-technology-shipyards",
-      "source": "Interesting Engineering",
-      "publishedAt": "2026-12-01T18:48:33+00:00",
-      "category": "Emerging Technology",
-      "image": ""
-    },
-    {
-      "title": "Meta's Muse Charm is on sale now for $299, but you have to ask your agent to buy one",
-      "description": "The Tamagotchi-like AI device comes with a year of free cellular service.",
-      "url": "https://www.engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-have-to-ask-your-agent-to-buy-one/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-01T18:45:25+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/metas-muse-charm-is-on-sale-now-for-299-but-you-have-to-ask-your-agent-to-buy-one/l-intro-1796150692.jpg"
-    },
-    {
-      "title": "Before You Pack for the Holidays, Check These Travel Tuesday Luggage Deals (2026)",
-      "description": "The carry-ons, compression cubes, and travel adapters WIRED writers and editors use for their own trips are on sale.",
-      "url": "https://www.wired.com/story/travel-tuesday-deals-2026/",
-      "source": "WIRED",
-      "publishedAt": "2026-12-01T18:45:02+00:00",
-      "category": "News",
-      "image": "https://media.wired.com/photos/6b0f0e79be93fb371fbd9ce9/master/pass/Travel-Gear-Deals-You-Can-Still-Shop-for-Travel-Tuesday.jpg"
-    },
-    {
-      "title": "Move over, Garmin: Strava report suggests users are buying cheaper smartwatches",
-      "description": "These two watches displaced Garmin in this year’s report.",
-      "url": "https://www.zdnet.com/tech/strava-report-fastest-growing-smartwatches-fitness-data/",
-      "source": "ZDNet",
-      "publishedAt": "2026-12-01T18:41:56+00:00",
-      "category": "News",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Coros-Vertix48.jpg"
-    },
-    {
-      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-      "description": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-01T18:40:54+00:00",
-      "category": "News",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/jensen-huang-1152x648-1796147272.jpg"
-    },
-    {
-      "title": "AI models for crisis management",
-      "description": "In civil defense, logistics must be planned, coordinated and executed under adverse conditions. In the Lokab project, Fraunhofer researchers are tackling the planning and coordination of logistics processes when infrastructure is severely impaired. They use reinforcement learning to develop automated response strategies.",
-      "url": "https://techxplore.com/news/2026-12-ai-crisis.html",
-      "source": "Phys.org Technology",
-      "publishedAt": "2026-12-01T18:40:01+00:00",
-      "category": "Emerging Technology",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-models-for-crisis-m.jpg"
-    },
-    {
-      "title": "Solar-powered drone flies 172 hours, sets record for longest unmanned flight in Europe",
-      "description": "A solar-powered unmanned aircraft has remained airborne for 172 consecutive hours over Spain, setting what...",
-      "url": "https://interestingengineering.com/innovation/solar-powered-apusneo18-drone-flies-nonstop",
-      "source": "Interesting Engineering",
-      "publishedAt": "2026-12-01T18:37:41+00:00",
-      "category": "Emerging Technology",
-      "image": ""
-    },
-    {
-      "title": "Ravi Shastri trolls Gambhir over explosive presser: Experience optional, transition permanent",
-      "description": "Ravi Shastri trolls Gambhir over explosive presser: Experience optional, transition permanent",
-      "url": "https://www.indiatoday.in/sports/cricket/story/ravi-shastri-trolls-gautam-gambhir-ind-vs-nz-press-conference-transition-3051668-2026-12-02?utm_source=rss",
-      "source": "India Today Technology",
-      "publishedAt": "2026-12-01T18:32:33+00:00",
-      "category": "News",
-      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ravi-shastri-gautam-gambhir-013140575-16x9_0.jpg?VersionId=5NpHdNIHxw7GcVkT36QxCPDk.HtAUs1Z"
-    },
-    {
-      "title": "Archera brings insurance-backed cloud commitments to AI startups",
-      "description": "Cloud providers designed savings plans and reserved capacity for a world where infrastructure held still for three years. Artificial intelligence has upended that assumption, forcing cloud cost managers to choose between deep discounts and the freedom to change course. The pressure is building as AI pushes enterprises to rebuild the forecasting...",
-      "url": "https://siliconangle.com/2026/12/01/savings-plans-get-insurance-backing-ai-startups-awsreinvent/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-01T18:32:28+00:00",
-      "category": "Emerging Technology",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Aran-Khanna-chief-executive-officer-of-Reserved.ai-Inc.-DBA-Archera-AWS-re-Invent-2026.jpg"
-    },
-    {
-      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
-      "description": "Best Buy said it would stop selling physical movie discs in 2024.",
-      "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-01T18:30:04+00:00",
-      "category": "News",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/GettyImages-1245081557-1024x648.jpg"
-    },
-    {
       "title": "Four sensor systems developed for reliable, continuous bridge monitoring",
       "description": "Age-related corrosion and material fatigue, rising traffic loads and deferred investment are taking an increasing toll on Germany's bridges, potentially leading to closures or even collapses. The Fraunhofer Institute for Nondestructive Testing IZFP has developed four sensor systems to continuously monitor these structures in order to detect...",
       "url": "https://techxplore.com/news/2026-12-sensor-reliable-bridge.html",
@@ -556,15 +1258,6 @@
       "publishedAt": "2026-12-01T18:30:01+00:00",
       "category": "Innovation",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/reliable-bridge-monito.jpg"
-    },
-    {
-      "title": "New Relic unveils cloud SAP observability plus AWS integrations for incident response and AI coding",
-      "description": "Observability platform company New Relic Inc. today launched a new cloud edition of its observability service for SAP SE systems at Amazon Web Services Inc.’s re:Invent conference in Las Vegas. The new edition, called New Relic Observability for SAP – Cloud Edition, is one of three announced by New Relic at the event. Also new […] The post New...",
-      "url": "https://siliconangle.com/2026/12/01/new-relic-unveils-cloud-sap-observability-plus-aws-integrations-for-incident-response-and-ai-coding/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-01T18:30:01+00:00",
-      "category": "Emerging Technology",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/newrelic.png"
     },
     {
       "title": "As AI attackers gain speed, the traditional patch cycle faces a new reality",
@@ -583,24 +1276,6 @@
       "publishedAt": "2026-12-01T18:21:47+00:00",
       "category": "Threats",
       "image": ""
-    },
-    {
-      "title": "Healthcare Growth Must Balance Innovation With Patient-Centric Care: Industry Leaders",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTmgwbF9XSkxFUHZaNW1pLUtuMGRBX2xBYk95TjJ6cUFTQXVGWUw0VzBRUElIYm9fWGY1NTBBeTZaSDBUZ2tPZHZMWGM2VkpJRG9saGtjM0pSeE1LRnQ3MVoyVldiUkpqaVQ3NkVQR3VUck1tcWdodThNNG1oWG04MkhBSkpJLWtEektUaVNBeTE1NGhMTGFVMm1ZU1dsMXRKVkJaTlJzZDI3X2dqNTYtOWNydFlwekQ1RVlNazdBUkdoWlMxcUZNZnJmeDV2QQ?oc=5",
-      "source": "BW Healthcare World",
-      "publishedAt": "2026-12-01T18:18:01+00:00",
-      "category": "Innovation",
-      "image": ""
-    },
-    {
-      "title": "AWS and OpenAI collaborate to help customers build and scale AI apps",
-      "description": "Amazon Web Services Inc. and OpenAI Group PBC today announced an expansion of their partnership to help customers build artificial intelligence apps, fix vulnerabilities faster and launch safely with a new joint forward-deployed engineering offering. The two companies already announced a partnership earlier this year to bring OpenAI’s frontier...",
-      "url": "https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-01T18:15:33+00:00",
-      "category": "Emerging Technology",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/aws26-samaltman1.png"
     },
     {
       "title": "World’s first commercial airliner certified for auto takeoff by Brazil",
@@ -630,31 +1305,13 @@
       "image": ""
     },
     {
-      "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
-      "description": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
-      "url": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-01T18:07:21+00:00",
-      "category": "News",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/voltronTOP-1152x648.jpg"
-    },
-    {
-      "title": "Faced with AI agent quack-up, AWS embraces Duck",
-      "description": "Cloud biz picks DuckDB as its universal analytics SQL engine",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
-      "source": "The Register",
-      "publishedAt": "2026-12-01T18:03:35+00:00",
-      "category": "Emerging Technology",
-      "image": "https://image.theregister.com/?imageId=5313749&width=800"
-    },
-    {
-      "title": "Here's the first trailer for the live-action Voltron movie, coming to Prime Video May 5",
-      "description": "This is an adaptation of the iconic anime that goes all the way back to the early 1980s.",
-      "url": "https://www.engadget.com/2332495/heres-the-first-trailer-for-the-live-action-voltron-movie-coming-to-prime-video-may-5/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-01T18:02:24+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/heres-the-first-trailer-for-the-live-action-voltron-movie-coming-to-prime-video-may-5/l-intro-1796148052.jpg"
+      "title": "Analytical Balances Market To 2035: Pharma QC and Lab Automation Fuel Growth - News and Statistics",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQUs4TmlKclJCT0dQb3pqT2ZWZWlVRU9Pa0hJQ3dMNVR6c1ZuaDhVNVdVS21fNExsWHpiakR3YjQtTWJqR3RZSk9HczNzX3JXWDZiNXFZTC16WUdtX3JFNWtMbHNDbGNTd2JWZXJxRkpMcXNGUWxzT3JBMnVZaEhoOTR0MXZvX0ZWbnVaSmptc2pGalFQaTFqUmtLeHdzdHR2dmU2NUlEWm9zUXNXMTczWDhJUTZLOTR5UkJN?oc=5",
+      "source": "IndexBox",
+      "publishedAt": "2026-12-01T18:06:04+00:00",
+      "category": "Trends & Forecasts",
+      "image": ""
     },
     {
       "title": "US Air Traffic Control Is Finally Phasing Out The Floppy",
@@ -684,24 +1341,6 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/optical-patch-fiber-co.jpg"
     },
     {
-      "title": "These Samsung Galaxy phones will get software support until 2033",
-      "description": "Samsung offers one of the longest support windows around, and these devices will stay updated for seven years.",
-      "url": "https://www.engadget.com/2329302/samsung-galaxy-phones-software-support-until-2033/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-01T18:00:00+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/these-samsung-galaxy-phones-will-get-software-support-until-2033/l-intro-1795741328.jpg"
-    },
-    {
-      "title": "Beats’ fitness-focused Powerbeats Pro 2 are still at their Cyber Monday low",
-      "description": "With the new year just a month away (!!), now is a great time to save on some fitness gear if you want to get a head start on your resolutions. Luckily, many of the best Cyber Monday deals we found are still hanging around, including one on the fitness-focused Beats Powerbeats Pro 2. Right […]",
-      "url": "https://www.theverge.com/gadgets/1048189/beats-powerbeats-pro-2-earbuds-cyber-monday-2026-deal-sale",
-      "source": "The Verge",
-      "publishedAt": "2026-12-01T17:58:48+00:00",
-      "category": "News",
-      "image": ""
-    },
-    {
       "title": "Northrop Grumman’s F-35 supply chain gains German line targeting 400 center fuselages",
       "description": "Rheinmetall has completed its first center fuselage section for an F-35A Lightning II, marking a...",
       "url": "https://interestingengineering.com/military/rheinmetall-fighter-production-lockheed-martin",
@@ -720,15 +1359,6 @@
       "image": ""
     },
     {
-      "title": "AWS adds open-weight AI model Ergo for agentic coding and complex workloads",
-      "description": "Amazon Web Services Inc. today introduced Amazon Ergo, a large open-weight artificial intelligence model designed to execute complex, long-running tasks autonomously, along with new hardware that the company said dramatically accelerates output generation. Ergo uses an architecture called a mixture of experts, which divides an AI model into...",
-      "url": "https://siliconangle.com/2026/12/01/aws-adds-open-weight-ai-model-ergo-for-agentic-coding-and-complex-workloads/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-01T17:45:54+00:00",
-      "category": "Emerging Technology",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/aws26-ergo.png"
-    },
-    {
       "title": "AWS unveils Trainium3SR to bring faster inference and introduces advances across infra suite",
       "description": "Amazon Web Services Inc. today introduced a cascade of new developments across its custom silicon suite, starting with Trainium3SR, a new system that pairs its Trainium3 artificial intelligence training chip with a new SRAM-based chip to make AI inference faster and more power-efficient. The company also announced the launch of new Graviton5...",
       "url": "https://siliconangle.com/2026/12/01/amazon-unveils-trainium3sr-to-bring-faster-inference-and-introduces-advances-across-infra-suite/",
@@ -738,15 +1368,6 @@
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/aws26-trainium4.png"
     },
     {
-      "title": "What is Smart Stack on your Apple Watch and how should you use it?",
-      "description": "With the right setup, it can be truly helpful and convenient.",
-      "url": "https://www.engadget.com/2329297/apple-watch-smart-stack-how-use-explained/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-01T17:45:00+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/what-is-smart-stack-on-your-apple-watch-and-how-should-you-use-it/l-intro-1795739894.jpg"
-    },
-    {
       "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
       "description": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
       "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
@@ -754,15 +1375,6 @@
       "publishedAt": "2026-12-01T17:45:00+00:00",
       "category": "Industry & Business",
       "image": ""
-    },
-    {
-      "title": "From robots to reactors, MADSci is the engine powering tomorrow's autonomous labs",
-      "description": "Modern laboratories already possess the advanced technologies that make autonomous discovery—powered by robotics and advanced computational systems—possible. Instruments detect single molecules, robots move liquids and samples, sensors track reactions in microseconds and data systems store staggering amounts of information.",
-      "url": "https://phys.org/news/2026-12-robots-reactors-madsci-powering-tomorrow.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-01T17:40:13+00:00",
-      "category": "Emerging Technology",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/from-robots-to-reactor.jpg"
     },
     {
       "title": "Nvidia's Huang tells Congress he doesn't believe he gave secrets to suspected Chinese spy",
@@ -783,58 +1395,13 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/rice-researchers-devel-2.jpg"
     },
     {
-      "title": "Muse Charm launches this week, and it’s going on sale today",
-      "description": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]",
-      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "source": "The Verge",
-      "publishedAt": "2026-12-01T17:37:24+00:00",
-      "category": "News",
-      "image": ""
-    },
-    {
       "title": "4 Ways Samsung Innovation Campus Is Connecting Young Indians",
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcDRsMGs2RHdQOEk0bm8wT2JLdmlDWkw2dGNBQWhGWVM4djRUcjRybnBEWlE2TGcxOW8zRVN1Wk5aa25uLUN3RzgtdzhHaEI2ZzR0THRlTHFLbXJCczBoYzZoNGlxOXRNLUdtUGZXdUpKQVVmNHUzOGM3N2liZjdSU1hTSjdmTzRfcVpvbWVpeVFQTklUUFZoRkJxQU5ndmRsczczc3Bn?oc=5",
-      "source": "www.metroindia.net",
+      "source": "https://www.metroindia.net/",
       "publishedAt": "2026-12-01T17:36:47+00:00",
       "category": "Innovation",
       "image": ""
-    },
-    {
-      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-      "description": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-      "source": "WIRED",
-      "publishedAt": "2026-12-01T17:35:16+00:00",
-      "category": "Emerging Technology",
-      "image": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/master/pass/image%20(1).png"
-    },
-    {
-      "title": "Sooryavanshi effect: Ryan Rickelton admires the audacity, resists the pressure",
-      "description": "Sooryavanshi effect: Ryan Rickelton admires the audacity, resists the pressure",
-      "url": "https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-ryan-rickelton-abhishek-sharma-t20-powerplay-revolution-3051629-2026-12-01?utm_source=rss",
-      "source": "India Today Technology",
-      "publishedAt": "2026-12-01T17:35:11+00:00",
-      "category": "News",
-      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/vaibhav-sooryavanshi-013353109-16x9_0.jpg?VersionId=wpHLJOxuuXvftIc..R9ilzEQ8h_RO3dt"
-    },
-    {
-      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
-      "description": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
-      "url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-01T17:32:56+00:00",
-      "category": "News",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sara_Brenner-1152x648.jpg"
-    },
-    {
-      "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
-      "description": "Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems",
-      "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
-      "source": "The Register",
-      "publishedAt": "2026-12-01T17:23:00+00:00",
-      "category": "Emerging Technology",
-      "image": "https://image.theregister.com/?imageId=256977&width=800"
     },
     {
       "title": "USN-9345-1: xtrlock vulnerability",
@@ -945,15 +1512,6 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/illustration-for-the-a.jpg"
     },
     {
-      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-      "description": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T17:15:52+00:00",
-      "category": "Emerging Technology",
-      "image": ""
-    },
-    {
       "title": "Meta’s next social app, IRL, is designed to get people offline",
       "description": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
       "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
@@ -970,42 +1528,6 @@
       "publishedAt": "2026-12-01T17:15:00+00:00",
       "category": "Alert",
       "image": "https://www.engadget.com/img/gallery/why-you-shouldnt-rely-on-outlooks-ability-to-recall-emails/l-intro-1795735713.jpg"
-    },
-    {
-      "title": "Quantized Technologies Raises $5.5 Million for Quantum Networking",
-      "description": "Insider Brief PRESS RELEASE — Quantized Technologies Inc. (QTi), a company building networking infrastructure for quantum technologies, announced the closing of a US$5.5 million Seed financing led by the Business Development Bank of Canada’s (BDC) Seed Venture Fund. The round also includes participation from BOSS Group, SaaS Ventures,...",
-      "url": "https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding/",
-      "source": "The Quantum Insider",
-      "publishedAt": "2026-12-01T17:09:00+00:00",
-      "category": "Emerging Technology",
-      "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_22-07.png"
-    },
-    {
-      "title": "Proception takes hands-first approach with Pro-1 robot",
-      "description": "Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation. The post Proception takes hands-first approach with Pro-1 robot appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
-      "source": "The Robot Report",
-      "publishedAt": "2026-12-01T17:08:29+00:00",
-      "category": "Emerging Technology",
-      "image": ""
-    },
-    {
-      "title": "De Kock goes berserk as South Africa make light work of Bangladesh in 1st ODI",
-      "description": "De Kock goes berserk as South Africa make light work of Bangladesh in 1st ODI",
-      "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-vs-bangladesh-de-kock-jansen-six-wicket-win-first-odi-3051609-2026-12-01?utm_source=rss",
-      "source": "India Today Technology",
-      "publishedAt": "2026-12-01T17:03:43+00:00",
-      "category": "News",
-      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/quinton-de-kock-124233848-16x9.9dx_b6rqcrhsxm9kh8qnkmex6ydihl4ve3ksm-bs_s4?VersionId=tcvaTm3tsFUT30h9.qJGCzKBa9Ji.Vud"
-    },
-    {
-      "title": "Anthropic says no immediate threat to online security",
-      "description": "The findings come as global unease mounts over how well leading labs can control increasingly autonomous systems and how quantum computers may be able to crack cryptography systems that have long protected sensitive user data",
-      "url": "https://www.thehindu.com/sci-tech/technology/anthropic-says-no-immediate-threat-to-online-security/article71766539.ece",
-      "source": "The Hindu Tech",
-      "publishedAt": "2026-12-01T17:01:44+00:00",
-      "category": "News",
-      "image": "https://th-i.thgim.com/public/incoming/vrj96d/article71766563.ece/alternates/LANDSCAPE_1200/2026-11-30T080954Z_1896450434_RC2MQOAOZ9P1_RTRMADP_3_AI-ANTHROPIC-AUSTRALIA.JPG"
     },
     {
       "title": "Google DeepMind launches lightweight CellGemma model to accelerate cancer treatment research",
@@ -1071,15 +1593,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6dE-AjuGs-UdwHKDhcCN7o_SgBGCEy9ikVpRu5SrzuOGUgL4nYFRrPjG4bk1UBufl9i-q5Kev7GQxxPncBGZQyrfFY9t3rHc0DiwZdOV9sayWT9H2GMJd3hAQKpBntSCCODa1BnC4atW8G50quVj7VYiI98iwyzDVrj2KP5xDzlQZO2Y83_Pw-ByypaTd/s1600/whatsapp-ios-exploit.jpg"
     },
     {
-      "title": "This Safari extension fixes the wasted space issue with the iPhone Duo",
-      "description": "Browsing the web on the iPhone Duo's outer display is far from optimal, but this extension means that you don't have to wait for Apple to fix it.",
-      "url": "https://www.engadget.com/2329284/safari-extension-fix-iphone-duo-spacing-issues/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-01T16:45:00+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/this-safari-extension-fixes-the-wasted-space-issue-with-the-iphone-duo/l-intro-1795672104.jpg"
-    },
-    {
       "title": "Scientists determine vanadium flow battery charge level based on electrolyte solution color",
       "description": "A team of researchers from Skoltech—a VEB.RF Group institution—and their colleagues from Lomonosov Moscow State University have proposed a way to keep track of the charge level of an operating vanadium flow battery, as well as its long-term health, by monitoring the changing color of the electrolyte solution. Vanadium flow batteries are massive...",
       "url": "https://techxplore.com/news/2026-12-scientists-vanadium-battery-based-electrolyte.html",
@@ -1089,13 +1602,13 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/-50-shades-of-vanadium-1.jpg"
     },
     {
-      "title": "Batteries that 'breathe': New tool tracks damage in solid-state sodium–sulfur batteries",
-      "description": "Using a newly designed multimodal measurement cell, a team at HZB combined several analytical techniques to see in detail what happens inside a solid-state sodium–sulfur battery as it charges and discharges. The findings will help guide the development of this promising battery technology.",
-      "url": "https://techxplore.com/news/2026-12-batteries-tool-tracks-solid-state.html",
-      "source": "Phys.org Technology",
-      "publishedAt": "2026-12-01T16:40:03+00:00",
-      "category": "Innovation",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tracking-how-solid-sta.jpg"
+      "title": "10 Best Data Analytics Certifications In 2026",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbmR2cy1tY1B6UHpXdTlxNUtFNWRFOWEyOUVmck42RXp4M0c5cS1ySnBMd2Z6bDJ4TF9GMF9SUy1oajIyRE1sRWd1VTVBcGliYnZ1YXFWejlzWTB5b0tlc0VwQVFDSWtTc0NmRjBaWE94Y2phNEZzZUJzbk5JVDhXVmxyMFFlaW5Jdk5ReW5CWVMzWElOM2c?oc=5",
+      "source": "Forbes",
+      "publishedAt": "2026-12-01T16:37:00+00:00",
+      "category": "Opportunities",
+      "image": ""
     },
     {
       "title": "There's new Android malware out there that streams screens without consent",
@@ -1134,15 +1647,6 @@
       "image": "https://hackaday.com/wp-content/uploads/2026/11/ceiling-fan-main.png"
     },
     {
-      "title": "AWS presents a new way to rein in rogue agents",
-      "description": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
-      "source": "The Register",
-      "publishedAt": "2026-12-01T16:30:00+00:00",
-      "category": "News",
-      "image": "https://image.theregister.com/?imageId=5230510&width=800"
-    },
-    {
       "title": "Exclusive: AWS CEO Matt Garman reveals the next cloud platform shift: AI agents become the new customers",
       "description": "Amazon Web Services Inc. is introducing a new generation of artificial intelligence infrastructure designed around autonomous agents, including mathematical verification technology that could change how enterprises trust and operate intelligent software at scale. In my annual exclusive pre-keynote interview with AWS Chief Executive Matt Garman...",
       "url": "https://siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers/",
@@ -1159,24 +1663,6 @@
       "publishedAt": "2026-12-01T16:21:21+00:00",
       "category": "Updates & Patches",
       "image": ""
-    },
-    {
-      "title": "Flexible laser power control: On-chip heater stabilizes beam shape",
-      "description": "Whether for laser cooling of atoms, spectroscopy or precision measurements, many applications require compact laser systems with adjustable output power. The laser beam should remain as unchanged as possible so that it can continue to be guided optimally through the downstream optics.",
-      "url": "https://techxplore.com/news/2026-12-flexible-laser-power-chip-heater.html",
-      "source": "Phys.org Technology",
-      "publishedAt": "2026-12-01T16:20:06+00:00",
-      "category": "Innovation",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/on-chip-heater-stabili.jpg"
-    },
-    {
-      "title": "Swapping copper for carbon could lead to more powerful lithium-ion batteries",
-      "description": "What if one way to make batteries more powerful wasn't to pack in more energy-storing materials but to eliminate some of the weight that doesn't store energy at all?",
-      "url": "https://techxplore.com/news/2026-12-swapping-copper-carbon-powerful-lithium.html",
-      "source": "Phys.org Technology",
-      "publishedAt": "2026-12-01T16:20:03+00:00",
-      "category": "Innovation",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lighter-materials-coul.jpg"
     },
     {
       "title": "Second Century Ventures Opens Applications for 2027 REACH Program",
@@ -1224,24 +1710,6 @@
       "image": "https://www.eff.org/files/banner_library/pd-podcast-banner.png"
     },
     {
-      "title": "Printable solar film technology allows deployment on walls and lightweight roofs",
-      "description": "Power Roll's lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets an efficiency record for its manufacturing method in research with the National Physical Laboratory (NPL), the University of Sheffield, Diamond Light Source and Durham University.",
-      "url": "https://techxplore.com/news/2026-12-printable-solar-technology-deployment-walls.html",
-      "source": "Phys.org Technology",
-      "publishedAt": "2026-12-01T16:00:12+00:00",
-      "category": "Innovation",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/breakthrough-british-p.jpg"
-    },
-    {
-      "title": "World's first AI system-on-chip reduces startup time to 65.7 milliseconds",
-      "description": "A new chip may make it possible for AI devices to start up almost instantly and think faster, all while using less energy, by essentially bringing AI processing and data storage closer together.",
-      "url": "https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html",
-      "source": "Phys.org Technology",
-      "publishedAt": "2026-12-01T16:00:07+00:00",
-      "category": "Innovation",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/worlds-first-stt-mram.jpg"
-    },
-    {
       "title": "The best new popular science books of December 2026",
       "description": "From a year spent exploring how animals mate to the neuroscience of our last moments, there are rich pickings among the best popular science books published in December, says Liz Else",
       "url": "https://www.newscientist.com/article/2601770-the-best-new-popular-science-books-of-december-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
@@ -1261,7 +1729,7 @@
     },
     {
       "title": "Disney+ and Hulu officially merge into one streaming app",
-      "description": "Disney+ and Hulu have officially come together in one app.",
+      "description": "In concrete terms, the announcement means all Hulu content will automatically be available through Disney+, the company's primary streaming service.",
       "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
       "source": "TechCrunch",
       "publishedAt": "2026-12-01T16:00:00+00:00",
@@ -1269,13 +1737,13 @@
       "image": ""
     },
     {
-      "title": "US: World’s first large floating data center aims to deliver 100MW in 12 months",
-      "description": "A South Korean shipbuilder is looking to build the world’s first large floating data center,...",
-      "url": "https://interestingengineering.com/innovation/worlds-first-floating-data-center",
-      "source": "Interesting Engineering",
-      "publishedAt": "2026-12-01T15:53:18+00:00",
-      "category": "Innovation",
-      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/kaevbbqff0o.jpg"
+      "title": "10 Best CRM Software Of 2026",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iLS0yWDJrYzVPVEhlVTZXZF9GVkpxLWhxT3hZV0RmZG1DT1BZbnkzTUtjQnFOOUx1d0lTOFc3T1o2Y2JLaVhxOHRGU2lLcUZvVUdQeklrbTBHa21UdnpJMVY4ZTJvWFRiWFVyTENEZTdUdW51aEE?oc=5",
+      "source": "Forbes",
+      "publishedAt": "2026-12-01T15:52:00+00:00",
+      "category": "Updates & Patches",
+      "image": ""
     },
     {
       "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
@@ -1305,13 +1773,13 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzdvVOdLgMkzNrI24pZZ6afE1wDuq7x4HyWxygGBJtS4GcL6Bb3z1RtvDdrFyfRRLbCUh4SveQeZ6Q8bF06-AS9PrKpLRZtaOe0d3E5xuqkuVhu6dEzxMwHSOkDD4C3L8MjBbqzTqaERg5AFdh7ZZYRZowJGMEvxVuQvG5OQibyW3W0I-ROJ5CCU1btc/s1600/docker-api.jpg"
     },
     {
-      "title": "Exoskeletons lighten the load on muscles during standing and sitting, review finds",
-      "description": "Wearable exoskeletons are helping older people and people with physical challenges stand and sit with less muscular effort, but there is room for improvement, according to a systematic review published in the Journal of Bionic Engineering. Dr. Rong Situ, senior lecturer in mechanical engineering at James Cook University, and Ph.D. student Mimi...",
-      "url": "https://techxplore.com/news/2026-12-exoskeletons-muscles.html",
-      "source": "Phys.org Technology",
-      "publishedAt": "2026-12-01T15:40:01+00:00",
-      "category": "Innovation",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/exoskeletons-make-a-st.jpg"
+      "title": "Solana (SOLUSD) Price Forecast & Predictions for 2026, 2027, 2028–2030, 2040 and Beyond",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3NwRVZEazFMTWI1Xy1lTEpmWDRBNk55QXhxMk9JbjAxazFCOFJOT3pod0pjbmRUcWVHXy10MEFfOTVzcEdTbHRCenpKcXZYcWRnbEF1cEJwZ1RZbHFjS3YyM25HWUFWSDdCZjVpZXNfOXVlSlFwUlBUZ2xmdzhURw?oc=5",
+      "source": "LiteFinance",
+      "publishedAt": "2026-12-01T15:14:34+00:00",
+      "category": "Trends & Forecasts",
+      "image": ""
     },
     {
       "title": "Allahabad HC Seeks Google, Meta Response Over PIL On Obscene Songs",
@@ -1350,42 +1818,6 @@
       "image": ""
     },
     {
-      "title": "Mobile app publisher MWM secures $150M as management regains majority control",
-      "description": "Consumer mobile app publisher MWM SAS today announced that it has secured $150 million in new financing to pursue larger and more frequent app acquisitions. As part of the deal, MWM’s founder, leadership team and employees have regained majority control of the company. Founded in 2012, MWM offers a portfolio of more than 70 consumer apps […]...",
-      "url": "https://siliconangle.com/2026/12/01/mobile-app-publisher-mwm-secures-150m-as-management-regains-majority-control/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-01T15:00:15+00:00",
-      "category": "Industry & Business",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/mwm-scaled.png"
-    },
-    {
-      "title": "What Happened to the Cultivated Meat Revolution?",
-      "description": "A quiet war involving meat and dairy products has been raging on store shelves for many years now, as consumers are weighing the moral, ethical and environmental factors of such …read more",
-      "url": "https://hackaday.com/2026/12/01/what-happened-to-the-cultivated-meat-revolution/",
-      "source": "Hackaday",
-      "publishedAt": "2026-12-01T15:00:00+00:00",
-      "category": "Innovation",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/CultivatedMeat.jpg"
-    },
-    {
-      "title": "Threads now lets users propose and vote on new communities, adds recommendations",
-      "description": "Threads' latest update around communities gives users another way to shape their algorithm, rather than relying solely on Meta to determine their interests.",
-      "url": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T15:00:00+00:00",
-      "category": "Industry & Business",
-      "image": ""
-    },
-    {
-      "title": "Startup altspark launches an affordable AI context layer for businesses without data teams",
-      "description": "Pittsburgh-based startup altspark Inc. today launched a hosted data integration and context platform that lets small and midsized businesses ground artificial intelligence tools in their corporate data without hiring specialized engineers. The platform, in development for two years, connects disparate applications, databases and documents into...",
-      "url": "https://siliconangle.com/2026/12/01/startup-altspark-launches-an-affordable-ai-context-layer-for-businesses-without-data-teams/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-01T14:56:15+00:00",
-      "category": "Industry & Business",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Federated-AI-scaled.jpg"
-    },
-    {
       "title": "Jensen Huang tells US lawmakers he didn't share sensitive information with Alice Huang",
       "description": "NVIDIA CEO Jensen Huang arrived Tuesday on Capitol Hill to testify before two House Committees.",
       "url": "https://www.engadget.com/2332041/nvidia-jensen-huang-tells-us-lawmakers-he-didnt-share-sensitive-information-with-alice-huang/",
@@ -1393,24 +1825,6 @@
       "publishedAt": "2026-12-01T14:42:08+00:00",
       "category": "Policy & Regulation",
       "image": "https://www.engadget.com/img/gallery/jensen-huang-tells-us-lawmakers-he-didnt-share-sensitive-information-with-alice-huang/l-intro-1796136033.jpg"
-    },
-    {
-      "title": "Amazon To Shut Kindle E-Book Store In India",
-      "description": "Amazon is winding down its locally tailored Kindle ebook business in India. In a blog post today, the ecommerce giant…",
-      "url": "https://inc42.com/buzz/amazon-to-shut-kindle-e-book-store-in-india/",
-      "source": "Inc42",
-      "publishedAt": "2026-12-01T14:42:08+00:00",
-      "category": "Industry & Business",
-      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/amazon-exports-featured-2.png"
-    },
-    {
-      "title": "Engineers explore passive–active hybrid strategies for smarter liquid control",
-      "description": "How can a cactus collect water from desert air, or a pitcher plant transport liquid in one direction without a pump? The secret lies in the remarkable surface structures and properties that nature has developed over millions of years. From the water-repellent lotus leaf to the water-collecting spider silk, natural surfaces have evolved...",
-      "url": "https://techxplore.com/news/2026-12-explore-passiveactive-hybrid-strategies-smarter.html",
-      "source": "Phys.org Technology",
-      "publishedAt": "2026-12-01T14:40:11+00:00",
-      "category": "Innovation",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/hku-engineering-resear.jpg"
     },
     {
       "title": "Google’s new ‘Favorites’ lets you control your Search, News, and Discover sources",
@@ -1467,15 +1881,6 @@
       "image": ""
     },
     {
-      "title": "China’s homegrown 3D software can design an entire nuclear power plant",
-      "description": "A 3D model of a single nuclear power unit can represent tens of millions of...",
-      "url": "https://interestingengineering.com/energy/china-unveils-homegrown-3d-design-tool-for-nuclear-plants",
-      "source": "Interesting Engineering",
-      "publishedAt": "2026-12-01T14:33:11+00:00",
-      "category": "Innovation",
-      "image": ""
-    },
-    {
       "title": "Gallagher wins UK security hardware & software award",
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObmZHbUJiNWpDalVBeDFPS0pkQzVLNHo5SFY1Mzd5NlBsTjFmMTk4WV9ZOFJwNGRrTW9oQVloV1BiRkFYOGx0dGFMWFlBZ3lMVXNOdDRqUnlNX3llcTE3SzdnODNaNlMwOXlJSWRRLVR6dVVnRjBTU3A4a0JZWVpmOFd1NHR1TER4NmtiWA?oc=5",
@@ -1487,19 +1892,10 @@
     {
       "title": "Direct-To-Consumer (DTC) Genetic Testing Market Forecast to 2030: Analysis of Market Size, CAGR, and Emerging Trends",
       "description": "",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYmtCSzk5TUZod1RNcTJoTkZUZE5UNFY1YTZBaXRCYVZmVHJwZTYyV3dmU1lNczlpWlY4OE1DdU4tdkZBT20wY3l4ZkRUZm5QbW5HSXN0ZGpCdDNRb1hfbUYxT2RkckZ6M0p6MnY1LU9EdFdiTEN0cmtNNXBqQk1SWjIxVHYta3JkY080cFU4T1BhaXUyXzIzT0pIdHBmMzgtYlU0aWJNNHMxZ0djUERmZERNVzh2LTVhTWFuMWVJSTFpLUoyNFJqSzBkeEY3X200Yk1oT2duTFpKWWpoRmxEb2Y2a0FSUFo3?oc=5",
-      "source": "EIN News",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZVJ5ajRDZDhLQ2RUeEhIZUMtcVBxVjVMcWdUN3RlODlnZ2xNVW9kcEhWRWRXUlRxOW1TUzMwRTRSQ0dyNU03SFVQcUJ4RFFiNDV1dm5KUEJIbEFLM21HUFZldDBJd0w2WW05Um1IdWk2NkZ6ZW14SDI3VTRsNVlQdzdQNHZtd3VvN1FrUEM1YlVHYU1mUWdKZWVrbmpRMGhMUnhKUzFldEIzaGhQNzVOZXZ0dk5FSUNwY1BadG9RU3pBS3VjYm9Pa0V5X0IwcU9vb0ZLRTZLME5BU0R5bFA3OWx0a1NpRk53ZXF5TUFROA?oc=5",
+      "source": "EIN Presswire",
       "publishedAt": "2026-12-01T14:30:00+00:00",
       "category": "Trends & Forecasts",
-      "image": ""
-    },
-    {
-      "title": "Pure raises $12.5 million to build a modern market for precious metals",
-      "description": "Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.",
-      "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T14:21:59+00:00",
-      "category": "Industry & Business",
       "image": ""
     },
     {
@@ -1512,15 +1908,6 @@
       "image": ""
     },
     {
-      "title": "Khosla Ventures files to raise more than $6B across three new funds",
-      "description": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
-      "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T14:20:50+00:00",
-      "category": "Industry & Business",
-      "image": ""
-    },
-    {
       "title": "New study provides evidence for an abridged survey tool to assess sexual victimization",
       "description": "Short forms of the Sexual Experiences Survey-Victimization (SES-V), the best available tool for measuring and assessing sexual exploitation among adults over age 18, has been developed and tested among 1,103 adults, with the findings published in The Journal of Sex Research. For researchers and practitioners, the shorter forms of the SES-V...",
       "url": "https://phys.org/news/2026-12-evidence-abridged-survey-tool-sexual.html",
@@ -1530,24 +1917,6 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/therapy-1.jpg"
     },
     {
-      "title": "Japan's largest power company JERA hacked, operations unaffected",
-      "description": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-01T14:18:36+00:00",
-      "category": "Threats",
-      "image": ""
-    },
-    {
-      "title": "China could exploit Americans’ DNA data to build bioweapons, enhance soldiers: FDD warns",
-      "description": "China could exploit genetic data collected from Americans by the Chinese firm BGI to build...",
-      "url": "https://interestingengineering.com/science/china-americans-dna-data-bioweapon",
-      "source": "Interesting Engineering",
-      "publishedAt": "2026-12-01T14:18:03+00:00",
-      "category": "Threats",
-      "image": ""
-    },
-    {
       "title": "Japan’s Cyber-Intelligence Overhaul is an Opportunity to Champion the Rule of Law at Home and Abroad",
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OOG81QWxoQ3lVTVFYNEdnQ3NmU25tRmdZZG40TndzLTFtN1ljZjZjRE81X3lWbThkZ1dEQlV5MGJtR3RsRXlVTlc4Q0liV19iMzBDQTJod3l2NmN0Y01Dd2tZTS01U2s2R3JoUFdOVXBzOGNKd1cteGhB?oc=5",
@@ -1555,15 +1924,6 @@
       "publishedAt": "2026-12-01T14:17:30+00:00",
       "category": "Policy & Regulation",
       "image": ""
-    },
-    {
-      "title": "BlackRock Buys Shadowfax Shares Worth ₹123.4 Cr Via Bulk Deal",
-      "description": "Asset management giant BlackRock has bought logistics major Shadowfax’s shares worth ₹123.38 Cr via a bulk deal yesterday (November 30).…",
-      "url": "https://inc42.com/buzz/blackrock-buys-shadowfax-shares-worth-%e2%82%b9123-4-cr-via-bulk-deal/",
-      "source": "Inc42",
-      "publishedAt": "2026-12-01T14:16:31+00:00",
-      "category": "Industry & Business",
-      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/shadowfax-cci-featured-.png"
     },
     {
       "title": "Filecoin (FIL) Price Forecast & Predictions for 2026, 2027, 2028–2030, 2040",
@@ -1581,60 +1941,6 @@
       "source": "Forbes",
       "publishedAt": "2026-12-01T14:16:00+00:00",
       "category": "Trends & Forecasts",
-      "image": ""
-    },
-    {
-      "title": "Bluecore Energy lines up Idaho lab testing for its proposed floating nuclear power plant",
-      "description": "Maritime nuclear startup Bluecore Energy Inc. today announced progress with Idaho National Laboratory on a pathway to test its floating nuclear power plant. Bluecore also detailed formal pre-application talks with the U.S. Nuclear Regulatory Commission, an Approval in Principle from the American Bureau of Shipping and an initial meeting with...",
-      "url": "https://siliconangle.com/2026/12/01/bluecore-energy-lines-up-idaho-lab-testing-for-its-proposed-floating-nuclear-power-plant/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-01T14:00:34+00:00",
-      "category": "Industry & Business",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/07/bluecoreenergy.png"
-    },
-    {
-      "title": "Fast-growing gaiia raises $22.5M more for its internet provider operating system",
-      "description": "Telecommunications software startup gaiia today announced that it has raised $22.5 million in funding. The cash infusion extends a $40 million Series B round that the company closed in May. Both investments came from JMI Equity and Inovia Capital. Quebec City, Canada-based gaiia says its revenue doubled between the two deals, which means that...",
-      "url": "https://siliconangle.com/2026/12/01/fast-growing-gaiia-raises-22-5m-more-for-its-internet-provider-operating-system/",
-      "source": "SiliconANGLE",
-      "publishedAt": "2026-12-01T14:00:02+00:00",
-      "category": "Industry & Business",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/gaiia-1.png"
-    },
-    {
-      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-      "description": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T14:00:00+00:00",
-      "category": "Industry & Business",
-      "image": ""
-    },
-    {
-      "title": "YouTube launches year-end recaps for videos and music",
-      "description": "The YouTube Recap features up to 13 cards highlighting users’ viewing habits and interests, including their daily activity patterns and most-watched topics.",
-      "url": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T14:00:00+00:00",
-      "category": "Industry & Business",
-      "image": ""
-    },
-    {
-      "title": "Yuka becomes a Yelp for consumer goods with its new reviews feature",
-      "description": "Yuka's new reviews feature gives users a way to share their opinions and recommendations about the products they buy.",
-      "url": "https://techcrunch.com/2026/12/01/yuka-becomes-a-yelp-for-consumer-goods-with-its-new-reviews-feature/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T14:00:00+00:00",
-      "category": "Industry & Business",
-      "image": ""
-    },
-    {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "description": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-      "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-01T14:00:00+00:00",
-      "category": "Industry & Business",
       "image": ""
     },
     {
@@ -1656,48 +1962,12 @@
       "image": "https://www.engadget.com/img/gallery/this-government-rule-is-the-reason-several-foreign-made-evs-are-banned-in-the-us/l-intro-1795627613.jpg"
     },
     {
-      "title": "easyDNS Data Breach Impacts Customer Information",
-      "description": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
-      "source": "SecurityWeek",
-      "publishedAt": "2026-12-01T13:37:38+00:00",
-      "category": "Threats",
-      "image": ""
-    },
-    {
       "title": "The 6 Phases of the Death of the Open Internet",
       "description": "",
       "url": "https://techpolicy.press/the-6-phases-of-the-death-of-the-open-internet",
       "source": "Tech Policy Press",
       "publishedAt": "2026-12-01T13:34:43+00:00",
       "category": "Policy & Regulation",
-      "image": ""
-    },
-    {
-      "title": "CrowdStrike and AWS expand partnership with multibillion-dollar AI security commitment",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93dklDeGVLeW5iRDkxX09KUlBMNWoyeFdpc0xBbldSd1RnRk9IYm5HUHBWZGJiNnc4TjgzNVdYNndhamM4VWZaVnBtRmlERkdpdnpRNWNqNHlRbTVEM0RSVzlJMUFzSjY4NUVZRXVnSS0ycm5sbUE?oc=5",
-      "source": "Crypto Briefing",
-      "publishedAt": "2026-12-01T13:31:01+00:00",
-      "category": "Industry & Business",
-      "image": ""
-    },
-    {
-      "title": "OZiva’s Aarti Gill Joins Shark Tank India Season 6 As A Judge",
-      "description": "OZiva’s cofounder Aarti Gill is set to join the sixth season of Shark Tank India as a judge or ‘shark’…",
-      "url": "https://inc42.com/buzz/ozivas-aarti-gill-joins-shark-tank-india-season-6-as-a-judge/",
-      "source": "Inc42",
-      "publishedAt": "2026-12-01T13:30:57+00:00",
-      "category": "Industry & Business",
-      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/aarti_gill_shark_tank_ftr.png"
-    },
-    {
-      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
-      "description": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "publishedAt": "2026-12-01T13:27:50+00:00",
-      "category": "Threats",
       "image": ""
     },
     {
@@ -1764,33 +2034,6 @@
       "image": ""
     },
     {
-      "title": "USN-9300-1: NetworkManager-l2tp vulnerabilities",
-      "description": "It was discovered that NetworkManager-l2tp did not properly sanitize VPN connection properties written to the generated IPsec configuration file. A local attacker could possibly use this issue to escalate privileges. (CVE-2026-19624) It was discovered that NetworkManager-l2tp did not properly escape the VPN username written to the pppd options...",
-      "url": "https://ubuntu.com/security/notices/USN-9300-1",
-      "source": "Ubuntu Security Notices",
-      "publishedAt": "2026-12-01T12:50:36+00:00",
-      "category": "Threats",
-      "image": ""
-    },
-    {
-      "title": "USN-9299-1: Spreadsheet::XLSX vulnerability",
-      "description": "It was discovered that Spreadsheet::XLSX evaluated conditions in number formats as Perl code when parsing workbooks. If a user or automated system were tricked into opening a specially crafted XLSX file, an attacker could possibly use this issue to execute arbitrary code.",
-      "url": "https://ubuntu.com/security/notices/USN-9299-1",
-      "source": "Ubuntu Security Notices",
-      "publishedAt": "2026-12-01T12:49:30+00:00",
-      "category": "Threats",
-      "image": ""
-    },
-    {
-      "title": "USN-9301-1: OpenEXR vulnerabilities",
-      "description": "It was discovered that OpenEXR incorrectly handled subsampled channels when compositing deep scan line images, leading to a heap-based buffer overflow. An attacker could possibly use this issue to cause OpenEXR to crash, resulting in a denial of service, or execute arbitrary code. This issue only affected Ubuntu 22.04 LTS. (CVE-2021-45942) It...",
-      "url": "https://ubuntu.com/security/notices/USN-9301-1",
-      "source": "Ubuntu Security Notices",
-      "publishedAt": "2026-12-01T12:45:07+00:00",
-      "category": "Threats",
-      "image": ""
-    },
-    {
       "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
       "description": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a reinforced ice that is 10 times stronger and absorbs 70 times more energy before breaking. The material resists the rapid spread...",
       "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
@@ -1798,24 +2041,6 @@
       "publishedAt": "2026-12-01T12:42:15+00:00",
       "category": "Research & Discovery",
       "image": ""
-    },
-    {
-      "title": "USN-8907-2: libgit2 vulnerability",
-      "description": "USN-8907-1 fixed a vulnerability in libgit2. This update provides the corresponding update for Ubuntu 14.04 LTS. Original advisory details: It was discovered that libgit2 incorrectly handled IP address SubjectAltName verification in TLS certificate validation. A remote attacker with a CA-trusted certificate could possibly use this issue to...",
-      "url": "https://ubuntu.com/security/notices/USN-8907-2",
-      "source": "Ubuntu Security Notices",
-      "publishedAt": "2026-12-01T12:40:21+00:00",
-      "category": "Threats",
-      "image": ""
-    },
-    {
-      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-      "description": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI...",
-      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-01T12:36:27+00:00",
-      "category": "Threats",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg"
     },
     {
       "title": "Solar Farm Market Outlook Examines Growth Trends And Industry Opportunities",
@@ -1908,15 +2133,6 @@
       "image": ""
     },
     {
-      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-      "description": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-01T11:56:28+00:00",
-      "category": "Threats",
-      "image": ""
-    },
-    {
       "title": "EU Delays on Gig Worker Rights Leave Millions Without Protection",
       "description": "",
       "url": "https://techpolicy.press/eu-delays-on-gig-worker-rights-leave-millions-without-protection",
@@ -1924,15 +2140,6 @@
       "publishedAt": "2026-12-01T11:42:40+00:00",
       "category": "Policy & Regulation",
       "image": ""
-    },
-    {
-      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-      "description": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in...",
-      "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-01T11:33:30+00:00",
-      "category": "Threats",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxLKM9-RBAw7RYlUKnqoAlUaE02cVNjJabcPY42hCqjk52o4DPwc5mCqOgvyJUkFRCbU338fN0ZQBWxjI-gpALU2RhTsmcLzU2lsEA1ylkD-6chVr5glbX4tWzRq-uay6xPXNXv1_BTKxDQ7fHmOIBHFEWP75UW1AOKMyOeNGiGZ_My_U1D5zvfWSc4QU/s1600/anyrun-1.jpg"
     },
     {
       "title": "TRAI’s new interconnection rules: What a 30% market share will mean for telecom operators",
@@ -1968,6 +2175,15 @@
       "source": "SamMobile",
       "publishedAt": "2026-12-01T11:15:00+00:00",
       "category": "Updates & Patches",
+      "image": ""
+    },
+    {
+      "title": "Geospatial Artificial Intelligence Market Size, Share, Trends & Forecast 2030 | Industry Analysis - Arizton",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeU5kdWhxZzNWVkx0aTg5UW83bWZieWd4alpPSUJXU3E0VnMzZjdMNThKcU9STGFBeGsyOXBZTFRaa1NCVkttVlhleVZjSGJ4Q2NnOW5QckNnQzhlZHZsU2g4bFVZMFhGbDVwRXp5a1NLWkdjOExHZ0dKcDhkcGZZeDJNc0d6UnBCUVJrdF9IdmNwUEMtN3B6dXRxVQ?oc=5",
+      "source": "openPR.com",
+      "publishedAt": "2026-12-01T11:09:09+00:00",
+      "category": "Trends & Forecasts",
       "image": ""
     },
     {
@@ -2133,6 +2349,15 @@
       "image": ""
     },
     {
+      "title": "5 Ways to Fund the Gap Between One NGO Grant Ending and the Next Beginning",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTVlPcEM0T0ZVY29QT1o4aVlENUs1WFl3andiWXF1aUxTMl9BeXBkajZyTjdWblZiQ05CM1Q1RUppNkFYYlFFN1prZ1d3NXFTRW9FZ0NIeGp6UnVUMWJLaEM5T1RodTVhbndUazR4dEhJVzZSWlZfR2JSeDRySVZqdVBrQVpPWmRCZ084YWJHamlNRUhISnFVN3kwc2tlT09RZVhjeGFISWdkdEJMYlJyUnNROFFWVGxyV2RzcG4yUS1jSnNsQlhKNkZoWUlVWXBZczdNRmo0cXo4d9IB3wFBVV95cUxOazBLMEQwNWpuVm1oNlZkc0VJd0dvWmVmNmhxZWJBSV9iLURZNnBxZmRuRFlCbUJfZnV4b2RIYUtuTUJXdlJqVUZUUkJBZUhtNkpmNE9kYmZKRkQxTmlwN2QyX0JqRkVGZTM1VU1nRHc4REt2TVFxUFBWR09USnl6cXA0cjlqOTBOTVpZV0dHTzFzSURVZWhVSkhNemNUUktHVTlLY2MyVTVnYktHUGhkSE9iZ1l6bDkxd3V3YXdreHVkcE0wSWdleVhpdkNqdnZaQVFfdEgwel9mRTRsQWtB?oc=5",
+      "source": "fundsforNGOs",
+      "publishedAt": "2026-12-01T09:10:47+00:00",
+      "category": "Opportunities",
+      "image": ""
+    },
+    {
       "title": "South Africa vs Bangladesh 1st ODI: Live Score and Updates from East London",
       "description": "South Africa vs Bangladesh 1st ODI: Live Score and Updates from East London",
       "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-vs-bangladesh-1st-odi-live-score-updates-east-london-3051117-2026-12-01?utm_source=rss",
@@ -2172,42 +2397,6 @@
       "title": "Release of mosquitoes infected with virus-fighting bacteria slashes dengue in children",
       "description": "Large trial in Brazil confirms the power of Wolbachia to thwart several mosquito-borne viruses",
       "url": "https://www.science.org/content/article/release-mosquitoes-infected-virus-fighting-bacteria-slashes-dengue-children",
-      "source": "Science",
-      "publishedAt": "2026-12-01T09:02:26.457016+00:00",
-      "category": "Research & Discovery",
-      "image": ""
-    },
-    {
-      "title": "Europe looks beyond its giant telescope to its next big bet",
-      "description": "With its 39-meter scope nearly complete, the European Southern Observatory weighs bids for a next-generation instrument",
-      "url": "https://www.science.org/content/article/europe-looks-beyond-its-giant-telescope-its-next-big-bet",
-      "source": "Science",
-      "publishedAt": "2026-12-01T09:02:26.457016+00:00",
-      "category": "Research & Discovery",
-      "image": ""
-    },
-    {
-      "title": "Europe’s earliest farmers offered milk to their dead",
-      "description": "Pitted ceramic bowls suggest dairy, not booze, was the preferred libation 5300 years ago",
-      "url": "https://www.science.org/content/article/europe-s-earliest-farmers-offered-milk-their-dead",
-      "source": "Science",
-      "publishedAt": "2026-12-01T09:02:26.457016+00:00",
-      "category": "Research & Discovery",
-      "image": ""
-    },
-    {
-      "title": "When humans walloped an asteroid, we left a stadium-size crater",
-      "description": "European spacecraft Hera surveys damage left in 2022 during a key NASA planetary defense test",
-      "url": "https://www.science.org/content/article/when-humans-walloped-asteroid-we-left-stadium-size-crater",
-      "source": "Science",
-      "publishedAt": "2026-12-01T09:02:26.457016+00:00",
-      "category": "Research & Discovery",
-      "image": ""
-    },
-    {
-      "title": "‘Enormous fear’: Scientist shares arrest by ICE despite pristine paper trail",
-      "description": "Impossible visa timelines and delays left Di Liu vulnerable—and may snare other scholars with legal status who travel domestically",
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
       "source": "Science",
       "publishedAt": "2026-12-01T09:02:26.457016+00:00",
       "category": "Research & Discovery",
@@ -2304,6 +2493,15 @@
       "image": ""
     },
     {
+      "title": "The first 'GTA 6' patch is live: 7 fixes address fan complaints",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeTJtYkYtczdkLUlZRXBpUjNobEJHTUVKek9yQ3JRNDNTYzM3blpFbmlqckU1T29mcWhUVFFjUFU1VWtEbTVXOTR4OThnUHc0SHJEVEx0VkRnYVFSWjJPX2ZhdHlIc3QycDFrS21sRE5QbTBZbUxudWctbFd2TkNMc1k2cXF1bHhvYnc?oc=5",
+      "source": "Mashable",
+      "publishedAt": "2026-12-01T08:41:08+00:00",
+      "category": "Updates & Patches",
+      "image": ""
+    },
+    {
       "title": "Oklo Stock Price Prediction: Analyst upgrades meet a fragile rebound setup",
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUm8xcjNCeGZYNFVVOHJVUURtYVlDbU5qUlJLelFGU094dkpseG5TZk8tV29MaFlxQkdwLXRETU0wcHFkVVFUX0tBQXNTQnJUUk91WXF4SktjMEpDQ0E1a3gzSnJ6NmVaRzk3aDNUZ3RiTWpwb0F4djRjRW5YYnNuZTVnM3lhemk3cXhIUGRlMWVTN1lRRnBOQ1FmZTY4ejlE?oc=5",
@@ -2322,15 +2520,6 @@
       "image": ""
     },
     {
-      "title": "Issue of algorithmic manipulation is of “seminal importance”, requires legislative interventions: SC",
-      "description": "The petition in question argued that online platforms use algorithms to influence what people see, think and choose, often without users knowing. The post Issue of algorithmic manipulation is of “seminal importance”, requires legislative interventions: SC appeared first on MEDIANAMA .",
-      "url": "https://www.medianama.com/2026/12/223-issue-algorithmic-manipulation-seminal-importance-legislation-sc/",
-      "source": "MediaNama",
-      "publishedAt": "2026-12-01T08:10:51+00:00",
-      "category": "Policy & Regulation",
-      "image": ""
-    },
-    {
       "title": "USN-9194-2: lightdm-gtk-greeter regression",
       "description": "USN-9194-1 exposed a graphical login regression on some Ubuntu 20.04 LTS systems using LightDM GTK Greeter. This update fixes the problem. We apologize for the inconvenience. Original advisory details: Adam Bedard discovered that libXrender incorrectly handled certain responses from an X server, resulting in a heap buffer overflow. If a user...",
       "url": "https://ubuntu.com/security/notices/USN-9194-2",
@@ -2338,15 +2527,6 @@
       "publishedAt": "2026-12-01T08:10:46+00:00",
       "category": "Updates & Patches",
       "image": ""
-    },
-    {
-      "title": "🔌 Get Amped⚡ Your Donation Gets a Free Match!",
-      "description": "People used to talk about being “off the grid” and connecting “in cyberspace.” But most parts of our lives connect with technology now, whether that’s education, healthcare, talking to friends, or getting to a new restaurant. To put it plainly: our world and the web are one, and that makes your digital privacy and free speech essential. By...",
-      "url": "https://www.eff.org/deeplinks/2026/11/get-amped-your-donation-gets-free-match",
-      "source": "EFF",
-      "publishedAt": "2026-12-01T08:07:05+00:00",
-      "category": "Policy & Regulation",
-      "image": "https://www.eff.org/files/banner_library/power-up-banner.png"
     },
     {
       "title": "Marvell Technology (MRVL) Stock Price Prediction: Analyst cuts collide with a still-bullish consensus and a tight post-earnings setup",
@@ -2385,42 +2565,6 @@
       "image": ""
     },
     {
-      "title": "Liquid Hydrogen-Powered Aircraft Market Outlook 2026:",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaU12VE5yNDAxN0d4a1F1SlRQdmJfNXUyUk5fdkhSUzQtR0pSRV9oMUgzWkFDMi1rTXptOGlOcU9tQzFTY2praFhLWVpiSzFUR2hqemplbUdzUkNHWS1JWXMzVm1MT3piTjMwSG5EZDUwWDlxQmV2VmhFZlU0LWlXNURTVDVNTzExS1pYSG82eVRjQQ?oc=5",
-      "source": "openPR.com",
-      "publishedAt": "2026-12-01T07:55:23+00:00",
-      "category": "Trends & Forecasts",
-      "image": ""
-    },
-    {
-      "title": "Academic Medical Center Market Forecast Reveals Key Industry Trends Up to 2030",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcjlxMUo3RFVrYnR4Q094RkdfQWhDYmNvempRVEJMX0tFTzN3VHJ2ZW9OdVU4VjFIRVp0ZUpXWmFDbmxkSF93UFNyOWpIVHdBNGM2R2VUMWRJeVhFQmJPQ1RWUVlsRGc4R2phejdSNnZ0d1ZoYzVEeXlEODVFLXdMYnVFRWRRanZhY3hUU3RmRV8zWlY3X1BOUC1aSzM?oc=5",
-      "source": "openPR.com",
-      "publishedAt": "2026-12-01T07:48:19+00:00",
-      "category": "Trends & Forecasts",
-      "image": ""
-    },
-    {
-      "title": "Alibaba (BABA) Stock Price Prediction: Shares Hold Near Short-Term Support as Analyst Targets Reprice Cloud Expectations",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU1FRZmV0Z1RSa0htRUYzeEIyT3BmRnlJQWhZdTc1UnhqaENZcXYwUEtyQnJ0NUc4RE5WZ0tBNWZqM2trLU1uOGpXelZNVXpuWDJaRDJBYUV1aWpKRTEyY3lua1pLeVhVTm94QnFMZEg4b05xVDdGMmFBa29oeFNyWWFDbXVuR2hWaC02R2hmbFZhRWZrNlQ3SWtuUQ?oc=5",
-      "source": "Blockchain News",
-      "publishedAt": "2026-12-01T07:45:00+00:00",
-      "category": "Trends & Forecasts",
-      "image": ""
-    },
-    {
-      "title": "Netflix (NFLX) Price Prediction: Neutral momentum, bullish pullback structure, and analyst upside still intact",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeW1JaTdZN0hiVkRHSU5XWVBLdXF4ZzVLWVBhZjZWMUhtVmoxMUNHa0RMY2xBUDJ5Wk5lMkhnVGlyb201bGhtTmlEVmQ2TDZIRXVsNDk4TE8zZmpHRlVRZmUyUVVNYTdHUldka3Y4Yl93SGpDUHRvZEoycDFrMHNFMk1ybkdYQnZRMlQ1c2RwQ0pWcnBWMVVoRm1yb29OeTgzR21JTjZ3ZlQyQWM?oc=5",
-      "source": "Blockchain News",
-      "publishedAt": "2026-12-01T07:43:00+00:00",
-      "category": "Trends & Forecasts",
-      "image": ""
-    },
-    {
       "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
       "description": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It...",
       "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
@@ -2448,33 +2592,6 @@
       "image": ""
     },
     {
-      "title": "Video: Briefing Call On ‘India After Net Neutrality Regulations’",
-      "description": "Watch MediaNama's briefing call on India's Net Neutrality framework, telecom sector economics, network usage fees and the future of the open internet. The post Video: Briefing Call On ‘India After Net Neutrality Regulations’ appeared first on MEDIANAMA .",
-      "url": "https://www.medianama.com/2026/12/223-india-net-neutrality-briefing-call/",
-      "source": "MediaNama",
-      "publishedAt": "2026-12-01T07:30:35+00:00",
-      "category": "Policy & Regulation",
-      "image": ""
-    },
-    {
-      "title": "Meta Platforms (META) Stock Price Prediction: Meta Holds Above Key Support as Analysts Reprice 2027 Spending Risk",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbHBLRkM3X29qTEpCc0syLWg2X0pCYnpGOU5mSUkwTFVwWFhGN3NVV2tHRERDRzZSTDJJZHE1ZUh0YjV3bWQtRm1fZEFzOG9BM1ZSdk0xNFlrSHRQb3pSTXg2c2hlb0VMeG1pamRLOHg1emsyVGFvNHFkc19OTHFCMjFUZVJ4eE5wVThDeFFmbFlNaVdBT0E?oc=5",
-      "source": "Blockchain News",
-      "publishedAt": "2026-12-01T07:30:00+00:00",
-      "category": "Trends & Forecasts",
-      "image": ""
-    },
-    {
-      "title": "TRAI tells caller-ID apps to upload spam reports daily to the new UCC data portal",
-      "description": "TRAI has directed caller-ID apps and phone diallers to share user-reported spam data daily through its UCC Data Sharing Portal, enabling telecom operators to identify suspected spammers and misuse. The post TRAI tells caller-ID apps to upload spam reports daily to the new UCC data portal appeared first on MEDIANAMA .",
-      "url": "https://www.medianama.com/2026/12/223-trai-caller-id-ucc-data-portal/",
-      "source": "MediaNama",
-      "publishedAt": "2026-12-01T07:26:34+00:00",
-      "category": "Policy & Regulation",
-      "image": ""
-    },
-    {
       "title": "STEM campuses to senior leadership: Cognizant global HR leader on advancing women in tech",
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNDhSRXRvUjVUaEdxd1JHaGFWOGIxQUZGRjR4bElLY1JfalM3MndmbnNQWm5yWmxQYU5EOFJQRXVVeFVoSGYyZXA1TndIQ0p3T3FLRlpRdktNRTVRcldFWjVyaHhkTW5GSFBpQjllS25nS2s2UWhFRzhGMllxWDlLNnNTakY2dTJoSWN6TlhDb2ZrZEpoLU1rVFQwaGNKUHZzS21VcEJ6OHpudWptQ1Y2dkNmUHVaVTFueEdmVjFrZHQ0X3FLZ2l2Z2FPbW4wVWhsWFVJUWIwTQ?oc=5",
@@ -2491,15 +2608,6 @@
       "publishedAt": "2026-12-01T07:17:10+00:00",
       "category": "Notifications",
       "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/NPCI-UAE-featured-1.png"
-    },
-    {
-      "title": "India crosses 1 billion UPI QR codes, with Yes Bank and Axis Bank accounting for 94.6%",
-      "description": "Axis Bank added nearly 115 million static UPI QR codes in October, accounting for around 93% of the monthly national increase. The post India crosses 1 billion UPI QR codes, with Yes Bank and Axis Bank accounting for 94.6% appeared first on MEDIANAMA .",
-      "url": "https://www.medianama.com/2026/12/223-upi-qr-codes-cross-1-billion-october-2026/",
-      "source": "MediaNama",
-      "publishedAt": "2026-12-01T07:06:12+00:00",
-      "category": "Policy & Regulation",
-      "image": ""
     },
     {
       "title": "Eight Sleep offers free replacements after update disables some of its older devices",
@@ -2529,15 +2637,6 @@
       "image": ""
     },
     {
-      "title": "Delhi HC protects surgeon Devi Shetty’s personality rights, but no automatic takedowns of new deepfakes",
-      "description": "The court found that fake medical endorsements attributed to a well-known doctor could put public health at risk. The post Delhi HC protects surgeon Devi Shetty’s personality rights, but no automatic takedowns of new deepfakes appeared first on MEDIANAMA .",
-      "url": "https://www.medianama.com/2026/12/223-delhi-hc-devi-prasad-shetty-personality-rights/",
-      "source": "MediaNama",
-      "publishedAt": "2026-12-01T06:25:04+00:00",
-      "category": "Policy & Regulation",
-      "image": ""
-    },
-    {
       "title": "UK Ministry of Defence Updates Commercial X Guidance for Rapid Defence Innovation Procurement",
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcHlXMTJDRllWQnk4TC1tWlVrTjZOQWdfZEQtcTl3eFlJMElLTnVmMTRISTNrVEZubHlXcW5jMGdSX3JIdi0wYmFmcTdJSDVhTHhKRExkRlVJWmtFeEFpYXNlb1pjMGhLdTZXNW9XQkFwWTJlTDE0clNvaFEyQUZhbVNYak14VFY2YTZXRkt3VUF4M2syVkUtYjFyMnVEUQ?oc=5",
@@ -2553,15 +2652,6 @@
       "source": "shattered.io",
       "publishedAt": "2026-12-01T05:44:11+00:00",
       "category": "Updates & Patches",
-      "image": ""
-    },
-    {
-      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
-      "description": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer....",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
-      "source": "NASA",
-      "publishedAt": "2026-12-01T05:05:00+00:00",
-      "category": "Research & Discovery",
       "image": ""
     },
     {
@@ -2606,6 +2696,15 @@
       "url": "https://www.nsf.gov/funding/opportunities/mps-mathsci-mps-mathematical-sciences-research-programs/nsf26-520/solicitation",
       "source": "NSF Funding",
       "publishedAt": "2026-12-01T02:33:04.227187+00:00",
+      "category": "Opportunities",
+      "image": ""
+    },
+    {
+      "title": "Ontario Junior Exploration Program in Canada",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlVZSEQ5bHdMMU5qdEYyZmU2OEsxVG4yUXVLSGhtQ0Nzd0V2a29yTjlGTGhaSEZ3dUsyY3Q3WHJTTmlZcEFfWG1fNkFxeWQzNUMzTEltT3otQ182RTBxZkVVS1ZYLVFZZzRJUGtuZ3o2V1ZQWkRFVE5ZZ2Z2WkRqei1ucWxQdnhYd3N5dDVfUkhRMEN5UWVJa3VTb21zRTVGWWhSRXYwM2nSAZwBQVVfeXFMUHFpbmR3UmZhYW9xQzJ6Q3VtaEUxMDJMZ3FZTGFKeFIySWh3OGpaenk3czJFbW5KVktLMEFDSEpvS0V5TDd5Y1F1NGtQbm9NeWJxMHp2YjJJYlJibXliVl9ycmRaSDFpN0hHNFVBX2pNSHc3b00wU2hMNG9fSG9xOGpNcFBIMGp4aWZqTWo3MjRFb1FpTE9UWFhMTGxO?oc=5",
+      "source": "fundsforNGOs",
+      "publishedAt": "2026-12-01T02:02:14+00:00",
       "category": "Opportunities",
       "image": ""
     },
@@ -2673,12 +2772,12 @@
       "image": ""
     },
     {
-      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-      "description": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-11-30T23:16:29+00:00",
-      "category": "Updates & Patches",
+      "title": "Who Pays to Maintain a Check Dam? Finding Grants for Long-Term Watershed Work in India",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUnRGZzJMak1NLXpWbTRzMjdDNmlobm5mbWZNb0wzakZfYlpOb2hBQlkwbWpTUlY5ZU0yRzAtbXU1bE5zdjhuWDFjVTFGcTlqTjhiMDNLYWJkbGRDTEJzbU9BLXd2cTFfZWdKbjdPRmVZVF81cjRDaUMyOFZibE1QN3F3T1FEc2dCV09xZ0dWejlpd19IQkRWTnRhSXJxZ2RrQjdJOE1qakhLQ1FxTGNQQXUtcEVkdDNEMDh6c1R5ZzY0NnhsZE45MGktWlhndHZnU0ZoTHI3TmZVWWtWOGR1WGtfaWZWQzNN0gHuAUFVX3lxTE1EVG9OTjREcTdQb0xGeUJKaV9NNHBNTmtXUDY3WWRZdFA4Q3hQaVlBZElGM19Cd1VVSmw0VUgzOGxsUm85NGZndzByZEZaU0lfdzAyd3JIOG1rTl9mSU1semFYYUFLMVJPQjF3cy1jcmhJeTBuMzR2TWtiVTJHSVFRQ3Z2eF9EOW9uQ1lERnBLNDE4TFl6UzZ3MjVNbkhNZHJNbEN3VHp2dU0tSmhsczlWY3JXSkxOY0V3bkJTOWctR3RJUEdjb3VpNGx3bEU4Y0taV3otdk5vbWNmSmtoMHFRVlJqYVRxMlM0WUx5Wmc?oc=5",
+      "source": "fundsforNGOs",
+      "publishedAt": "2026-11-30T22:49:57+00:00",
+      "category": "Opportunities",
       "image": ""
     },
     {
@@ -2691,67 +2790,13 @@
       "image": ""
     },
     {
-      "title": "RFAs: Gut Microbiota International Call for Projects",
+      "title": "Broadcom and CISA Sound Alarms on Critical Cybersecurity Flaws",
       "description": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ2NDUVphbzdJVnYwS2RPdmZqb1p3VF9ORnBMVXUzcnFXdEczMmw3ZkRqdFNOYTNac3NraVI2ZFk0ZnUxOVBIeVY2dG1vanJsanBXZ09VWjRxT2JFWXJma1ZvVXBfN2NucXI4RkVEdnpnbGFxS2tvZnFUVXI0RlZPSjNZV3NKUXphSXFCTEJnVGtDMmVuM3d2Tkxn0gGfAUFVX3lxTE9SR1ZrdDdoODlYaXQ3YjduYlBGYXhWU2MyaFNwQkdsNFhfZ1FiUVFNMlZJV2ZIOV9NM1VjUXU2WVFMcnY5RXRwYklMd1ZZS3JQOFdhUVowMW42WElVXzNZZGtOUVJ6MEstWk1aX1NBeUZ5bDktWm9CVEtVLThVSTZGZUFkNUVFY3B2OE1OOXI0OUYwWnNielNLVC0tUllrZw?oc=5",
-      "source": "fundsforNGOs",
-      "publishedAt": "2026-11-30T22:06:12+00:00",
-      "category": "Opportunities",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR0E3Mm1JbEhQLTJyZzdZOHp5LTZoQUNhQXpNcUtZTnpWVWd4R25xbUJya2lIQU12dW9SWmprcWNkNmxYWXJmN09yT0Y5dm9kN0dpcXEyR2ZaNWxERHIzTTV0UlNlajJDZFh2SmNqNXo4VXV1bU85YmYyOTY0ZnhfN2RCa0hIWVA3MmNIcHY0ZG1CcjRyZ1I1WV9NQ3BtNE9xTWhDcW5rSTNaWHZCUXh6LXFiajlTUVU?oc=5",
+      "source": "Campus Technology",
+      "publishedAt": "2026-11-30T19:23:10+00:00",
+      "category": "Alert",
       "image": ""
-    },
-    {
-      "title": "UN Women Call for Proposals: Increasing Accountability to Gender and HIV",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcm5lMXJLR0dtbWJiQW1ZTEtPaHZJQnMzMXZtT3NmbDhXb1dOUF8zRXcwTkJsdklKck53NG5yaU9uQXN6bl9tZk5sbkNxTTE4RnExdXZoM0Vwbms1QTV4bnNnU2RkcFBrOC13VlA2RkVnMjB0SC1DVmh5OV9yR2FzdGxpQmdPTjA4eFRoNFdnNWhjN1FmNmpoZG0tT2xVXzcxVjNYOU5JYldhYnFxMk5MZm9ZaWVzQ285ck1rWmRKN0VVSXpxbk8w0gG7AUFVX3lxTE04MV9Kd2FBQWxkMVNxQXE1bUQyZm5iQXN5YzhTLXUxRGFJQkVXNVBiMHpoemg2RGJUbVB0VXFadHpsemtWWHhaMFlDOUttT08xc0FiUFhCM3BlTkhLaXM4S0JFaXJTSXhpY1hnbGZMMTE0QlViaGRMVmFfZGxEUElyRUQ5ZjZ0UTZpZmg3ZWlkNGtUZ1UxVFJuR2NYSHFZT0F4N1pDcDNVRC1tb1l0YlE1cU84QzJjaTg4WW8?oc=5",
-      "source": "fundsforNGOs",
-      "publishedAt": "2026-11-30T20:59:10+00:00",
-      "category": "Opportunities",
-      "image": ""
-    },
-    {
-      "title": "The State Of Life Science Automation In 2027",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbmNtaHRDQ0pmRS1pbU1iQnplTkppV2JINGR3RHVxZTk3aVR5WGdHWUxHX2pwLTM5YWVENTdCSmZQOHcyUXdyeVBMTWU3ZmVLQ0ZkSTlrRGk4UEVQclVLbnd0aDRWMzRwajNUblEtdkVvbnFDSENYbURhSmpXcDZLVGtnSXQ0U2QteVFZZVdXNFN6Nm5IR0lYMFZsMEQ2Q0t5V1QwLVplX2FicVplU3RSWFFYS2RWeFJjMmhiSmN6c21rRUtGUElRRURfVER4N1hXMlU5eFdpNHV1RGtUQkRxa2V4MmM3eEswa1ZSdmVLWTVPdUlrdm1qRg?oc=5",
-      "source": "Automation World",
-      "publishedAt": "2026-11-30T20:35:18+00:00",
-      "category": "Updates & Patches",
-      "image": ""
-    },
-    {
-      "title": "GrapheneOS Delays Google Pixel 11 Support Over Missing Hardware Security Protection",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53SWFBUmYyQ2xscXY4czN1QnROU2VoZ0Q3TENBSGFsbm8wbmwtRDdHY2xwZzI1eEZUSXNqRmlkcllRNzBwREtFX3VaYWRfVUdIR0lxckd3X0Q5NkFYVEJ3cGFBQnRibXYtX0pYMWdRV3JBUQ?oc=5",
-      "source": "GBHackers News",
-      "publishedAt": "2026-11-30T19:47:56+00:00",
-      "category": "Updates & Patches",
-      "image": ""
-    },
-    {
-      "title": "New Galaxy A35 update brings November 2026 security patch",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWFNQRk5vYzZ0SkRfbWZTSGlNYl92MmxLY0VMZzZPQ0g5R0ZwQ0sydlF5dXV3ajh6anRMSU9pRzkyUXViTXRHQlE3d1MxRDdGNHdIMDI3WV9OWXA2czhaWGRPMF80VWg4RE93UHI4ZUpRNEVhb3JlSzJwMHNQeTQ4S2lvN1g5bGw5TFJnbkd6WGFJcmc?oc=5",
-      "source": "SamMobile",
-      "publishedAt": "2026-11-30T19:28:00+00:00",
-      "category": "Updates & Patches",
-      "image": ""
-    },
-    {
-      "title": "PM Modi to inaugurate 5th edition of SEMICON India 2026 today",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOekpJYkdFOUQ1cGFRWmlWTWVZMXlPb1N5WlZVUGFScEt3YkhBTFJZamZHelBsZWdRaFFPcnpvblhFX1U0Qk16cXR1d2VPX09XZk1PMzVLbFlLbGVTdlB6ZHVKU3hEcUk0Nmo3LWsxRkJpVk0wOHVQblZldTNsY0w0RWVmNERNSEIySVNkUXNla1E?oc=5",
-      "source": "DD News",
-      "publishedAt": "2026-11-30T19:05:31+00:00",
-      "category": "Opportunities",
-      "image": ""
-    },
-    {
-      "title": "High ratings and frequent updates don't predict revenue among 100 top-grossing mobile games",
-      "description": "Regular updates and high user ratings do not necessarily translate into higher revenues for mobile games, according to a study of the 100 highest-grossing titles in the sector, published in the International Journal of Electronic Marketing and Retailing.",
-      "url": "https://techxplore.com/news/2026-11-high-frequent-dont-revenue-grossing.html",
-      "source": "Phys.org Technology",
-      "publishedAt": "2026-11-30T17:40:01+00:00",
-      "category": "Updates & Patches",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2023/mobile-game.jpg"
     },
     {
       "title": "AI barely dents mobile traffic as Ericsson warns of heavier demands ahead",
@@ -2761,42 +2806,6 @@
       "publishedAt": "2026-11-30T15:30:00+00:00",
       "category": "Alert",
       "image": "https://image.theregister.com/?imageId=5313339&width=800"
-    },
-    {
-      "title": "Call for Proposals: Joint Research and Innovative Projects on Artificial Intelligence (Malta)",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVpkZFhqLUM4Y0s4XzF2MlNPU1FUN1FmbkJDbDlKZloyTzh3MEw2SmJaZms3OHRQMWJ6Z0wyaVRQQUZzTEZfcVIyN3VxaTZibUgxSDRnWG0yOGRKbkFpd2w0dk5KM1Z5TXFVSklnUEluOEt5ZkFiWlgwemh2bW5PMmVYLWl4dHRxU2pnUnpIS2doejdiNERkc2p4S2pmVmZ6TWtWZTZGNnpwaUtDSUNBcjRZZXNMN0pqcXdBZ2JXSUhmb2dzcjZQQ3A2clrSAdIBQVVfeXFMUE5uaHFHcFU1a1N3OW9IZDRRdGlKRVFTeFJwVzhrWlBvck14eXA4bnJGWldkTW1UNkI0UEp6N0pnNXNSWXAtTTVfcDRlQk4zUGFxRkJwclZGZlBoNndnOGdCSTF6N1FhUnUwOTFNX0c4aUZCd2F3YWs3aEFQakxNLUlsZE1pMlFudlFVclgyNnVZeWZjVzdmT256a2lQQk5WSlFYcFotV2UwUU56SS1HMnVPMURPa2doNVJZZ09XR1Nrc19CcWJlSlZtTWlJOXYyRXFB?oc=5",
-      "source": "fundsforNGOs",
-      "publishedAt": "2026-11-30T14:55:24+00:00",
-      "category": "Opportunities",
-      "image": ""
-    },
-    {
-      "title": "IIGF 2026: With 111 crore internet subscriptions, India focuses on digital inclusion and network security",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVnJBaVFxOW9CdzhtRTkzYzBpemthRmxCRFZOaHk3NHpua0JSakZ5LU56eWprOTBpa21PTlBBSUhhWlVpYUpTTVI1NlJNdWhEMVE5QWl2WVktdkFHcW9PWXRrZmJCMkM2QzR1NjE4WGJiTWM0RkpGc1UwWDdvWkwzRDlqU0taNzZsR2Y5UWgtdndkNFJhVjBNeU1NNThFQ3JxLTR5UUhrX1JMclpTcnpqb0ZuaXdfU2E1SVFmaklmbUZ0R1NzdUZiU2tmVEVPSldKc3lSU2s4cTktMFY5TmI5eDdENnpXWXFsTzF4Z0h0YTZNeUdrdjdTZ3FZVWhUeFpiS2tTQ1dHd3pXM1d60gGSAkFVX3lxTE1rRHZjTW1KdWNjdXBiV25Uby1OMy0yZ0FUUnhhX2JuWUlQQm1mOXlINGhxa2lMMVhMel9uc3JyYTg1b3JFb2VVLWZ1cElVQTQ1aTRZYXJWQldBdUpUQXVoMk1MWHBuVHpQbnk1U1NnelVqcms2NHE0R1Z1NFd1WnN2b3NCR29rYlJLcmNVUnlmajFSUWt3WW9mSG1JM0gwX2ZrUHhCYkRqYU9WaEdqM3hqSFJaUHBBQjdRYkhNcTFTYUFsMDJjM1pleVpvaXQ1MGF5cFhUT1dPVnpZeEcyaGVnN0hOblkwZnVzNWl4ODhCbGFRbm1qSmJiUXBvRFdTZkFybnZaZjFtYlJxNWNsUExraWc?oc=5",
-      "source": "ET Government",
-      "publishedAt": "2026-11-30T14:47:36+00:00",
-      "category": "Opportunities",
-      "image": ""
-    },
-    {
-      "title": "54,000-lb Boeing Chinook upgrade reaches its first frontline US Army combat unit",
-      "description": "The U.S. Army has delivered four upgraded CH-47F Block II Chinook helicopters to the 4th...",
-      "url": "https://interestingengineering.com/military/us-army-chinook-helicopters-fort-carson",
-      "source": "Interesting Engineering",
-      "publishedAt": "2026-11-30T14:33:50+00:00",
-      "category": "Updates & Patches",
-      "image": ""
-    },
-    {
-      "title": "Quectel and Canonical Partner to Accelerate IoT Development",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYk5kN0dDelNvbkhIMnhOVF9BWGw4SndtWUZkZHlEbllHZzZFQjB4VjVYRF9ZREFORFdmVDhWdnhRWlVlWFg1OEl6NzBXVjdzZ3c1N1hORzVLOEN0TUZGVFFncDN6Yk94NEswSHU0QlhfcXVBOGw4bmt1U2t4ZGRxNjRWek5ELXNz?oc=5",
-      "source": "01net",
-      "publishedAt": "2026-11-30T14:04:00+00:00",
-      "category": "Updates & Patches",
-      "image": ""
     },
     {
       "title": "CERT-In Warns of Unauthenticated SQL Injection Vulnerability in DIGIT Core",
@@ -3076,15 +3085,6 @@
       "publishedAt": "2026-11-26T02:53:40+00:00",
       "category": "Alert",
       "image": ""
-    },
-    {
-      "title": "California warns of flooding as King Tides peak over Thanksgiving",
-      "description": "Parts of the Canadian province of British Columbia may also be affected by the storms and flooding, which come as millions of people travel for the holiday.",
-      "url": "https://www.bbc.co.uk/news/articles/ckn806qq760po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "publishedAt": "2026-11-26T01:22:55+00:00",
-      "category": "Alert",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6396/live/c71ce590-e919-11f1-8383-53f283141713.jpg"
     },
     {
       "title": "Why CERT-In’s AI security auditing guidelines are dead on arrival",
