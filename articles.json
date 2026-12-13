@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:16:00.490901+00:00",
+  "updatedAt": "2026-12-13T08:33:17.002128+00:00",
   "daysKept": 15,
   "articleCount": 360,
   "categoryCounts": {
@@ -17,6 +17,249 @@
     "Opportunities": 30
   },
   "articles": [
+    {
+      "title": "Voyager 1 resumes talking to engineers after a computer reset",
+      "description": "Have you tried turning it off and on again? Allow two days for a reply",
+      "url": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
+      "source": "The Register",
+      "publishedAt": "2026-12-13T08:33:00+00:00",
+      "category": "News",
+      "image": "https://image.theregister.com/?imageId=249462&width=800"
+    },
+    {
+      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+      "description": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-13T08:11:11+00:00",
+      "category": "Research & Discovery",
+      "image": ""
+    },
+    {
+      "title": "Vinesh wins big vs WFI, Delhi High Court allows her to compete in Haryana trials",
+      "description": "Vinesh wins big vs WFI, Delhi High Court allows her to compete in Haryana trials",
+      "url": "https://www.indiatoday.in/sports/other-sports/story/vinesh-phogat-delhi-high-court-reverse-wfi-ban-nationals-3060245-2026-12-13?utm_source=rss",
+      "source": "India Today Technology",
+      "publishedAt": "2026-12-13T07:43:00+00:00",
+      "category": "Policy & Regulation",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/vinesh-phogat-134443107-16x9_0.jpg?VersionId=_e2gafL9hRkLtGP8a4EasW9i2e4pV2RZ"
+    },
+    {
+      "title": "Goal LA Olympics: Lakshya Sen walks off 2026 with new weapon in his arsenal",
+      "description": "Goal LA Olympics: Lakshya Sen walks off 2026 with new weapon in his arsenal",
+      "url": "https://www.indiatoday.in/sports/badminton/story/lakshya-sen-bwf-world-tour-finals-olympics-3060237-2026-12-13?utm_source=rss",
+      "source": "India Today Technology",
+      "publishedAt": "2026-12-13T07:40:16+00:00",
+      "category": "News",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/lakshya-sen-133522286-16x9_0.v0hdftp3yqhburrfjkapobkfcoblo1tc-gpo-hboddo?VersionId=JHGoWODZK9uDmIBX7xE2PvFQ395V44Rz"
+    },
+    {
+      "title": "Hot Mercedes electric simulates palpable gear changes & engine growl",
+      "description": "Mercedes just unveiled its first all-electric C-Class sedan, betting on nostalgia to win over skeptical American buyers. Continue Reading Category: Automotive , Transport Tags: Mercedes , Mercedes-AMG , Electric Vehicles , Sedan",
+      "url": "https://newatlas.com/automotive/mercedes-amg-c53-electric-sedan/",
+      "source": "New Atlas",
+      "publishedAt": "2026-12-13T07:03:00+00:00",
+      "category": "Innovation",
+      "image": "https://assets.newatlas.com/dims4/default/111400b/2147483647/strip/true/crop/1200x800+0+0/resize/1200x800!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F94%2Fcf%2Fc19e73704f79853bbf7a7b62bfec%2Fpre-media-26c0366-018.jpg"
+    },
+    {
+      "title": "Live: Sri Lanka opt to bowl, Vizag ready for Rohit-Kohli show",
+      "description": "Live: Sri Lanka opt to bowl, Vizag ready for Rohit-Kohli show",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-1st-odi-live-score-updates-kohli-rohit-gautam-gambhir-3060212-2026-12-13?utm_source=rss",
+      "source": "India Today Technology",
+      "publishedAt": "2026-12-13T06:47:58+00:00",
+      "category": "News",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/breaking_news/202612/rohit-sharma-1309309-16x9_0.7hymcww-zih5vyovhkbzu7jmc63rtyuzdgf7xiygx9q?VersionId=bOakiX_zanAdPhoMggdsfYAMnUa23Sin"
+    },
+    {
+      "title": "Nathan Smith's delivery snaps Alex Carey's bat in half, teammates stunned",
+      "description": "Nathan Smith's delivery snaps Alex Carey's bat in half, teammates stunned",
+      "url": "https://www.indiatoday.in/sports/cricket/story/aus-vs-nz-nathan-smith-delivery-snaps-alex-carey-bat-perth-test-3060208-2026-12-13?utm_source=rss",
+      "source": "India Today Technology",
+      "publishedAt": "2026-12-13T06:35:42+00:00",
+      "category": "News",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/alex-carey--nathan-smith-133443555-16x9_0.png?VersionId=msSnJAEFm.k0RiSbnJR9Bz2fdxpAtTJ8"
+    },
+    {
+      "title": "CERT-In issues critical Google Chrome warning and Microsoft product advisory",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONDMwSFRrUVFYNWltR2kyRTdLU2xsM1FuaVFDRV9DekRnRHFBZU9waGFuZV9wN1NvdVo0dFNONnc1NnNDak1PRFY1T052U1JXMXhUNnk1aUR0dHFOelFoT3Baek1mWnZLRkQ2UEpvcTJKT3A2OUNnT3IzWUxrekN3OWIwMVV4bUxkLWcwaVpkbGZ0VVJWTHRVYmpDeG1BV25RbGFzQUFQR1RWWm9Td0JBWmlIREJ0REZKLUswdlc0NGRwczhEa19sUXNOa0F6eUIxd0ptbXF0SDlIRjFRMW03SlU2UEFTYWhBSDd2cENOSERDUVJQbHB5RNIByAFBVV95cUxPSDFPQTZMaHQxSTBNMFBELWQza1gxa01JelFLQldESzVhQ2tPY1NNUkRtXzI5MHNGS2Nybmlna3JPUldSTkI4bVVRdVlMVjVsa1NvOWJ1Wm14MVllQWJCa1BqUl9zTXdIbHVjdVgtMjFndm51Tl90TVkxZXVVNGxwNXZqenBua0JPcGdrWHZhX095SDFIOGVSaENGall2S0Zzb2dfRlVDNFhtQ3ZYeDZIVzZmd0VBRzcxaGtiVkdOZXhPWWlNYWRMag?oc=5",
+      "source": "TechGig",
+      "publishedAt": "2026-12-13T06:33:58+00:00",
+      "category": "Notifications",
+      "image": ""
+    },
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "description": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps...",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-13T06:14:43+00:00",
+      "category": "Threats",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1600/chinese-nepal.jpg"
+    },
+    {
+      "title": "Solid State Pump can Pump Air and Some Iron",
+      "description": "Compressors for workshops, aquariums, and everyday refrigeration are things we are very familiar with and use for a variety of tasks. However, they all share certain traits: loud, inefficient, but …read more",
+      "url": "https://hackaday.com/2026/12/12/solid-state-pump-can-pump-air-and-some-iron/",
+      "source": "Hackaday",
+      "publishedAt": "2026-12-13T06:00:39+00:00",
+      "category": "Innovation",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/A-Pump-With-No-Moving-Parts-10-53-screenshot.png"
+    },
+    {
+      "title": "Creatine may help build muscle and strength even without exercise",
+      "description": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater improvements in body composition, suggesting the supplement could help counter age-related muscle loss and support...",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-13T05:47:39+00:00",
+      "category": "Research & Discovery",
+      "image": ""
+    },
+    {
+      "title": "Australia's Mitchell Marsh retires from IPL, chooses PSL over 11-week tournament",
+      "description": "Australia's Mitchell Marsh retires from IPL, chooses PSL over 11-week tournament",
+      "url": "https://www.indiatoday.in/sports/cricket/story/mitchell-marsh-retires-from-ipl-to-play-psl-in-2027-3060191-2026-12-13?utm_source=rss",
+      "source": "India Today Technology",
+      "publishedAt": "2026-12-13T05:36:27+00:00",
+      "category": "News",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/mitchell-marsh-133850343-16x9_0.jpg?VersionId=O2MFrFaFrCCg18mPFna3kaGSG9ToIIR4"
+    },
+    {
+      "title": "Can FirstClub Beat The Quick Commerce Money Trap?",
+      "description": "Bigger isn’t always better. The adage fits the current state of India’s quick commerce industry, which has spent years chasing…",
+      "url": "https://inc42.com/features/can-firstclub-beat-the-quick-commerce-money-trap/",
+      "source": "Inc42",
+      "publishedAt": "2026-12-13T05:30:15+00:00",
+      "category": "Industry & Business",
+      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Firstclub-Outline_ftr.jpg"
+    },
+    {
+      "title": "Should late IPL withdrawals be punished? Ashwin demands accountability",
+      "description": "Should late IPL withdrawals be punished? Ashwin demands accountability",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ipl-2027-mitchell-marsh-withdrawal-lsg-ashwin-accountability-compensation-3060176-2026-12-13?utm_source=rss",
+      "source": "India Today Technology",
+      "publishedAt": "2026-12-13T05:17:25+00:00",
+      "category": "News",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ravichandran-ashwin--mitchell-marsh-131459543-16x9_0.png?VersionId=dGZ1O5OMhsrrtZOBqw5gufLzoB7EOWv8"
+    },
+    {
+      "title": "US defense to get major boost as $87 million contract is set to support next-gen military tech",
+      "description": "Critical Materials Group (CMG), a U.S.-based manufacturing company focused on modernizing domestic energetics production, has...",
+      "url": "https://interestingengineering.com/military/us-defense-next-generation-military-tech",
+      "source": "Interesting Engineering",
+      "publishedAt": "2026-12-13T05:16:54+00:00",
+      "category": "Innovation",
+      "image": ""
+    },
+    {
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "description": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid...",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "source": "NASA",
+      "publishedAt": "2026-12-13T05:05:00+00:00",
+      "category": "Research & Discovery",
+      "image": ""
+    },
+    {
+      "title": "Rajnath Singh Opens India’s First Military Drone Hub Today",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNVhpTGxkYVV4MGxzMWdYT1hQSy1Lcmd6LVlrem9KT2I1cWYtcHZIT3l4OW9FU2NUNHJsUHk5RnNhc3B3VU83U25aUFhlVzFaSk53a2pkNUJ3cVJ0eDI4djVRVlpORkMwY0xlUlpQUjc1RUVVU2s4Tl9hWEtvaG1lbUN3RGpteGt1cnRSTmFhSFJRVHdL?oc=5",
+      "source": "The Avenue Mail",
+      "publishedAt": "2026-12-13T04:32:18+00:00",
+      "category": "Emerging Technology",
+      "image": ""
+    },
+    {
+      "title": "The V8 is dead (at least in McLaren’s core supercar)",
+      "description": "I grew up in an age when most of us had posters of magnificent supercars stuck to our bedroom walls. I had the likes of the McLaren F1, Ferrari F40, Lamborghini Diablo and Porsche Carrera GT staring back at me every morning, their outrageous proportions and even more outrageous engines serving as the stuff of childhood dreams. Continue Reading...",
+      "url": "https://newatlas.com/automotive/mclaren-ditches-v8/",
+      "source": "New Atlas",
+      "publishedAt": "2026-12-13T04:03:00+00:00",
+      "category": "Innovation",
+      "image": "https://assets.newatlas.com/dims4/default/c823da5/2147483647/strip/true/crop/2200x1238+0+0/resize/1440x810!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F06%2F13%2F739b939f436ca3905193a37942de%2Fmclaren-750s-v8-hero.jpg"
+    },
+    {
+      "title": "World’s oldest wild bird returns to Hawaii, may become mother again",
+      "description": "At 75, Wisdom, the world’s oldest known wild bird, appears to be pregnant again. The...",
+      "url": "https://interestingengineering.com/science/worlds-oldest-wild-bird-returns",
+      "source": "Interesting Engineering",
+      "publishedAt": "2026-12-13T03:55:16+00:00",
+      "category": "Innovation",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/nijj00hyccm.jpg"
+    },
+    {
+      "title": "Virat played for India, Taruwar didn't. But other Kohli found a path to his dream",
+      "description": "Virat played for India, Taruwar didn't. But other Kohli found a path to his dream",
+      "url": "https://www.indiatoday.in/sports/cricket/story/taruwar-kohli-virat-kohli-friendship-versant-cricket-india-dream-3060127-2026-12-13?utm_source=rss",
+      "source": "India Today Technology",
+      "publishedAt": "2026-12-13T03:30:02+00:00",
+      "category": "News",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/virat-kohli--taruwar-kohli-1302227-16x9_0.png?VersionId=4QYG0d_w2qX6HiRx6CaRJZA59EKCUJvw"
+    },
+    {
+      "title": "Sri Lanka captain pulls out of IPL auction after record PSL contract",
+      "description": "Sri Lanka captain pulls out of IPL auction after record PSL contract",
+      "url": "https://www.indiatoday.in/sports/cricket/story/kusal-mendis-withdraws-ipl-2027-auction-peshawar-zalmi-psl-contract-3060151-2026-12-13?utm_source=rss",
+      "source": "India Today Technology",
+      "publishedAt": "2026-12-13T03:28:55+00:00",
+      "category": "News",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/kusal-mendis-13351394-16x9.jpg?VersionId=XhYZPDrzOOnrTVqqsyTs_HQtJYUBsF1E"
+    },
+    {
+      "title": "China could deliver 5th-gen fighter to its neighbor, begin stealth jet race in South Asia",
+      "description": "Pakistan’s expected acquisition of China’s advanced J-35 stealth fighter has emerged as a significant development...",
+      "url": "https://interestingengineering.com/military/china-deliver-5th-gen-stealth-fighter-jet",
+      "source": "Interesting Engineering",
+      "publishedAt": "2026-12-13T03:16:01+00:00",
+      "category": "Innovation",
+      "image": ""
+    },
+    {
+      "title": "Marsh to pull out of IPL 2027 due to personal reasons, Australian media reports",
+      "description": "Marsh to pull out of IPL 2027 due to personal reasons, Australian media reports",
+      "url": "https://www.indiatoday.in/sports/cricket/story/mitchell-marsh-to-pull-out-ipl-2027-personal-reasons-reports-lucknow-super-giants-3060150-2026-12-13?utm_source=rss",
+      "source": "India Today Technology",
+      "publishedAt": "2026-12-13T03:13:26+00:00",
+      "category": "News",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/mitchell-marsh-131445804-16x9_0.jpg?VersionId=H7ADTitY4X2SvYOQKQLRoKtvULxa1M2I"
+    },
+    {
+      "title": "Flipper Zero as a GPU Status Display",
+      "description": "Thanks to the active community that’s developed around the handheld gadget, the Flipper Zero can be used for all sorts of tasks that are somewhat outside its original design. [Juan …read more",
+      "url": "https://hackaday.com/2026/12/12/flipper-zero-as-a-gpu-status-display/",
+      "source": "Hackaday",
+      "publishedAt": "2026-12-13T03:00:34+00:00",
+      "category": "Innovation",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/flipperstats_feat.jpg"
+    },
+    {
+      "title": "1st Test Day 5: Live Score and Updates from Perth",
+      "description": "1st Test Day 5: Live Score and Updates from Perth",
+      "url": "https://www.indiatoday.in/sports/cricket/story/australia-vs-new-zealand-1st-test-day-5-live-score-updates-perth-3060145-2026-12-13?utm_source=rss",
+      "source": "India Today Technology",
+      "publishedAt": "2026-12-13T02:45:52+00:00",
+      "category": "Updates & Patches",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/breaking_news/202612/josh-inglis-134501918-16x9_0.c1lxvh56vumqeep80isyzv3q6hpjubgmo1cvw9unguq?VersionId=E4Xiei3j7VQDCKV2xdTt6aaVK8hkkWOi"
+    },
+    {
+      "title": "Gambhir storm behind them, India begin World Cup audition vs Sri Lanka in Vizag",
+      "description": "Gambhir storm behind them, India begin World Cup audition vs Sri Lanka in Vizag",
+      "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-1st-odi-preview-vizag-pitch-report-predicted-playing-xi-3060136-2026-12-13?utm_source=rss",
+      "source": "India Today Technology",
+      "publishedAt": "2026-12-13T02:36:33+00:00",
+      "category": "News",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/shubman-gill--gautam-gambhir-133618800-16x9_0.jpeg?VersionId=mIqVZcLjQ7blHJe6GJ.wDYEDTUghpi2B"
+    },
+    {
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "description": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-13T02:25:54+00:00",
+      "category": "News",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg"
+    },
     {
       "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
       "description": "Available Formats: HTML: https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf27-504/solicitation Document Number: NSF 27-504 This is an NSF Program Announcements and Information item.",
@@ -81,6 +324,15 @@
       "image": "https://th-i.thgim.com/public/incoming/27nqnj/article71807810.ece/alternates/LANDSCAPE_1200/PTI11_07_2026_000152A.jpg"
     },
     {
+      "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+      "description": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-13T02:00:44+00:00",
+      "category": "Research & Discovery",
+      "image": ""
+    },
+    {
       "title": "Ukraine tests 440-pound-payload amphibious robot in frozen conditions",
       "description": "Ukraine has conducted the first winter trials of the Triton amphibious uncrewed ground vehicle (UGV),...",
       "url": "https://interestingengineering.com/military/ukraine-tests-440-pound-amphibious-robot",
@@ -124,6 +376,15 @@
       "publishedAt": "2026-12-13T01:00:00+00:00",
       "category": "News",
       "image": "https://www.engadget.com/img/gallery/the-biggest-issues-with-using-oled-tvs-as-pc-monitors/l-intro-1796663095.jpg"
+    },
+    {
+      "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+      "description": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer research.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-13T00:55:40+00:00",
+      "category": "Research & Discovery",
+      "image": ""
     },
     {
       "title": "Indian Startup IPO Tracker 2026",
@@ -342,24 +603,6 @@
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/336-_-Breaking-Analysis-_-Can-quantum-become-a-30B-business-for-IBM_-.pptx_.jpg"
     },
     {
-      "title": "Windows has a hidden \"God Mode\" you can access from your desktop",
-      "description": "The Windows Settings app and Control Panel have always felt at odds, but there's a way to get the most useful settings in one place.",
-      "url": "https://www.engadget.com/2338151/windows-god-mode-how-to-access-from-desktop/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-12T20:15:00+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/windows-has-a-hidden-god-mode-you-can-access-from-your-desktop/l-intro-1796664542.jpg"
-    },
-    {
-      "title": "How to stop Apple Maps from using so much storage",
-      "description": "Is Apple Maps eating up your iPhone storage? Learn how to reclaim gigabytes of space by deleting offline maps, enabling Optimize Storage and clearing cache.",
-      "url": "https://www.engadget.com/2338107/how-to-stop-apple-maps-using-storage/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-12T20:00:00+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/how-to-stop-apple-maps-from-using-so-much-storage/l-intro-1796663401.jpg"
-    },
-    {
       "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
       "description": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
       "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
@@ -432,15 +675,6 @@
       "image": ""
     },
     {
-      "title": "3 smart home speaker alternatives if Amazon isn't your cup of tea",
-      "description": "Amazon's Echo devices are smart home staples, but they're far from your only options.",
-      "url": "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-12T19:45:00+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/3-smart-home-speaker-alternatives-if-amazon-isnt-your-cup-of-tea/l-intro-1796661903.jpg"
-    },
-    {
       "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
       "description": "The Central Bureau of Investigation (CBI) has arrested three people in connection with a case involving an “AI-enabled cyberattack on…",
       "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
@@ -448,24 +682,6 @@
       "publishedAt": "2026-12-12T19:30:01+00:00",
       "category": "Industry & Business",
       "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-31.jpg"
-    },
-    {
-      "title": "How do cybercriminals send spam emails from your own email address?",
-      "description": "Got an email from your own address claiming you were hacked? Don't panic - here's how spoofing works and how to check if your account is safe.",
-      "url": "https://www.engadget.com/2338026/how-spam-emails-come-from-own-email-address/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-12T19:30:00+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/how-do-cybercriminals-send-spam-emails-from-your-own-email-address/l-intro-1796661200.jpg"
-    },
-    {
-      "title": "How to find and launch Googlebook's hidden Glowbar Disco app",
-      "description": "Light up the world's nerdiest disco inferno.",
-      "url": "https://www.engadget.com/2337999/how-to-find-and-launch-googlebooks-hidden-glowbar-disco-app/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-12T19:15:00+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/how-to-find-and-launch-googlebooks-hidden-glowbar-disco-app/l-intro-1796415798.jpg"
     },
     {
       "title": "Researchers derailed AI cyberattacks with video games",
@@ -477,51 +693,6 @@
       "image": ""
     },
     {
-      "title": "What does the toggle switch do on your GPU?",
-      "description": "Some newer GPUs have a toggle switch embedded in the card. Before you get button-happy, it's best to understand what you may be changing when you press it.",
-      "url": "https://www.engadget.com/2337970/what-gpu-toggle-switch-do-gpu/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-12T19:00:00+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/what-does-the-toggle-switch-do-on-your-gpu/l-intro-1796147370.jpg"
-    },
-    {
-      "title": "Don't misread your Apple Watch's readiness score. Here's what it means",
-      "description": "Before launching into your next workout, you may want to understand what your Apple Watch's Readiness Score is trying to tell you about your body.",
-      "url": "https://www.engadget.com/2337968/apple-watch-readiness-feature-explained/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-12T18:45:00+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/dont-misread-your-apple-watchs-readiness-score-heres-what-it-means/l-intro-1796407168.jpg"
-    },
-    {
-      "title": "The hard drive shortage has a material cause you might not have expected",
-      "description": "Data centers are the driving force, but a helium shortage isn't exactly helping.",
-      "url": "https://www.engadget.com/2337963/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-12T18:30:00+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/l-intro-1796404789.jpg"
-    },
-    {
-      "title": "Why South Africa gambled with bold declaration vs India: Laura Wolvaardt reveals",
-      "description": "Why South Africa gambled with bold declaration vs India: Laura Wolvaardt reveals",
-      "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-womens-test-laura-wolvaardt-bold-declaration-against-india-3060087-2026-12-12?utm_source=rss",
-      "source": "India Today Technology",
-      "publishedAt": "2026-12-12T18:27:34+00:00",
-      "category": "News",
-      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/laura-wolvaardt-122723349-16x9_0.jpg?VersionId=pMvrAfc4fhXf8Zs0by7FTYVLATGJLECC"
-    },
-    {
-      "title": "Smriti Mandhana backs Women's WTC, wants dedicated window for red-ball cricket",
-      "description": "Smriti Mandhana backs Women's WTC, wants dedicated window for red-ball cricket",
-      "url": "https://www.indiatoday.in/sports/cricket/story/smriti-mandhana-womens-world-test-championship-dedicated-test-window-3060084-2026-12-12?utm_source=rss",
-      "source": "India Today Technology",
-      "publishedAt": "2026-12-12T18:15:01+00:00",
-      "category": "News",
-      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/india-womens-test-cricket-team-121443617-16x9_0.jpg?VersionId=DbCS5ba9Yy.hVollhoAMu3HkPGpq7ugG"
-    },
-    {
       "title": "US scientists vaporize 99.9% of printed resin to make carbon masks in under a day",
       "description": "Sandia National Laboratories has come up with a new technique that could save time and...",
       "url": "https://interestingengineering.com/innovation/sandia-glare-process-grayscale-masks",
@@ -529,15 +700,6 @@
       "publishedAt": "2026-12-12T18:15:00+00:00",
       "category": "Research & Discovery",
       "image": ""
-    },
-    {
-      "title": "Should you disconnect portable solar panels from your power station overnight?",
-      "description": "Putting your solar panels to bed is more trouble than it's worth.",
-      "url": "https://www.engadget.com/2337960/disconnect-portable-solar-panels-power-station-overnight/",
-      "source": "Engadget",
-      "publishedAt": "2026-12-12T18:15:00+00:00",
-      "category": "News",
-      "image": "https://www.engadget.com/img/gallery/should-you-disconnect-portable-solar-panels-from-your-power-station-overnight/l-intro-1796243813.jpg"
     },
     {
       "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
@@ -679,7 +841,7 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeFljWnR6NkN1ZGFxYUJubDlVSGwwM0FWamNYa1VweVN0czdtYzBtbTEzWGlzOEpVUXBUQ3lUN2pBV3FhWGk0bHFuNkJzcV9vYjNob2pUOXdzNnpzNXYwS1IzWW1kVkNHRmJmSjhsckh6Q2NNMjY5NHEzUjdTTEtTVkdIVVRkTnBib3c?oc=5",
       "source": "shattered.io",
-      "publishedAt": "2026-12-12T15:59:32+00:00",
+      "publishedAt": "2026-12-12T16:01:19+00:00",
       "category": "Updates & Patches",
       "image": ""
     },
@@ -1179,6 +1341,15 @@
       "image": ""
     },
     {
+      "title": "Ocean Power Technologies Inc (OPTT) Stock Price Target & Forecast",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOQU5EN2FSakc3WWNWcWNGTHUzMTE4TmVMVEVkbHlNR3JfRklhVUZ4SnBrUWpvcHlBeVB0T0p6VlZybldPdEc1azk3OUUwWWJiNFZCMmdhamdSWFdqUVhnalVoYUh5QQ?oc=5",
+      "source": "TradingKey",
+      "publishedAt": "2026-12-12T11:32:36+00:00",
+      "category": "Trends & Forecasts",
+      "image": ""
+    },
+    {
       "title": "300 MW solar-plus-storage project to help Idaho meet surging electricity demand",
       "description": "Idaho Power has signed long-term agreements with renewable energy developer rPlus Energies for a 300...",
       "url": "https://interestingengineering.com/energy/idaho-power-solar-plus-storage-project",
@@ -1204,6 +1375,15 @@
       "publishedAt": "2026-12-12T11:00:00+00:00",
       "category": "Emerging Technology",
       "image": "https://cdn.mos.cms.futurecdn.net/s64gz4haKartrUhui6LqEY-1920-80.jpg"
+    },
+    {
+      "title": "India’s Government Think Tank, NITI Aayog, Releases a Quantum Risk Assessment Framework",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iTENiczVoc0dldDY4cTY1c2pVOUVOcURZNkxoNVZ0OHktaXV3S2FGR3BpUXdJeTJ1cXE5Q1FORktJODQ3bzFnXzA0UmZDaGhOUXd4dU55ckFtVHk4dndiaXJXNmhVTDJFYnBqTGNIcmhXTVE1WG9uaEREVGROZGM?oc=5",
+      "source": "PostQuantum.com",
+      "publishedAt": "2026-12-12T10:56:00+00:00",
+      "category": "Policy & Regulation",
+      "image": ""
     },
     {
       "title": "India needs industry-led skilling push to meet changing global workforce needs: Jayant Chaudhary",
@@ -1539,42 +1719,6 @@
       "image": ""
     },
     {
-      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "description": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline for automatically...",
-      "url": "https://arxiv.org/abs/2612.15625",
-      "source": "arXiv AI",
-      "publishedAt": "2026-12-12T05:00:00+00:00",
-      "category": "Research & Discovery",
-      "image": ""
-    },
-    {
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "description": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic...",
-      "url": "https://arxiv.org/abs/2612.15631",
-      "source": "arXiv AI",
-      "publishedAt": "2026-12-12T05:00:00+00:00",
-      "category": "Research & Discovery",
-      "image": ""
-    },
-    {
-      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-      "description": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions. Propositional logic strategies have been shown to be effective in solving these problems, particularly for highly constrained...",
-      "url": "https://arxiv.org/abs/2612.15677",
-      "source": "arXiv AI",
-      "publishedAt": "2026-12-12T05:00:00+00:00",
-      "category": "Research & Discovery",
-      "image": ""
-    },
-    {
-      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-      "description": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncate information at critical points: long...",
-      "url": "https://arxiv.org/abs/2612.15697",
-      "source": "arXiv AI",
-      "publishedAt": "2026-12-12T05:00:00+00:00",
-      "category": "Research & Discovery",
-      "image": ""
-    },
-    {
       "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
       "description": "arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written by a multidisciplinary panel of 12 study authors, chaired by...",
       "url": "https://arxiv.org/abs/2612.15820",
@@ -1590,15 +1734,6 @@
       "source": "arXiv AI",
       "publishedAt": "2026-12-12T05:00:00+00:00",
       "category": "Emerging Technology",
-      "image": ""
-    },
-    {
-      "title": "Personal Agent Market with Verification",
-      "description": "arXiv:2612.15861v1 Announce Type: new Abstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns payment. We couple contextual matching, reverse scoring and verification in an...",
-      "url": "https://arxiv.org/abs/2612.15861",
-      "source": "arXiv AI",
-      "publishedAt": "2026-12-12T05:00:00+00:00",
-      "category": "Research & Discovery",
       "image": ""
     },
     {
@@ -1728,15 +1863,6 @@
       "image": ""
     },
     {
-      "title": "Light rewrites photonic chips, enabling reprogrammable optical circuits without power",
-      "description": "Researchers at Switzerland’s École Polytechnique Fédérale de Lausanne (EPFL) have developed a way to reprogram...",
-      "url": "https://interestingengineering.com/innovation/epfl-light-programmable-photonic-chip-lithium-niobate",
-      "source": "Interesting Engineering",
-      "publishedAt": "2026-12-12T03:37:51+00:00",
-      "category": "Emerging Technology",
-      "image": ""
-    },
-    {
       "title": "Columbia-class submarines set to get upgraded ballistic missile launch systems",
       "description": "The US Navy has awarded $164.5 million for missile launcher and fire control equipment destined...",
       "url": "https://interestingengineering.com/military/us-submarine-launched-ballistic-missile-systems",
@@ -1744,15 +1870,6 @@
       "publishedAt": "2026-12-12T03:35:02+00:00",
       "category": "Innovation",
       "image": ""
-    },
-    {
-      "title": "From Navi To Raphe mPhibr — Indian Startups Raised About $410 Mn This Week",
-      "description": "Indian startup funding rebounded back sharply this week. Homegrown new-age tech ventures cumulatively raised $410.2 Mn between December 7 and…",
-      "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/",
-      "source": "Inc42",
-      "publishedAt": "2026-12-12T03:30:14+00:00",
-      "category": "Industry & Business",
-      "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Funding-Galore_Dec-11-Ftr-100.jpg"
     },
     {
       "title": "MediaNama This Week: Top 10 Stories (5 December – 11 December 2026)",
@@ -1782,67 +1899,22 @@
       "image": ""
     },
     {
-      "title": "An App Store for a Phone that Doesn’t Exist",
-      "description": "For the past few weeks, it seems everyone has been talking about Grand Theft Auto 6, the latest installment of the long-running crime sim game. It’s set in a place …read more",
-      "url": "https://hackaday.com/2026/12/11/an-app-store-for-a-phone-that-doesnt-exist/",
-      "source": "Hackaday",
-      "publishedAt": "2026-12-12T03:00:38+00:00",
-      "category": "Innovation",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg"
-    },
-    {
-      "title": "Volkswagen plans custom chips to power real-time computing in next-generation vehicles",
-      "description": "Volkswagen Group plans to co-develop a new family of automotive semiconductors with international technology partners,...",
-      "url": "https://interestingengineering.com/transportation/volkswagen-lambda-51-custom-automotive-chips",
-      "source": "Interesting Engineering",
-      "publishedAt": "2026-12-12T02:34:18+00:00",
-      "category": "Innovation",
+      "title": "Exchange Zero-Day, AI Attacks, and Mega-Breaches Define the Week",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzBEOUdtZExScENfWGtUaktZTWt0WUxtbGtXMHVTWlFZcW1pb2w2QnpLWHpsR1c3YXpqME1SS0JVYV9WRFlaU2pNbnlwSjNEQmRGQ1h1ajFKVlNXQkc1REI4TDZiQzc0cS01TEd5RGpDalQ4N1RHbmRlQXJmQjQ2bWdLcVpfTXNqQ2xDdXAzNUh4YS1YcWVNTkpubGlDTGlzNmUtQkNSQnVpLWs0Qm5R?oc=5",
+      "source": "eSecurity Planet",
+      "publishedAt": "2026-12-12T02:35:35+00:00",
+      "category": "Alert",
       "image": ""
     },
     {
-      "title": "Emerging Frontiers in Research and Innovation (EFRI): Wave-Based Computing (WBC) (EFRI-WBC)",
-      "description": "Available Formats: HTML: https://www.nsf.gov/funding/opportunities/efri-wbc-emerging-frontiers-research-innovation-efri-wave-based/nsf26-524/solicitation Document Number: NSF 26-524 This is an NSF Program Announcements and Information item.",
-      "url": "https://www.nsf.gov/funding/opportunities/efri-wbc-emerging-frontiers-research-innovation-efri-wave-based/nsf26-524/solicitation",
-      "source": "NSF Funding",
-      "publishedAt": "2026-12-12T02:13:42.452656+00:00",
-      "category": "Innovation",
+      "title": "30. Which Parts of Your Training Subscription Need a Live Facilitator?",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQjN6S0JPdHU5TGNmT0hOdEhGYzF1UTZXcmlVcXhqNy0zUWdvcVJqaGdMaVVaQ01vbXF2by1Uc3Q4YmNqRjhGS01YNnZpbXpaRGJqUFQ5dFNVSWg5X1lOYXRFVno2MnNGR1dtRHdaZkNvRmE3SEhpQnQ4N0VTbTdybUZ6UlBqWU1LQUYwMVQxXzRiRnRXTzQ3blczTGdObVJ6cjFVOURLaUhFNkFoWkkwUDJuSm9NUWVaeC15ZQ?oc=5",
+      "source": "fundsforNGOs",
+      "publishedAt": "2026-12-12T00:37:09+00:00",
+      "category": "Opportunities",
       "image": ""
-    },
-    {
-      "title": "China anchors world’s first floating wind-to-hydrogen platform off Hainan",
-      "description": "China has reportedly anchored the the world’s first semi-submersible offshore wind power hydrogen production demonstration...",
-      "url": "https://interestingengineering.com/innovation/china-semi-submersible-wind-to-hydrogen",
-      "source": "Interesting Engineering",
-      "publishedAt": "2026-12-12T01:44:17+00:00",
-      "category": "Innovation",
-      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/prmm07vjpvm_a323c2.jpg"
-    },
-    {
-      "title": "Strange lights, 2,600-mph radar targets haunt newly released US military UFO files",
-      "description": "The US Department of War has released another batch of previously classified records documenting unidentified...",
-      "url": "https://interestingengineering.com/culture/us-releases-declassified-ufo-files-1952-sightings",
-      "source": "Interesting Engineering",
-      "publishedAt": "2026-12-12T01:11:21+00:00",
-      "category": "Innovation",
-      "image": ""
-    },
-    {
-      "title": "1,500-mph F-16 fighter tests Stand-In missile built to strike enemy launchers, jammers",
-      "description": "Northrop Grumman has completed a developmental flight test of a new air-to-ground missile designed to...",
-      "url": "https://interestingengineering.com/military/northrop-grumman-stand-in-missile-flight-test",
-      "source": "Interesting Engineering",
-      "publishedAt": "2026-12-12T01:01:54+00:00",
-      "category": "Innovation",
-      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-061158.png?w=150&h=150&crop=1"
-    },
-    {
-      "title": "US camper van builder brings back the small, cheap pop-up daily camper",
-      "description": "Seattle-based Peace Vans has slowly evolved from a Volkswagen camper van repair and restoration business to one of America's premier authorities on small, versatile camper vans in general. So we weren't at all surprised that it was the first brand to announce a camper van based on the upcoming 2027 Ram Promaster City, a vehicle that marks the...",
-      "url": "https://newatlas.com/campervans/peace-promaster-city-small-camper-van/",
-      "source": "New Atlas",
-      "publishedAt": "2026-12-12T00:03:00+00:00",
-      "category": "Innovation",
-      "image": "https://assets.newatlas.com/dims4/default/fb7df81/2147483647/strip/true/crop/1257x982+0+0/resize/1229x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Ffd%2F54%2F8c6b36004f249dd95be34ff3b28b%2F490594342-1181726450596760-4726284013273246122-n.jpg"
     },
     {
       "title": "US lawmakers block controversial White House science overhaul",
@@ -1851,6 +1923,15 @@
       "source": "Nature",
       "publishedAt": "2026-12-12T00:00:00+00:00",
       "category": "Policy & Regulation",
+      "image": ""
+    },
+    {
+      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pTUVIdDMteVNXbTFlZkNkV1VGUmNWRi1BdDJOUmVoWXhQdW9tdHk2TE1vdVUtMjg2MzVFbnp3Qmt6U3BjdHEtZHBIUmhBSDd0V1U0bThTd2NUdlpGWjZFSm55eVdmTE1hQ0ZsWEZ3?oc=5",
+      "source": "Unit 42",
+      "publishedAt": "2026-12-11T22:35:27+00:00",
+      "category": "Alert",
       "image": ""
     },
     {
@@ -1960,15 +2041,6 @@
       "publishedAt": "2026-12-11T19:05:47+00:00",
       "category": "Policy & Regulation",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/brendan-carr-fcc-crest-1152x648-1771622570.jpg"
-    },
-    {
-      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pTUVIdDMteVNXbTFlZkNkV1VGUmNWRi1BdDJOUmVoWXhQdW9tdHk2TE1vdVUtMjg2MzVFbnp3Qmt6U3BjdHEtZHBIUmhBSDd0V1U0bThTd2NUdlpGWjZFSm55eVdmTE1hQ0ZsWEZ3?oc=5",
-      "source": "Unit 42",
-      "publishedAt": "2026-12-11T18:46:40+00:00",
-      "category": "Alert",
-      "image": ""
     },
     {
       "title": "Chrome Dev for Desktop Update",
@@ -2094,6 +2166,15 @@
       "source": "NASA",
       "publishedAt": "2026-12-11T17:03:30+00:00",
       "category": "Policy & Regulation",
+      "image": ""
+    },
+    {
+      "title": "Big banks rush to replace encryption with no deadline set",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMTVwbmpZYzZhTVpFR240a3NkVW0yYkRpNkhRZk53ZGl2cGtoUllqY19fODZGRHlKUjk2dWpMVjk2eWxkVGljTlNXUTl4dzhmWjNWRl8yUFprcTE1YkxtMUc4emdreFE5ZXJ0SWJtZkE2MHpNd1JGcnRxb09zbllsTlB3MWUtWjNmYS0yTXV0RVAtR21EdHhIdw?oc=5",
+      "source": "American Banker",
+      "publishedAt": "2026-12-11T17:02:05+00:00",
+      "category": "Notifications",
       "image": ""
     },
     {
@@ -2286,6 +2367,15 @@
       "image": ""
     },
     {
+      "title": "Microsoft NemesIIS Attacks Underway—Security Experts Urge Immediate Updates",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbUJIZDNYaUY0SkV3Z0dyakdkcndaUkhFYWxPWGg0UjdFdjhhRmhvNm9rUEdaTEN4ZGhiRGMwUkJiLUdCSDRVZnN1MF93RmFJMHN6Z2VNQmVmUlBjTFY2R2dKLTNBM0hvcGl2NmpPMWlmSUxCUEU5dGFHcXc5NkpnZGplRi05dzYxRWRQYjhoZ2l2RTF6MlJPdEZ6T2RGdW9oNnA1NVF5Z28zMFUxNFF0SkJEaGhzYXAtY2NFVkN3?oc=5",
+      "source": "Forbes",
+      "publishedAt": "2026-12-11T13:40:00+00:00",
+      "category": "Updates & Patches",
+      "image": ""
+    },
+    {
       "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
       "description": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys...",
       "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
@@ -2403,15 +2493,6 @@
       "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/tanvi-sharma-114347886-16x9_0.jpg?VersionId=xNvc3pOEtl6Md_gfq7OSAJwT0yzR1WIK"
     },
     {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "description": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its...",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-11T12:00:03+00:00",
-      "category": "Threats",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNHRRt27Z-yMlM0-hW4ADMrEfEL8kWTxRpqCcKrbo41rdmikNPBzCbc7lXodMo-HgfENbloFg8lMZDb7PwFu8_Kn-fXZerCOmLAT_DGenKfpnHrjyzetm9oUeSbwjt6WEoW6C-NIhVRkiW9zN9dAQZMHtqH0yt-kkeJ0Z7_WAjsLYpqjqsXnhMaoIVRqU/s1600/github-breach.jpg"
-    },
-    {
       "title": "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies",
       "description": "The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.",
       "url": "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/",
@@ -2419,15 +2500,6 @@
       "publishedAt": "2026-12-11T12:00:00+00:00",
       "category": "Policy & Regulation",
       "image": "https://media.wired.com/photos/6b19cfe4b6f3bcdfc9362de7/master/pass/THC-Gummy-Ban-Culture-1508332910.jpg"
-    },
-    {
-      "title": "LoRa Alliance Launches LoRaWAN Gateway Certification Program",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYXRDM3FaRC1KblV5VGlPSy1telRzcGt1aEZNOVhMczlsdEFGSXpncUJmNGtuQURrM1NaQlA4SkhkU1IwR3M5d2FJQ3dHeld0MzB5ZExHMHFJRzZ4VElab0FzSENOazZ4bktfT1RyaloxVmVleFhiTkZRX1g5SUlKTkN5TWswUklBTWhJOWczN1AtUQ?oc=5",
-      "source": "ARC Advisory",
-      "publishedAt": "2026-12-11T12:00:00+00:00",
-      "category": "Opportunities",
-      "image": ""
     },
     {
       "title": "Explained: Where industry bodies agree and differ on TRAI’s draft telecom AI guidelines",
@@ -2529,6 +2601,15 @@
       "image": ""
     },
     {
+      "title": "Investment Due Diligence Platforms Market in France: Size, Trends and Forecast to 2035",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYTZoaklDNzZZNGZPV3FreVFvNURzNVBzYzAwUTVlbEZUdXJKQ09YOTZEU3J2TElTT0I1NzFuY09zR3NPcTd2VHRYMHk4UmNuSk5qNC03XzFyMmhreUFHblJJb29kR3c5SmxFcFlIamRpREJrb2szLVFyNUhYTTBBNjg1UXZ0WWFkY1p3RmIzelZiQjVpMndGa3FEclhBV1p5eUJyQkxCTC1icFVUR3lsUmJTV3JaOFV2Sk42Mnp2Zw?oc=5",
+      "source": "IndexBox",
+      "publishedAt": "2026-12-11T08:00:00+00:00",
+      "category": "Trends & Forecasts",
+      "image": ""
+    },
+    {
       "title": "Microsoft Rushes Out-of-Band Patch for Actively Exploited IIS Zero-Day CVE-2026-105519 + Video",
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAwNTVTSUZTQzY3b3Mya08tN0RTdE9UYTJqOVhVM1FYd1R5MndseTdPS240V0QyOXBuNUNv?oc=5",
@@ -2574,15 +2655,6 @@
       "image": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/SIM-Binding-ftr-1.jpg"
     },
     {
-      "title": "US government bans one of America's oldest retail chains from Green Card programme; Read Department of La",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQWm9fRnlvZ0RvZVJTUUZ0OHJoS0t5bUxoTjdDWWhjRkk5Y3NWblRWOXBwYUdZZUtZNC1yV3FVbmVRdVJNSTd6LUlra2wxYV8teGI5VkVmY3ZFWE1yNzRYSVo5ZGJCc01UMElfMGFBTEU2bVQyT2VIcDMwQjlwaFdCeXJFa2JuN2d3YmppWEF6QThIdnJScUJnS3pfU3NpcjQ4VmdPeFZVOVVFb21LYlVMcnpPS0VaODlZTXNQQUxlYXRyeFlJNjkxOFRlNkJrNHg1Q3ZNVjRGbjVPVndhMlA2TUVCOEVKWVFkNFNBSkJQTXhpdnlBUU5vcG1LZHRoZVg3UGJBSVBVUzFBMWMyd1J0TjFhNFpjSlkybmhDMkpzSjRXeHZR0gGqAkFVX3lxTE9WNl9qb29HNktuQzRLeXZnVXlvMWJlYk1ZR2ZubnZuU3c0NXh3Y0s3SmZZekRKeHdoQXV0dlhYSkd3TmkyMGtpU2E0RXlSRTZBbTI1ZHE4TkpmZUdHVkNvcXUya1dVS29Jd3RFdlRiNGhFQlVIYS0xcmROUmotRlU5aHVUYVp4dEZJVkFRdklrRVdiNjdYUHFzUmJLU0tWRUloQlFZcHI0WjhEVlhENGE3Mk1vS2JhTGpXalpqWWdyWFZYMVoxQ1RwTlc5QXp5Wi1XZTBiZ3NCdWE2cGM3aTgydXdwTDgzTGY2Z1F5N0Y0Z01lSnhaeVRubzJuTWMxbUlJckEwamlSemwxekt1cWxpVjVFb0VDRmNjaUlZNjJrYnNtMlpZM3ZBWEE?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-11T06:51:00+00:00",
-      "category": "Policy & Regulation",
-      "image": ""
-    },
-    {
       "title": "Press-On Nails Market To 2035 | DIY Manicures, Online Retail and Trend-Led Designs Drive Growth",
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JclA1eFg3a013SkNza3NNU09rVFdnNXoyaGFORnV1YXc0VS1uTzhHZTQyb0UwZ0tkZmdPOElHUFFTa00wWVFCTG9MUnNCdVNvLU1wSTdldWR5TlV1d0dzTVJuN2JBWUctbDlJRjI0S2lXYXdzRHNNRg?oc=5",
@@ -2599,15 +2671,6 @@
       "publishedAt": "2026-12-11T05:03:54+00:00",
       "category": "Alert",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg"
-    },
-    {
-      "title": "U.S. lawmakers blast Nvidia despite new move to fight chip smuggling",
-      "description": "China hawks in Congress favor muscular export controls on the chips, fearing Beijing could use them to supercharge its military or erode the U.S. technological edge",
-      "url": "https://www.thehindu.com/sci-tech/technology/us-lawmakers-blast-nvidia-despite-new-move-to-fight-chip-smuggling/article71802602.ece",
-      "source": "The Hindu Tech",
-      "publishedAt": "2026-12-11T04:37:33+00:00",
-      "category": "Policy & Regulation",
-      "image": "https://th-i.thgim.com/public/incoming/ig52w9/article71802702.ece/alternates/LANDSCAPE_1200/2026-12-10T220417Z_396017097_RC295PA57NHH_RTRMADP_3_NVIDIA-CEO.JPG"
     },
     {
       "title": "Microsoft issues emergency fix for critical flaw under active attack",
@@ -2745,12 +2808,12 @@
       "image": ""
     },
     {
-      "title": "USN-9753-2: CUPS regression",
-      "description": "USN-9753-1 fixed vulnerabilities in CUPS. Unfortunately, the additional validation of IPP responses in the CUPS library introduced a regression that caused applications to stop listing local printers when any printer had an invalid attribute value, such as a location that contained invalid characters. This update reverts that validation until a...",
-      "url": "https://ubuntu.com/security/notices/USN-9753-2",
-      "source": "Ubuntu Security Notices",
-      "publishedAt": "2026-12-10T19:37:44+00:00",
-      "category": "Updates & Patches",
+      "title": "Microsoft (MSFT) Stock Forecast & Analyst Price Targets",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PRWFuaEtWbnJHSEhYaEw0TjBLSGwwTXh2WG95d01XOEhhRUE1YnZ0OG44bFUtb2VOUk9DVTVWejhRaS1MeWpoWUplcS1yVUxHV3l2V1pTb3I?oc=5",
+      "source": "TipRanks",
+      "publishedAt": "2026-12-10T19:34:02+00:00",
+      "category": "Trends & Forecasts",
       "image": ""
     },
     {
@@ -2763,15 +2826,6 @@
       "image": ""
     },
     {
-      "title": "Microsoft (MSFT) Stock Forecast & Analyst Price Targets",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PRWFuaEtWbnJHSEhYaEw0TjBLSGwwTXh2WG95d01XOEhhRUE1YnZ0OG44bFUtb2VOUk9DVTVWejhRaS1MeWpoWUplcS1yVUxHV3l2V1pTb3I?oc=5",
-      "source": "TipRanks",
-      "publishedAt": "2026-12-10T18:19:01+00:00",
-      "category": "Trends & Forecasts",
-      "image": ""
-    },
-    {
       "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
       "description": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo...",
       "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
@@ -2779,15 +2833,6 @@
       "publishedAt": "2026-12-10T18:18:28+00:00",
       "category": "Alert",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg"
-    },
-    {
-      "title": "Microsoft confirms Windows 11 KB5135566 breaks Bluetooth calling",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3h2LVV3TFIwaHpYY3ZsZ29zTnh1NVh4cl9UckVhNnIxNnl3Sk9QTHMtVnprOElILTNPdDI1U0stcGowV0E0ZE1hQnFIT2trS2lGYzE4WFk1REZBRk5SWVdXcUhGcHd6ZlNiVDF6YzZWeS02RDJ4c3Fub2lzTHNJY3pCS0NHX19QbUFCYkdJZVcwMk83NmRfVl9RS0pFSEhjOEVVanJjZnprYi1FRkE?oc=5",
-      "source": "Notebookcheck",
-      "publishedAt": "2026-12-10T17:37:00+00:00",
-      "category": "Updates & Patches",
-      "image": ""
     },
     {
       "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
@@ -2979,15 +3024,6 @@
       "image": ""
     },
     {
-      "title": "35,000 Microsoft Exchange Email Servers Still Open to Zero-Day Attacks",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR0RISkxWUUtTeUlOWEVWYU16WXlKeG9WaFJmMXdnWG5nU291cmJzaVloeXdFME5CQ3Z2cXB6eHpTczlCcnAzUnBldzFzMEMzTl9Gcm1zUlh6MVlUNGk0b1R3Ni1XTHpiam8wSDFYanVDWXFzM0NSN1gwVXExQ0ZJaERMTnc4cHPSAYcBQVVfeXFMTkdESEpMVlFLU3lJTlhFVmFNell5SnhvVmhSZjF3Z1huZ1NvdXJic2lZaHl3RTBOQkN2dnFwenh6U3M5QnJwM1JwZXcxczBDM05fRnJtc1JYejFZVDRpNG9UdzYtV0x6YmpvMEgxWGp1Q1lxczNDUjdYMFVxMUNGSWhETE53OHBz?oc=5",
-      "source": "CyberSecurityNews",
-      "publishedAt": "2026-12-10T09:12:08+00:00",
-      "category": "Alert",
-      "image": ""
-    },
-    {
       "title": "AMD Stock Forecast for 2026, 2027, 2028–2030 and Beyond",
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOHJoMzFPekd2UWJ5dWt1TVl5RU9DQkRZdm9FZnlvdWxnVVVHVzJNbWx6eUwtcnROSXl2MHZCdDVuUXdjbDlqZmF6SGpGc2Exck9keE5wTHAxSkN0SzVEdFBMekdFaEFyM050bGdFaGtMQ19BZ0FCT0E3VkJDYUZjLWF0UUU?oc=5",
@@ -3015,9 +3051,9 @@
       "image": ""
     },
     {
-      "title": "Uber Technologies (NYSE:UBER) Stock Forecast & Analyst Predictions",
+      "title": "Hewlett Packard Enterprise (NYSE:HPE) Stock Forecast & Analyst Predictions",
       "description": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRzlNRHFQTG9oZU9yZk1kLXpoYTM0UmxEMnNmcXB5S1pVMjYwck9QSHJTUmVfYVlWU3FrZkJWZm4xd0Nqc0ExdmJjeDZrVG9VVVpvX0RFNENERFVkQ2djWU90MjZxZGdxVkRSZEpESDZabFlvY2dxWWdSNEJ0OHlnQkk1NHRiZGNO?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMG4xUmUtYzhmYk9mSVdxOG9LaldNVmd5WExQVm0zbTFaTVFXMWxXbEJ4enl6T0pNNXR3R2JDSnpQS21VdzN2a2RiQ2lHX1hBc05oajR5M05EWUlSOUUwRk5TczJTcnNKN3IxUmhTTTh0QWItbmRmMHAxMTJzZk15RDVLa2pFUQ?oc=5",
       "source": "Simply Wall St",
       "publishedAt": "2026-12-10T08:00:00+00:00",
       "category": "Trends & Forecasts",
@@ -3027,6 +3063,15 @@
       "title": "SoFi Technologies (NasdaqGS:SOFI) Stock Forecast & Analyst Predictions",
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdGx1djA2RUFnWlgzN21QS1FObEx5ZnNtOGNNcVFBZVFkVmVQdmJTU1F1bFZreGprakl1QWVST3VLRkxQekg2OEhrOE1FYmZPMm1fQWNPX2ZDeE5iTkdHaENfeW1aM2pveUE3OEQ3MEs1dGN4clZ4ZmFLaklrUWlFTWkzUnhaVTRTUFNobk1RWUxYc1dTSFE?oc=5",
+      "source": "Simply Wall St",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "category": "Trends & Forecasts",
+      "image": ""
+    },
+    {
+      "title": "Uber Technologies (NYSE:UBER) Stock Forecast & Analyst Predictions",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRzlNRHFQTG9oZU9yZk1kLXpoYTM0UmxEMnNmcXB5S1pVMjYwck9QSHJTUmVfYVlWU3FrZkJWZm4xd0Nqc0ExdmJjeDZrVG9VVVpvX0RFNENERFVkQ2djWU90MjZxZGdxVkRSZEpESDZabFlvY2dxWWdSNEJ0OHlnQkk1NHRiZGNO?oc=5",
       "source": "Simply Wall St",
       "publishedAt": "2026-12-10T08:00:00+00:00",
       "category": "Trends & Forecasts",
@@ -3083,33 +3128,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MS1N0bmwtMGdVMzlIOVZpWXRUSUlFVktVeU9fMmhBYXVfY0t3TTR2QldReWx4RzZGM01PTDVzRzdVLVJYdy1McnFrS2JwRW1IT1JQMEZjbVExVjFXXzZPMks2NnRDdFdNRmJhcFJGVlpnV0R0TTE3OA?oc=5",
       "source": "Nasdaq",
       "publishedAt": "2026-12-09T20:30:00+00:00",
-      "category": "Trends & Forecasts",
-      "image": ""
-    },
-    {
-      "title": "Surgical AI Assistance Software Market Size & Trends, 2027-2036",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOck96OWw0WTVlTEw0NTZocjJaX19PWGFqRmVWdFlhWE1vOGFwV21MTW1ZOWpqSi16OWNYWng2bGVITFo2LVF6QTRWeXpsT28yaVBUQTQ0bFNiczU2cWROUmxTNVNFeTViVUtkQmZld2xhSDdiMU9DdzZGdUpxb0RJRGRqZTgtUQ?oc=5",
-      "source": "SNS Insider",
-      "publishedAt": "2026-12-09T18:30:00+00:00",
-      "category": "Trends & Forecasts",
-      "image": ""
-    },
-    {
-      "title": "Is a cat-based warning system for earthquakes the future of seismology?",
-      "description": "Feedback is intrigued, but unconvinced, by a new video of a Scottish Fold cat apparently waking up just before an earthquake alert reaches its humans",
-      "url": "https://www.newscientist.com/article/2602790-feedback-1045/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "source": "New Scientist",
-      "publishedAt": "2026-12-09T18:00:00+00:00",
-      "category": "Trends & Forecasts",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323522503.jpg"
-    },
-    {
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "description": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026...",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-09T14:54:05+00:00",
       "category": "Trends & Forecasts",
       "image": ""
     },
@@ -3238,24 +3256,6 @@
       "publishedAt": "2026-12-08T11:52:50+00:00",
       "category": "Notifications",
       "image": "https://image.theregister.com/?imageId=5310922&width=800"
-    },
-    {
-      "title": "NSA Advisory: Transition to Post-Quantum Cryptography",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYnFFa1BzdFFMZURNWGRfdmdHS0pQdHZsQnZ4RWowT3hQN2VaY1hoWEFld3M4SllTTmwySjZBczVCdHVTZEhSZm5EVWJKdTRpX3EyYUNybC03OXBtVE0xcF82QkFtTFEzYThRUThCeW9aal9SWHZqQXFhY2oyMllOR3ZaNGwyVHFfaTI3SFNRQmhOMTlBSUVibXh5ZFBIVlhvYlJvSzU3VQ?oc=5",
-      "source": "kpmg.com",
-      "publishedAt": "2026-12-08T07:14:46+00:00",
-      "category": "Notifications",
-      "image": ""
-    },
-    {
-      "title": "Govt doesn’t take cybersecurity ‘very seriously’, Centre has mandated 15% IT budget allocation: MeitY Secretary",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbV9Ea1ItcVkzRjgzUWYxVl9UV0tRQ3VhQXlOQ1NaT0VoWGJzeldYZ1lldncxRGt4S01nWWVuMWRoLTRHWXNnYS11cUp1YmFfckdISkpRODRlZW1FaURrMWc4bno0cVBXbWNqWjdaeUs4cEkxOTJFYk9WWjhTRmNadFJhaEIzOEhTUjlSMDUzTWJacjQ?oc=5",
-      "source": "MediaNama",
-      "publishedAt": "2026-12-08T06:39:00+00:00",
-      "category": "Notifications",
-      "image": ""
     }
   ]
 }
